@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1072" viewBox="0 0 900 1072">
+<rect x="0" y="0" width="900" height="1072" fill="#fff"/>
+<rect x="20" y="20" width="260" height="24" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M20,1052 V20 H280 V1052" fill="none" stroke="#000" stroke-width="2"/>
+<text x="150.0" y="37.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#000">Эксперт</text>
+<rect x="280" y="20" width="600" height="24" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M280,1052 V20 H880 V1052" fill="none" stroke="#000" stroke-width="2"/>
+<text x="580.0" y="37.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#000">Система</text>
+<circle cx="390.0" cy="82.0" r="10.0" fill="#000"/>
+<polygon points="375,144.0 390.0,132 405,144.0 390.0,156" fill="#fff" stroke="#000"/>
+<rect x="300" y="196" width="180" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="390.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Показ очереди разметки</text>
+<text x="390.0" y="232.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">и действий</text>
+<rect x="60" y="284" width="180" height="40" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="150.0" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Выбор действия</text>
+<circle cx="150.0" cy="377.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="150.0" cy="377.0" r="8.0" fill="#000"/>
+<polygon points="565,377.0 580.0,365 595,377.0 580.0,389" fill="#fff" stroke="#000"/>
+<rect x="295" y="438" width="190" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="382.5" y="458.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">выборка:Формирование</text>
+<text x="382.5" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">обучающей выборки</text>
+<path d="M477,474 V482 M473,482 V478 H481 V482" fill="none" stroke="#000"/>
+<rect x="495" y="438" width="170" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="580.0" y="458.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Выдача следующего</text>
+<text x="580.0" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">примера из очереди</text>
+<rect x="680" y="430" width="180" height="64" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="762.5" y="450.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">примеры:Добавление</text>
+<text x="762.5" y="466.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">примеров из открытых</text>
+<text x="762.5" y="482.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">источников</text>
+<path d="M852,482 V490 M848,490 V486 H856 V490" fill="none" stroke="#000"/>
+<circle cx="390.0" cy="547.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="390.0" cy="547.0" r="8.0" fill="#000"/>
+<polygon points="565,547.0 580.0,535 595,547.0 580.0,559" fill="#fff" stroke="#000"/>
+<polygon points="755,547.0 770.0,535 785,547.0 770.0,559" fill="#fff" stroke="#000"/>
+<polygon points="565,612.0 580.0,600 595,612.0 580.0,624" fill="#fff" stroke="#000"/>
+<rect x="60" y="664" width="180" height="64" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="142.5" y="684.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">рамка:Выделение</text>
+<text x="142.5" y="700.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">области признака на</text>
+<text x="142.5" y="716.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">изображении</text>
+<path d="M232,716 V724 M228,724 V720 H236 V724" fill="none" stroke="#000"/>
+<polygon points="135,780.0 150.0,768 165,780.0 150.0,792" fill="#fff" stroke="#000"/>
+<rect x="60" y="832" width="180" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="150.0" y="852.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Присвоение класса</text>
+<text x="150.0" y="868.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">примеру</text>
+<rect x="495" y="920" width="170" height="40" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="580.0" y="944.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Сохранение разметки</text>
+<polygon points="565,1012.0 580.0,1000 595,1012.0 580.0,1024" fill="#fff" stroke="#000"/>
+<path d="M390.0,92.0 L390.0,132.0" fill="none" stroke="#000"/>
+<path d="M385.0,123.3 L390.0,132.0 L395.0,123.3" fill="none" stroke="#000"/>
+<path d="M390.0,156.0 L390.0,196.0" fill="none" stroke="#000"/>
+<path d="M385.0,187.3 L390.0,196.0 L395.0,187.3" fill="none" stroke="#000"/>
+<path d="M390.0,244.0 L390.0,264.0 L150.0,264.0 L150.0,284.0" fill="none" stroke="#000"/>
+<path d="M145.0,275.3 L150.0,284.0 L155.0,275.3" fill="none" stroke="#000"/>
+<path d="M150.0,324.0 L150.0,364.0" fill="none" stroke="#000"/>
+<path d="M145.0,355.3 L150.0,364.0 L155.0,355.3" fill="none" stroke="#000"/>
+<path d="M240.0,304.0 L580.0,304.0 L580.0,365.0" fill="none" stroke="#000"/>
+<path d="M575.0,356.3 L580.0,365.0 L585.0,356.3" fill="none" stroke="#000"/>
+<path d="M565.0,377.0 L390.0,377.0 L390.0,438.0" fill="none" stroke="#000"/>
+<path d="M385.0,429.3 L390.0,438.0 L395.0,429.3" fill="none" stroke="#000"/>
+<path d="M580.0,389.0 L580.0,438.0" fill="none" stroke="#000"/>
+<path d="M575.0,429.3 L580.0,438.0 L585.0,429.3" fill="none" stroke="#000"/>
+<path d="M595.0,377.0 L770.0,377.0 L770.0,430.0" fill="none" stroke="#000"/>
+<path d="M765.0,421.3 L770.0,430.0 L775.0,421.3" fill="none" stroke="#000"/>
+<path d="M390.0,486.0 L390.0,534.0" fill="none" stroke="#000"/>
+<path d="M385.0,525.3 L390.0,534.0 L395.0,525.3" fill="none" stroke="#000"/>
+<path d="M770.0,494.0 L770.0,535.0" fill="none" stroke="#000"/>
+<path d="M765.0,526.3 L770.0,535.0 L775.0,526.3" fill="none" stroke="#000"/>
+<path d="M580.0,486.0 L580.0,535.0" fill="none" stroke="#000"/>
+<path d="M575.0,526.3 L580.0,535.0 L585.0,526.3" fill="none" stroke="#000"/>
+<path d="M595.0,547.0 L755.0,547.0" fill="none" stroke="#000"/>
+<path d="M746.3,552.0 L755.0,547.0 L746.3,542.0" fill="none" stroke="#000"/>
+<path d="M580.0,559.0 L580.0,600.0" fill="none" stroke="#000"/>
+<path d="M575.0,591.3 L580.0,600.0 L585.0,591.3" fill="none" stroke="#000"/>
+<path d="M565.0,612.0 L150.0,612.0 L150.0,664.0" fill="none" stroke="#000"/>
+<path d="M145.0,655.3 L150.0,664.0 L155.0,655.3" fill="none" stroke="#000"/>
+<path d="M580.0,624.0 L580.0,780.0 L165.0,780.0" fill="none" stroke="#000"/>
+<path d="M173.7,775.0 L165.0,780.0 L173.7,785.0" fill="none" stroke="#000"/>
+<path d="M150.0,728.0 L150.0,768.0" fill="none" stroke="#000"/>
+<path d="M145.0,759.3 L150.0,768.0 L155.0,759.3" fill="none" stroke="#000"/>
+<path d="M150.0,792.0 L150.0,832.0" fill="none" stroke="#000"/>
+<path d="M145.0,823.3 L150.0,832.0 L155.0,823.3" fill="none" stroke="#000"/>
+<path d="M150.0,880.0 L150.0,906.0 L580.0,906.0 L580.0,920.0" fill="none" stroke="#000"/>
+<path d="M575.0,911.3 L580.0,920.0 L585.0,911.3" fill="none" stroke="#000"/>
+<path d="M580.0,960.0 L580.0,1000.0" fill="none" stroke="#000"/>
+<path d="M575.0,991.3 L580.0,1000.0 L585.0,991.3" fill="none" stroke="#000"/>
+<path d="M770.0,559.0 L770.0,1012.0 L595.0,1012.0" fill="none" stroke="#000"/>
+<path d="M603.7,1007.0 L595.0,1012.0 L603.7,1017.0" fill="none" stroke="#000"/>
+<path d="M580.0,1024.0 L580.0,1042.0 L868.0,1042.0 L868.0,144.0 L405.0,144.0" fill="none" stroke="#000"/>
+<path d="M413.7,139.0 L405.0,144.0 L413.7,149.0" fill="none" stroke="#000"/>
+<rect x="155.3" y="329.0" width="111.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="211.0" y="341.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">нажата «Закрыть»</text>
+<rect x="283.9" y="284.0" width="116.1" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="342.0" y="296.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">выбрано действие</text>
+<rect x="347.9" y="357.0" width="208.2" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="452.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[нажата «Сформировать выборку»]</text>
+<rect x="585.8" y="394.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="606.0" y="406.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="602.1" y="358.0" width="179.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="692.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[нажата «Добавить примеры»]</text>
+<rect x="602.6" y="528.0" width="102.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="654.0" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[очередь пуста]</text>
+<rect x="585.8" y="565.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="606.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="407.5" y="593.0" width="149.0" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="482.0" y="605.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[пример содержит фото]</text>
+<rect x="585.8" y="630.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="606.0" y="642.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="283.2" y="886.0" width="125.6" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="346.0" y="898.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">нажата «Сохранить»</text>
+</svg>

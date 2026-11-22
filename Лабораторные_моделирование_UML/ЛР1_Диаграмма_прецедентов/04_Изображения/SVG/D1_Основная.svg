@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1399" height="800" viewBox="95 20 1399 800">
+<rect x="95" y="20" width="1399" height="800" fill="#fff"/>
+<rect x="300" y="40" width="900" height="760" fill="#fff" stroke="#000"/>
+<text x="750.0" y="60.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Система оценки подлинности автозапчастей</text>
+<ellipse cx="470.0" cy="119.5" rx="115.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="470.0" y="115.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Регистрация и вход в</text>
+<text x="470.0" y="131.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">систему</text>
+<line x1="355" y1="154" x2="585" y2="154" stroke="#000"/>
+<text x="360.0" y="171.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Выбор действия</text>
+<ellipse cx="520.0" cy="290.0" rx="115.0" ry="30.0" fill="#fff" stroke="#000"/>
+<text x="520.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Удалённая проверка</text>
+<text x="520.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">объявления</text>
+<line x1="405" y1="325" x2="635" y2="325" stroke="#000"/>
+<text x="410.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Ввод данных</text>
+<text x="410.0" y="360.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Просмотр вердикта</text>
+<ellipse cx="520.0" cy="480.0" rx="115.0" ry="35.0" fill="#fff" stroke="#000"/>
+<text x="520.0" y="476.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Проверка товара на</text>
+<text x="520.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">месте</text>
+<line x1="405" y1="520" x2="635" y2="520" stroke="#000"/>
+<text x="410.0" y="537.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Анализ упаковки</text>
+<text x="410.0" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Выбор этапа</text>
+<text x="410.0" y="573.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Просмотр оценки</text>
+<ellipse cx="470.0" cy="679.5" rx="115.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="470.0" y="675.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Работа с историей</text>
+<text x="470.0" y="691.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">проверок</text>
+<line x1="355" y1="714" x2="585" y2="714" stroke="#000"/>
+<text x="360.0" y="731.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Выбор действия</text>
+<ellipse cx="1020.0" cy="250.0" rx="125.0" ry="30.0" fill="#fff" stroke="#000"/>
+<text x="1020.0" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Ведение базы знаний</text>
+<line x1="895" y1="285" x2="1145" y2="285" stroke="#000"/>
+<text x="900.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Выбор раздела</text>
+<ellipse cx="1020.0" cy="450.0" rx="125.0" ry="30.0" fill="#fff" stroke="#000"/>
+<text x="1020.0" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Разметка датасета</text>
+<line x1="895" y1="485" x2="1145" y2="485" stroke="#000"/>
+<text x="900.0" y="502.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Выбор действия</text>
+<text x="900.0" y="520.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Разметка примера</text>
+<ellipse cx="1020.0" cy="660.0" rx="125.0" ry="30.0" fill="#fff" stroke="#000"/>
+<text x="1020.0" y="656.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Администрирование</text>
+<text x="1020.0" y="672.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">системы</text>
+<line x1="895" y1="695" x2="1145" y2="695" stroke="#000"/>
+<text x="900.0" y="712.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Выбор раздела</text>
+<circle cx="160.0" cy="364.8" r="8.8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="160.0" y1="373.6" x2="160.0" y2="401.2" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="140.0" y1="381.6" x2="180.0" y2="381.6" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="160.0" y1="401.2" x2="143.0" y2="425.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="160.0" y1="401.2" x2="177.0" y2="425.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<text x="160.0" y="441.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Пользователь</text>
+<circle cx="1400.0" cy="74.8" r="8.8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="1400.0" y1="83.6" x2="1400.0" y2="111.2" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="1380.0" y1="91.6" x2="1420.0" y2="91.6" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="1400.0" y1="111.2" x2="1383.0" y2="135.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="1400.0" y1="111.2" x2="1417.0" y2="135.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<text x="1400.0" y="151.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Почтовый сервис</text>
+<circle cx="1400.0" cy="214.8" r="8.8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="1400.0" y1="223.6" x2="1400.0" y2="251.2" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="1380.0" y1="231.6" x2="1420.0" y2="231.6" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="1400.0" y1="251.2" x2="1383.0" y2="275.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="1400.0" y1="251.2" x2="1417.0" y2="275.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<text x="1400.0" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Источник рыночных цен</text>
+<rect x="1335" y="426" width="130" height="48" fill="#fff" stroke="#000"/>
+<text x="1400.0" y="444.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«worker»</text>
+<text x="1400.0" y="461.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Эксперт</text>
+<rect x="1335" y="636" width="130" height="48" fill="#fff" stroke="#000"/>
+<text x="1400.0" y="654.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«worker»</text>
+<text x="1400.0" y="671.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Администратор</text>
+<path d="M180.0,382.0 L403.0,180.0" fill="none" stroke="#000"/>
+<path d="M180.0,394.0 L405.0,325.0" fill="none" stroke="#000"/>
+<path d="M180.0,404.0 L427.0,459.0" fill="none" stroke="#000"/>
+<path d="M180.0,418.0 L439.0,651.0" fill="none" stroke="#000"/>
+<path d="M585.0,118.0 L1380.0,110.0" fill="none" stroke="#000"/>
+<path d="M1369.5,115.7 L1380.0,110.0 L1369.3,104.5" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M1145.0,250.0 L1380.0,250.0" fill="none" stroke="#000"/>
+<path d="M1369.4,255.6 L1380.0,250.0 L1369.4,244.4" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M1354.0,426.0 L1136.0,311.0" fill="none" stroke="#000"/>
+<path d="M1335.0,450.0 L1145.0,450.0" fill="none" stroke="#000"/>
+<path d="M1335.0,660.0 L1145.0,660.0" fill="none" stroke="#000"/>
+<path d="M690.0,351.0 L635.0,332.0" fill="none" stroke="#000" stroke-dasharray="2 3"/>
+<path d="M690.0,417.0 L593.0,453.0" fill="none" stroke="#000" stroke-dasharray="2 3"/>
+<path d="M690.0,674.0 L584.0,677.0" fill="none" stroke="#000" stroke-dasharray="2 3"/>
+<path d="M864.0,204.0 L941.0,227.0" fill="none" stroke="#000" stroke-dasharray="2 3"/>
+<path d="M870.0,488.0 L933.0,472.0" fill="none" stroke="#000" stroke-dasharray="2 3"/>
+<path d="M870.0,616.0 L941.0,637.0" fill="none" stroke="#000" stroke-dasharray="2 3"/>
+<path d="M690,330 H860 L870,340 V438 H690 Z" fill="#fff" stroke="#000"/>
+<path d="M860,330 V340 H870" fill="none" stroke="#000"/>
+<text x="696.0" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Используются база знаний</text>
+<text x="696.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">(артикулы, цены, эталоны,</text>
+<text x="696.0" y="379.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">словарь фраз) и</text>
+<text x="696.0" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">нейросетевые модели;</text>
+<text x="696.0" y="411.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">результат сохраняется в</text>
+<text x="696.0" y="427.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">базу «Проверки»</text>
+<path d="M690,650 H850 L860,660 V694 H690 Z" fill="#fff" stroke="#000"/>
+<path d="M850,650 V660 H860" fill="none" stroke="#000"/>
+<text x="696.0" y="667.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Используется база</text>
+<text x="696.0" y="683.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">«Проверки»</text>
+<path d="M700,160 H870 L880,170 V204 H700 Z" fill="#fff" stroke="#000"/>
+<path d="M870,160 V170 H880" fill="none" stroke="#000"/>
+<text x="706.0" y="177.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Пополняется база знаний,</text>
+<text x="706.0" y="193.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">используемая в UC2 и UC3</text>
+<path d="M690,480 H860 L870,490 V540 H690 Z" fill="#fff" stroke="#000"/>
+<path d="M860,480 V490 H870" fill="none" stroke="#000"/>
+<text x="696.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Формируется размеченный</text>
+<text x="696.0" y="513.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">датасет для обучения</text>
+<text x="696.0" y="529.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">моделей</text>
+<path d="M690,560 H860 L870,570 V620 H690 Z" fill="#fff" stroke="#000"/>
+<path d="M860,560 V570 H870" fill="none" stroke="#000"/>
+<text x="696.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Устанавливаются версии</text>
+<text x="696.0" y="593.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">моделей, обученных на</text>
+<text x="696.0" y="609.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">датасете</text>
+</svg>

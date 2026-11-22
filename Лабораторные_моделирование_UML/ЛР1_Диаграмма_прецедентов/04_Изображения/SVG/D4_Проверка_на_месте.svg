@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1225" height="837" viewBox="35 52 1225 837">
+<rect x="35" y="52" width="1225" height="837" fill="#fff"/>
+<ellipse cx="620.0" cy="400.0" rx="135.0" ry="45.0" fill="#fff" stroke="#000"/>
+<text x="620.0" y="404.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Проверка товара на месте</text>
+<line x1="485" y1="450" x2="755" y2="450" stroke="#000"/>
+<text x="490.0" y="467.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Анализ упаковки</text>
+<text x="490.0" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Выбор этапа</text>
+<text x="490.0" y="503.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Просмотр оценки</text>
+<ellipse cx="1120.0" cy="200.0" rx="120.0" ry="20.0" fill="#fff" stroke="#000"/>
+<text x="1120.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Съёмка упаковки</text>
+<ellipse cx="1120.0" cy="399.5" rx="120.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="1120.0" y="395.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Анализ полиграфии</text>
+<text x="1120.0" y="411.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">упаковки</text>
+<ellipse cx="1120.0" cy="599.5" rx="120.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="1120.0" y="595.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Формирование итоговой</text>
+<text x="1120.0" y="611.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">оценки и плана действий</text>
+<ellipse cx="330.0" cy="109.5" rx="120.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="330.0" y="105.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Проверка целостности</text>
+<text x="330.0" y="121.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">наклейки Tested.Genuine</text>
+<ellipse cx="760.0" cy="109.5" rx="110.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="760.0" y="105.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Выдача инструкции</text>
+<text x="760.0" y="121.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">проверки кода</text>
+<ellipse cx="230.0" cy="639.5" rx="110.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="230.0" y="635.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Учёт исключений</text>
+<text x="230.0" y="651.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">маркировки</text>
+<ellipse cx="620.0" cy="720.0" rx="100.0" ry="20.0" fill="#fff" stroke="#000"/>
+<text x="620.0" y="724.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Анализ самой детали</text>
+<ellipse cx="1020.0" cy="829.5" rx="110.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="1020.0" y="825.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Сравнение детали с</text>
+<text x="1020.0" y="841.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">эталоном</text>
+<ellipse cx="230.0" cy="839.5" rx="110.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="230.0" y="835.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Отправка отзыва о</text>
+<text x="230.0" y="851.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">результате</text>
+<circle cx="100.0" cy="364.8" r="8.8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="100.0" y1="373.6" x2="100.0" y2="401.2" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="80.0" y1="381.6" x2="120.0" y2="381.6" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="100.0" y1="401.2" x2="83.0" y2="425.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="100.0" y1="401.2" x2="117.0" y2="425.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<text x="100.0" y="441.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Пользователь</text>
+<path d="M120.0,400.0 L485.0,400.0" fill="none" stroke="#000"/>
+<path d="M706.0,365.0 L1074.0,218.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M1066.3,227.2 L1074.0,218.0 L1062.1,216.7" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M755.0,400.0 L1000.0,400.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M989.4,405.6 L1000.0,400.0 L989.4,394.4" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M755.0,454.0 L1057.0,574.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M1045.1,575.3 L1057.0,574.0 L1049.2,564.9" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M359.0,138.0 L577.0,357.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M565.5,353.5 L577.0,357.0 L573.5,345.5" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M450.0,110.0 L650.0,110.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M639.4,115.6 L650.0,110.0 L639.4,104.4" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M274.0,612.0 L485.0,483.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M478.9,493.3 L485.0,483.0 L473.0,483.7" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M620.0,700.0 L620.0,512.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M625.6,522.6 L620.0,512.0 L614.4,522.6" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M679.0,736.0 L943.0,808.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M931.3,810.6 L943.0,808.0 L934.3,799.8" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M255.0,811.0 L521.0,512.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M518.2,523.7 L521.0,512.0 L509.7,516.2" fill="none" stroke="#000" stroke-width="1"/>
+<text x="878.0" y="267.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="877.0" y="374.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="917.0" y="490.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="330.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«extend»</text>
+<text x="330.0" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">(Анализ упаковки)</text>
+<text x="330.0" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">[на упаковке есть наклейка</text>
+<text x="330.0" y="278.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Tested.Genuine]</text>
+<text x="550.0" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="300.0" y="508.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«extend»</text>
+<text x="300.0" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">(Анализ упаковки)</text>
+<text x="300.0" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">[наклейки нет]</text>
+<text x="760.0" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«extend»</text>
+<text x="760.0" y="586.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">(Выбор этапа)</text>
+<text x="760.0" y="602.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">[коробка вскрыта, деталь</text>
+<text x="760.0" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">сфотографирована]</text>
+<text x="818.0" y="747.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="500.0" y="800.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«extend»</text>
+<text x="500.0" y="816.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">(Просмотр оценки)</text>
+<text x="500.0" y="832.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">[нажата «Сообщить о</text>
+<text x="500.0" y="848.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">результате»]</text>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="774" viewBox="0 0 1360 774">
+<rect x="0" y="0" width="1360" height="774" fill="#fff"/>
+<rect x="20" y="20" width="260" height="24" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M20,754 V20 H280 V754" fill="none" stroke="#000" stroke-width="2"/>
+<text x="150.0" y="37.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#000">Эксперт</text>
+<rect x="280" y="20" width="840" height="24" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M280,754 V20 H1120 V754" fill="none" stroke="#000" stroke-width="2"/>
+<text x="700.0" y="37.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#000">Система</text>
+<rect x="1120" y="20" width="220" height="24" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M1120,754 V20 H1340 V754" fill="none" stroke="#000" stroke-width="2"/>
+<text x="1230.0" y="37.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#000">Источник рыночных цен</text>
+<circle cx="393.0" cy="82.0" r="10.0" fill="#000"/>
+<polygon points="378,144.0 393.0,132 408,144.0 393.0,156" fill="#fff" stroke="#000"/>
+<rect x="296" y="196" width="194" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="393.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Показ разделов базы</text>
+<text x="393.0" y="232.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">знаний</text>
+<rect x="60" y="284" width="180" height="40" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="150.0" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Выбор раздела</text>
+<circle cx="150.0" cy="377.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="150.0" cy="377.0" r="8.0" fill="#000"/>
+<polygon points="583,377.0 598.0,365 613,377.0 598.0,389" fill="#fff" stroke="#000"/>
+<polygon points="787,377.0 802.0,365 817,377.0 802.0,389" fill="#fff" stroke="#000"/>
+<rect x="296" y="438" width="194" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="385.5" y="458.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">артикулы:Ведение</text>
+<text x="385.5" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">каталога артикулов</text>
+<path d="M482,474 V482 M478,482 V478 H486 V482" fill="none" stroke="#000"/>
+<rect x="501" y="438" width="194" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="590.5" y="458.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">эталоны:Загрузка</text>
+<text x="590.5" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">визуальных эталонов</text>
+<path d="M687,474 V482 M683,482 V478 H691 V482" fill="none" stroke="#000"/>
+<rect x="705" y="430" width="194" height="64" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="794.5" y="450.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">словарь:Ведение</text>
+<text x="794.5" y="466.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">словаря подозрительных</text>
+<text x="794.5" y="482.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">фраз</text>
+<path d="M891,482 V490 M887,490 V486 H895 V490" fill="none" stroke="#000"/>
+<rect x="910" y="438" width="194" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="1007.0" y="458.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Запрос цен по артикулам</text>
+<text x="1007.0" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">каталога</text>
+<rect x="1140" y="534" width="180" height="40" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="1230.0" y="558.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Выдача цен предложений</text>
+<polygon points="583,554.0 598.0,542 613,554.0 598.0,566" fill="#fff" stroke="#000"/>
+<rect x="501" y="614" width="194" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="590.5" y="634.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">журнал:Запись в журнал</text>
+<text x="590.5" y="650.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">аудита</text>
+<path d="M687,650 V658 M683,658 V654 H691 V658" fill="none" stroke="#000"/>
+<rect x="910" y="614" width="194" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="1007.0" y="634.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Расчёт рыночных</text>
+<text x="1007.0" y="650.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">диапазонов цен</text>
+<polygon points="583,714.0 598.0,702 613,714.0 598.0,726" fill="#fff" stroke="#000"/>
+<path d="M393.0,92.0 L393.0,132.0" fill="none" stroke="#000"/>
+<path d="M388.0,123.3 L393.0,132.0 L398.0,123.3" fill="none" stroke="#000"/>
+<path d="M393.0,156.0 L393.0,196.0" fill="none" stroke="#000"/>
+<path d="M388.0,187.3 L393.0,196.0 L398.0,187.3" fill="none" stroke="#000"/>
+<path d="M393.0,244.0 L393.0,264.0 L150.0,264.0 L150.0,284.0" fill="none" stroke="#000"/>
+<path d="M145.0,275.3 L150.0,284.0 L155.0,275.3" fill="none" stroke="#000"/>
+<path d="M150.0,324.0 L150.0,364.0" fill="none" stroke="#000"/>
+<path d="M145.0,355.3 L150.0,364.0 L155.0,355.3" fill="none" stroke="#000"/>
+<path d="M240.0,304.0 L598.0,304.0 L598.0,365.0" fill="none" stroke="#000"/>
+<path d="M593.0,356.3 L598.0,365.0 L603.0,356.3" fill="none" stroke="#000"/>
+<path d="M583.0,377.0 L393.0,377.0 L393.0,438.0" fill="none" stroke="#000"/>
+<path d="M388.0,429.3 L393.0,438.0 L398.0,429.3" fill="none" stroke="#000"/>
+<path d="M598.0,389.0 L598.0,438.0" fill="none" stroke="#000"/>
+<path d="M593.0,429.3 L598.0,438.0 L603.0,429.3" fill="none" stroke="#000"/>
+<path d="M613.0,377.0 L787.0,377.0" fill="none" stroke="#000"/>
+<path d="M778.3,382.0 L787.0,377.0 L778.3,372.0" fill="none" stroke="#000"/>
+<path d="M802.0,389.0 L802.0,430.0" fill="none" stroke="#000"/>
+<path d="M797.0,421.3 L802.0,430.0 L807.0,421.3" fill="none" stroke="#000"/>
+<path d="M817.0,377.0 L1007.0,377.0 L1007.0,438.0" fill="none" stroke="#000"/>
+<path d="M1002.0,429.3 L1007.0,438.0 L1012.0,429.3" fill="none" stroke="#000"/>
+<path d="M1007.0,486.0 L1007.0,510.0 L1230.0,510.0 L1230.0,534.0" fill="none" stroke="#000"/>
+<path d="M1225.0,525.3 L1230.0,534.0 L1235.0,525.3" fill="none" stroke="#000"/>
+<path d="M1230.0,574.0 L1230.0,594.0 L1007.0,594.0 L1007.0,614.0" fill="none" stroke="#000"/>
+<path d="M1002.0,605.3 L1007.0,614.0 L1012.0,605.3" fill="none" stroke="#000"/>
+<path d="M393.0,486.0 L393.0,554.0 L583.0,554.0" fill="none" stroke="#000"/>
+<path d="M574.3,559.0 L583.0,554.0 L574.3,549.0" fill="none" stroke="#000"/>
+<path d="M598.0,486.0 L598.0,542.0" fill="none" stroke="#000"/>
+<path d="M593.0,533.3 L598.0,542.0 L603.0,533.3" fill="none" stroke="#000"/>
+<path d="M802.0,494.0 L802.0,554.0 L613.0,554.0" fill="none" stroke="#000"/>
+<path d="M621.7,549.0 L613.0,554.0 L621.7,559.0" fill="none" stroke="#000"/>
+<path d="M598.0,566.0 L598.0,614.0" fill="none" stroke="#000"/>
+<path d="M593.0,605.3 L598.0,614.0 L603.0,605.3" fill="none" stroke="#000"/>
+<path d="M598.0,662.0 L598.0,702.0" fill="none" stroke="#000"/>
+<path d="M593.0,693.3 L598.0,702.0 L603.0,693.3" fill="none" stroke="#000"/>
+<path d="M1007.0,662.0 L1007.0,714.0 L613.0,714.0" fill="none" stroke="#000"/>
+<path d="M621.7,709.0 L613.0,714.0 L621.7,719.0" fill="none" stroke="#000"/>
+<path d="M598.0,726.0 L598.0,744.0 L32.0,744.0 L32.0,144.0 L378.0,144.0" fill="none" stroke="#000"/>
+<path d="M369.3,149.0 L378.0,144.0 L369.3,139.0" fill="none" stroke="#000"/>
+<rect x="155.3" y="329.0" width="111.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="211.0" y="341.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">нажата «Закрыть»</text>
+<rect x="283.6" y="285.0" width="94.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="331.0" y="297.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">выбран раздел</text>
+<rect x="493.9" y="358.0" width="80.3" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="534.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[«Артикулы»]</text>
+<rect x="603.4" y="395.0" width="73.2" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="640.0" y="407.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[«Эталоны»]</text>
+<rect x="620.8" y="358.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="641.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="807.4" y="394.0" width="73.2" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="844.0" y="406.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[«Словарь»]</text>
+<rect x="824.0" y="358.0" width="51.9" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="850.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[«Цены»]</text>
+</svg>

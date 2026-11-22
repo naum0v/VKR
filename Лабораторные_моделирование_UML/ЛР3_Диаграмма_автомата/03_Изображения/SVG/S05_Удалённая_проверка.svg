@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="907" height="946" viewBox="-54 52 907 946">
+<rect x="-54" y="52" width="907" height="946" fill="#fff"/>
+<circle cx="240.0" cy="82.0" r="10.0" fill="#000"/>
+<rect x="200" y="132" width="485" height="6" rx="2" fill="#000"/>
+<rect x="112" y="194" width="256" height="52" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="240.0" y="212.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Отображение формы объявления</text>
+<line x1="112" y1="220" x2="368" y2="220" stroke="#000"/>
+<text x="120.0" y="237.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Показ формы и подсветка ошибок</text>
+<rect x="503" y="178" width="284" height="84" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="645.0" y="196.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Действия пользователя</text>
+<line x1="503" y1="204" x2="787" y2="204" stroke="#000"/>
+<text x="511.0" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Ввод данных объявления</text>
+<text x="511.0" y="237.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Загрузка скриншотов и фото</text>
+<text x="511.0" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">exit/Нажатие «Проверить» или закрытие</text>
+<rect x="200" y="302" width="485" height="6" rx="2" fill="#000"/>
+<polygon points="226,361.0 240.0,350 254,361.0 240.0,372" fill="#fff" stroke="#000"/>
+<circle cx="645.0" cy="361.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="645.0" cy="361.0" r="8.0" fill="#000"/>
+<polygon points="226,440.0 240.0,429 254,440.0 240.0,451" fill="#fff" stroke="#000"/>
+<rect x="500" y="414" width="290" height="52" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="645.0" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Распознавание скриншотов</text>
+<line x1="500" y1="440" x2="790" y2="440" stroke="#000"/>
+<text x="508.0" y="457.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Распознавание текста со скриншотов</text>
+<circle cx="240.0" cy="514.0" r="8.0" fill="#000"/>
+<rect x="104" y="562" width="272" height="42" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="240.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">анализ: Обработка запроса на анализ</text>
+<ellipse cx="353" cy="591" rx="3" ry="3" fill="none" stroke="#000"/><line x1="356" y1="591" x2="362" y2="591" stroke="#000"/><ellipse cx="365" cy="591" rx="3" ry="3" fill="none" stroke="#000"/>
+<polygon points="226,670.0 240.0,659 254,670.0 240.0,681" fill="#fff" stroke="#000"/>
+<rect x="538" y="644" width="214" height="52" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="645.0" y="662.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Ошибка анализа</text>
+<line x1="538" y1="670" x2="752" y2="670" stroke="#000"/>
+<text x="546.0" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Сообщение о сбое анализа</text>
+<circle cx="820.0" cy="670.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="820.0" cy="670.0" r="8.0" fill="#000"/>
+<rect x="88" y="736" width="304" height="84" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="240.0" y="754.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Показ вердикта</text>
+<line x1="88" y1="762" x2="392" y2="762" stroke="#000"/>
+<text x="96.0" y="779.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Формирование вердикта и чек-листа</text>
+<text x="96.0" y="795.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Сохранение проверки</text>
+<text x="96.0" y="811.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Ожидание действия пользователя</text>
+<circle cx="240.0" cy="886.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="240.0" cy="886.0" r="8.0" fill="#000"/>
+<rect x="523" y="860" width="244" height="52" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="645.0" y="878.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Отправка отзыва</text>
+<line x1="523" y1="886" x2="767" y2="886" stroke="#000"/>
+<text x="531.0" y="903.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Отправка отзыва о результате</text>
+<circle cx="645.0" cy="965.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="645.0" cy="965.0" r="8.0" fill="#000"/>
+<path d="M240.0,138.0 L240.0,194.0" fill="none" stroke="#000"/>
+<path d="M235.0,185.3 L240.0,194.0 L245.0,185.3" fill="none" stroke="#000"/>
+<path d="M645.0,138.0 L645.0,178.0" fill="none" stroke="#000"/>
+<path d="M640.0,169.3 L645.0,178.0 L650.0,169.3" fill="none" stroke="#000"/>
+<path d="M240.0,246.0 L240.0,302.0" fill="none" stroke="#000"/>
+<path d="M235.0,293.3 L240.0,302.0 L245.0,293.3" fill="none" stroke="#000"/>
+<path d="M645.0,262.0 L645.0,302.0" fill="none" stroke="#000"/>
+<path d="M640.0,293.3 L645.0,302.0 L650.0,293.3" fill="none" stroke="#000"/>
+<path d="M240.0,92.0 L240.0,132.0" fill="none" stroke="#000"/>
+<path d="M235.0,123.3 L240.0,132.0 L245.0,123.3" fill="none" stroke="#000"/>
+<path d="M240.0,308.0 L240.0,350.0" fill="none" stroke="#000"/>
+<path d="M235.0,341.3 L240.0,350.0 L245.0,341.3" fill="none" stroke="#000"/>
+<path d="M240.0,372.0 L240.0,429.0" fill="none" stroke="#000"/>
+<path d="M235.0,420.3 L240.0,429.0 L245.0,420.3" fill="none" stroke="#000"/>
+<path d="M254.0,361.0 L632.0,361.0" fill="none" stroke="#000"/>
+<path d="M623.3,366.0 L632.0,361.0 L623.3,356.0" fill="none" stroke="#000"/>
+<path d="M254.0,440.0 L500.0,440.0" fill="none" stroke="#000"/>
+<path d="M491.3,445.0 L500.0,440.0 L491.3,435.0" fill="none" stroke="#000"/>
+<path d="M240.0,451.0 L240.0,506.0" fill="none" stroke="#000"/>
+<path d="M235.0,497.3 L240.0,506.0 L245.0,497.3" fill="none" stroke="#000"/>
+<path d="M645.0,466.0 L645.0,514.0 L248.0,514.0" fill="none" stroke="#000"/>
+<path d="M256.7,509.0 L248.0,514.0 L256.7,519.0" fill="none" stroke="#000"/>
+<path d="M240.0,522.0 L240.0,562.0" fill="none" stroke="#000"/>
+<path d="M235.0,553.3 L240.0,562.0 L245.0,553.3" fill="none" stroke="#000"/>
+<path d="M240.0,604.0 L240.0,659.0" fill="none" stroke="#000"/>
+<path d="M235.0,650.3 L240.0,659.0 L245.0,650.3" fill="none" stroke="#000"/>
+<path d="M240.0,681.0 L240.0,736.0" fill="none" stroke="#000"/>
+<path d="M235.0,727.3 L240.0,736.0 L245.0,727.3" fill="none" stroke="#000"/>
+<path d="M254.0,670.0 L538.0,670.0" fill="none" stroke="#000"/>
+<path d="M529.3,675.0 L538.0,670.0 L529.3,665.0" fill="none" stroke="#000"/>
+<path d="M752.0,670.0 L807.0,670.0" fill="none" stroke="#000"/>
+<path d="M798.3,675.0 L807.0,670.0 L798.3,665.0" fill="none" stroke="#000"/>
+<path d="M240.0,820.0 L240.0,873.0" fill="none" stroke="#000"/>
+<path d="M235.0,864.3 L240.0,873.0 L245.0,864.3" fill="none" stroke="#000"/>
+<path d="M392.0,778.0 L645.0,778.0 L645.0,860.0" fill="none" stroke="#000"/>
+<path d="M640.0,851.3 L645.0,860.0 L650.0,851.3" fill="none" stroke="#000"/>
+<path d="M645.0,912.0 L645.0,952.0" fill="none" stroke="#000"/>
+<path d="M640.0,943.3 L645.0,952.0 L650.0,943.3" fill="none" stroke="#000"/>
+<rect x="-33.9" y="252.0" width="267.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="100.0" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">выбрано действие / Действие := выбранное</text>
+<rect x="246.0" y="377.0" width="160.0" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="326.0" y="389.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[Действие = «Проверить»]</text>
+<rect x="261.8" y="341.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="282.0" y="353.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="261.3" y="420.0" width="145.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="334.0" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[загружены скриншоты]</text>
+<rect x="245.8" y="457.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="266.0" y="469.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="245.2" y="527.0" width="133.7" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="312.0" y="539.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">/ Вид := «объявление»</text>
+<rect x="245.5" y="687.0" width="123.0" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="307.0" y="699.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[Статус = «готово»]</text>
+<rect x="261.8" y="650.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="282.0" y="662.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="245.3" y="825.0" width="111.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="301.0" y="837.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">нажата «Закрыть»</text>
+<rect x="399.1" y="759.0" width="203.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="501.0" y="771.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">нажата «Сообщить о результате»</text>
+</svg>

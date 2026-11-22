@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="958" viewBox="0 0 510 958">
+<rect x="0" y="0" width="510" height="958" fill="#fff"/>
+<rect x="20" y="20" width="470" height="24" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M20,938 V20 H490 V938" fill="none" stroke="#000" stroke-width="2"/>
+<text x="255.0" y="37.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#000">Система</text>
+<circle cx="140.0" cy="82.0" r="10.0" fill="#000"/>
+<polygon points="125,144.0 140.0,132 155,144.0 140.0,156" fill="#fff" stroke="#000"/>
+<circle cx="370.0" cy="220.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="370.0" cy="220.0" r="8.0" fill="#000"/>
+<rect x="40" y="196" width="200" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="140.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Нормализация текста</text>
+<text x="140.0" y="232.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">описания</text>
+<rect x="40" y="284" width="200" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="140.0" y="304.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Поиск фраз-маркеров по</text>
+<text x="140.0" y="320.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">словарю</text>
+<rect x="40" y="372" width="200" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="140.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Оценка описания моделью</text>
+<text x="140.0" y="408.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">ruBERT</text>
+<rect x="40" y="460" width="200" height="64" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="140.0" y="480.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Извлечение артикулов,</text>
+<text x="140.0" y="496.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">бренда и гарантии моделью</text>
+<text x="140.0" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">NER</text>
+<rect x="40" y="564" width="200" height="48" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="140.0" y="584.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Сверка извлечённых данных</text>
+<text x="140.0" y="600.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">с введёнными</text>
+<polygon points="125,664.0 140.0,652 155,664.0 140.0,676" fill="#fff" stroke="#000"/>
+<rect x="275" y="716" width="190" height="64" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="370.0" y="736.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Добавление признака</text>
+<text x="370.0" y="752.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«подозрительное</text>
+<text x="370.0" y="768.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">описание»</text>
+<polygon points="125,832.0 140.0,820 155,832.0 140.0,844" fill="#fff" stroke="#000"/>
+<circle cx="140.0" cy="897.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="140.0" cy="897.0" r="8.0" fill="#000"/>
+<path d="M140.0,92.0 L140.0,132.0" fill="none" stroke="#000"/>
+<path d="M135.0,123.3 L140.0,132.0 L145.0,123.3" fill="none" stroke="#000"/>
+<path d="M155.0,144.0 L370.0,144.0 L370.0,207.0" fill="none" stroke="#000"/>
+<path d="M365.0,198.3 L370.0,207.0 L375.0,198.3" fill="none" stroke="#000"/>
+<path d="M140.0,156.0 L140.0,196.0" fill="none" stroke="#000"/>
+<path d="M135.0,187.3 L140.0,196.0 L145.0,187.3" fill="none" stroke="#000"/>
+<path d="M140.0,244.0 L140.0,284.0" fill="none" stroke="#000"/>
+<path d="M135.0,275.3 L140.0,284.0 L145.0,275.3" fill="none" stroke="#000"/>
+<path d="M140.0,332.0 L140.0,372.0" fill="none" stroke="#000"/>
+<path d="M135.0,363.3 L140.0,372.0 L145.0,363.3" fill="none" stroke="#000"/>
+<path d="M140.0,420.0 L140.0,460.0" fill="none" stroke="#000"/>
+<path d="M135.0,451.3 L140.0,460.0 L145.0,451.3" fill="none" stroke="#000"/>
+<path d="M140.0,524.0 L140.0,564.0" fill="none" stroke="#000"/>
+<path d="M135.0,555.3 L140.0,564.0 L145.0,555.3" fill="none" stroke="#000"/>
+<path d="M140.0,612.0 L140.0,652.0" fill="none" stroke="#000"/>
+<path d="M135.0,643.3 L140.0,652.0 L145.0,643.3" fill="none" stroke="#000"/>
+<path d="M155.0,664.0 L370.0,664.0 L370.0,716.0" fill="none" stroke="#000"/>
+<path d="M365.0,707.3 L370.0,716.0 L375.0,707.3" fill="none" stroke="#000"/>
+<path d="M140.0,676.0 L140.0,820.0" fill="none" stroke="#000"/>
+<path d="M135.0,811.3 L140.0,820.0 L145.0,811.3" fill="none" stroke="#000"/>
+<path d="M370.0,780.0 L370.0,832.0 L155.0,832.0" fill="none" stroke="#000"/>
+<path d="M163.7,827.0 L155.0,832.0 L163.7,837.0" fill="none" stroke="#000"/>
+<path d="M140.0,844.0 L140.0,884.0" fill="none" stroke="#000"/>
+<path d="M135.0,875.3 L140.0,884.0 L145.0,875.3" fill="none" stroke="#000"/>
+<rect x="162.2" y="124.0" width="95.7" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="210.0" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[описания нет]</text>
+<rect x="145.8" y="161.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="166.0" y="173.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="162.6" y="645.0" width="124.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="225.0" y="657.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[оценка больше 0,5]</text>
+<rect x="145.8" y="682.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="166.0" y="694.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+</svg>

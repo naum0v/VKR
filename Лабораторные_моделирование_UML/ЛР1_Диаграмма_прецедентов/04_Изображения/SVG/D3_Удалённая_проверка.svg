@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="724" viewBox="60 45 1460 724">
+<rect x="60" y="45" width="1460" height="724" fill="#fff"/>
+<ellipse cx="640.0" cy="400.0" rx="130.0" ry="40.0" fill="#fff" stroke="#000"/>
+<text x="640.0" y="396.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Удалённая проверка</text>
+<text x="640.0" y="412.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">объявления</text>
+<line x1="510" y1="445" x2="770" y2="445" stroke="#000"/>
+<text x="515.0" y="462.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Ввод данных</text>
+<text x="515.0" y="480.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Просмотр вердикта</text>
+<ellipse cx="190.0" cy="249.5" rx="110.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="190.0" y="245.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Распознавание текста</text>
+<text x="190.0" y="261.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">со скриншотов</text>
+<ellipse cx="190.0" cy="529.5" rx="110.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="190.0" y="525.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Анализ фото товара из</text>
+<text x="190.0" y="541.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">объявления</text>
+<ellipse cx="640.0" cy="719.5" rx="110.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="640.0" y="715.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Отправка отзыва о</text>
+<text x="640.0" y="731.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">результате</text>
+<ellipse cx="1160.0" cy="140.0" rx="115.0" ry="20.0" fill="#fff" stroke="#000"/>
+<text x="1160.0" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Ввод данных объявления</text>
+<ellipse cx="1160.0" cy="269.5" rx="115.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="1160.0" y="265.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Проверка артикула по</text>
+<text x="1160.0" y="281.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">базе знаний</text>
+<ellipse cx="1160.0" cy="399.5" rx="115.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="1160.0" y="395.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Сравнение цены с</text>
+<text x="1160.0" y="411.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">рыночной</text>
+<ellipse cx="1160.0" cy="530.0" rx="115.0" ry="20.0" fill="#fff" stroke="#000"/>
+<text x="1160.0" y="534.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Анализ текста описания</text>
+<ellipse cx="1160.0" cy="659.5" rx="115.0" ry="29.5" fill="#fff" stroke="#000"/>
+<text x="1160.0" y="655.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Формирование вердикта</text>
+<text x="1160.0" y="671.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">и чек-листа</text>
+<circle cx="640.0" cy="74.8" r="8.8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="640.0" y1="83.6" x2="640.0" y2="111.2" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="620.0" y1="91.6" x2="660.0" y2="91.6" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="640.0" y1="111.2" x2="623.0" y2="135.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="640.0" y1="111.2" x2="657.0" y2="135.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<text x="640.0" y="151.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">Пользователь</text>
+<path d="M640.0,155.0 L640.0,360.0" fill="none" stroke="#000"/>
+<path d="M259.0,273.0 L552.0,371.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M540.2,373.0 L552.0,371.0 L543.7,362.3" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M265.0,508.0 L545.0,427.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M536.4,435.4 L545.0,427.0 L533.3,424.5" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M640.0,690.0 L640.0,489.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M645.6,499.6 L640.0,489.0 L634.4,499.6" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M708.0,366.0 L1122.0,159.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M1115.0,168.8 L1122.0,159.0 L1110.0,158.7" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M741.0,375.0 L1078.0,290.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M1069.1,298.1 L1078.0,290.0 L1066.3,287.1" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M770.0,400.0 L1045.0,400.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M1034.4,405.6 L1045.0,400.0 L1034.4,394.4" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M741.0,425.0 L1094.0,514.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M1082.3,516.9 L1094.0,514.0 L1085.1,505.9" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M770.0,465.0 L1107.0,633.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M1095.0,633.3 L1107.0,633.0 L1100.0,623.2" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M1300.0,376.0 L1257.0,384.0" fill="none" stroke="#000" stroke-dasharray="2 3"/>
+<path d="M1300,330 H1490 L1500,340 V390 H1300 Z" fill="#fff" stroke="#000"/>
+<path d="M1490,330 V340 H1500" fill="none" stroke="#000"/>
+<text x="1306.0" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">Рыночный диапазон цен</text>
+<text x="1306.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">берётся из базы знаний; его</text>
+<text x="1306.0" y="379.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">пополняет эксперт (UC5)</text>
+<text x="410.0" y="220.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«extend»</text>
+<text x="410.0" y="236.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">(Ввод данных)</text>
+<text x="410.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">[загружены скриншоты</text>
+<text x="410.0" y="268.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">объявления]</text>
+<text x="400.0" y="548.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«extend»</text>
+<text x="400.0" y="564.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">(Ввод данных)</text>
+<text x="400.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">[загружены фото товара]</text>
+<text x="770.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«extend»</text>
+<text x="770.0" y="596.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">(Просмотр вердикта)</text>
+<text x="770.0" y="612.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">[нажата «Сообщить о</text>
+<text x="770.0" y="628.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">результате»]</text>
+<text x="901.0" y="239.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="901.0" y="306.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="907.0" y="374.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="924.0" y="443.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+<text x="951.0" y="526.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«include»</text>
+</svg>

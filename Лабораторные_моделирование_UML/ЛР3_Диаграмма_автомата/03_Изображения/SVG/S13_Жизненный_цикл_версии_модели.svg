@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="772" viewBox="40 52 780 772">
+<rect x="40" y="52" width="780" height="772" fill="#fff"/>
+<circle cx="320.0" cy="82.0" r="10.0" fill="#000"/>
+<rect x="183" y="132" width="274" height="52" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="320.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Загружена</text>
+<line x1="183" y1="158" x2="457" y2="158" stroke="#000"/>
+<text x="191.0" y="175.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Проверка формата и совместимости</text>
+<polygon points="306,235.0 320.0,224 334,235.0 320.0,246" fill="#fff" stroke="#000"/>
+<rect x="181" y="286" width="278" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="320.0" y="304.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Проверка качества</text>
+<line x1="181" y1="312" x2="459" y2="312" stroke="#000"/>
+<text x="189.0" y="329.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Расчёт метрик на тестовой выборке</text>
+<text x="189.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">exit/Сохранение F1</text>
+<polygon points="306,420.0 320.0,409 334,420.0 320.0,431" fill="#fff" stroke="#000"/>
+<rect x="560" y="394" width="240" height="52" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="680.0" y="412.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Отклонена</text>
+<line x1="560" y1="420" x2="800" y2="420" stroke="#000"/>
+<text x="568.0" y="437.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Хранение причины отклонения</text>
+<circle cx="680.0" cy="512.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="680.0" cy="512.0" r="8.0" fill="#000"/>
+<rect x="185" y="486" width="270" height="52" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="320.0" y="504.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Готова к установке</text>
+<line x1="185" y1="512" x2="455" y2="512" stroke="#000"/>
+<text x="193.0" y="529.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Ожидание решения администратора</text>
+<rect x="180" y="578" width="280" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="320.0" y="596.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Действующая</text>
+<line x1="180" y1="604" x2="460" y2="604" stroke="#000"/>
+<text x="188.0" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Переключение анализа на версию</text>
+<text x="188.0" y="637.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Обслуживание запросов анализа</text>
+<rect x="209" y="686" width="222" height="52" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="320.0" y="704.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Архивная</text>
+<line x1="209" y1="712" x2="431" y2="712" stroke="#000"/>
+<text x="217.0" y="729.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Хранение весов для отката</text>
+<circle cx="320.0" cy="791.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="320.0" cy="791.0" r="8.0" fill="#000"/>
+<path d="M320.0,92.0 L320.0,132.0" fill="none" stroke="#000"/>
+<path d="M315.0,123.3 L320.0,132.0 L325.0,123.3" fill="none" stroke="#000"/>
+<path d="M320.0,184.0 L320.0,224.0" fill="none" stroke="#000"/>
+<path d="M315.0,215.3 L320.0,224.0 L325.0,215.3" fill="none" stroke="#000"/>
+<path d="M320.0,246.0 L320.0,286.0" fill="none" stroke="#000"/>
+<path d="M315.0,277.3 L320.0,286.0 L325.0,277.3" fill="none" stroke="#000"/>
+<path d="M334.0,235.0 L680.0,235.0 L680.0,394.0" fill="none" stroke="#000"/>
+<path d="M675.0,385.3 L680.0,394.0 L685.0,385.3" fill="none" stroke="#000"/>
+<path d="M320.0,354.0 L320.0,409.0" fill="none" stroke="#000"/>
+<path d="M315.0,400.3 L320.0,409.0 L325.0,400.3" fill="none" stroke="#000"/>
+<path d="M320.0,431.0 L320.0,486.0" fill="none" stroke="#000"/>
+<path d="M315.0,477.3 L320.0,486.0 L325.0,477.3" fill="none" stroke="#000"/>
+<path d="M334.0,420.0 L560.0,420.0" fill="none" stroke="#000"/>
+<path d="M551.3,425.0 L560.0,420.0 L551.3,415.0" fill="none" stroke="#000"/>
+<path d="M680.0,446.0 L680.0,499.0" fill="none" stroke="#000"/>
+<path d="M675.0,490.3 L680.0,499.0 L685.0,490.3" fill="none" stroke="#000"/>
+<path d="M320.0,538.0 L320.0,578.0" fill="none" stroke="#000"/>
+<path d="M315.0,569.3 L320.0,578.0 L325.0,569.3" fill="none" stroke="#000"/>
+<path d="M320.0,646.0 L320.0,686.0" fill="none" stroke="#000"/>
+<path d="M315.0,677.3 L320.0,686.0 L325.0,677.3" fill="none" stroke="#000"/>
+<path d="M209.0,712.0 L60.0,712.0 L60.0,612.0 L180.0,612.0" fill="none" stroke="#000"/>
+<path d="M171.3,617.0 L180.0,612.0 L171.3,607.0" fill="none" stroke="#000"/>
+<path d="M320.0,738.0 L320.0,778.0" fill="none" stroke="#000"/>
+<path d="M315.0,769.3 L320.0,778.0 L325.0,769.3" fill="none" stroke="#000"/>
+<rect x="325.1" y="252.0" width="109.9" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="380.0" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[файл корректен]</text>
+<rect x="341.8" y="216.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="362.0" y="228.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="325.4" y="437.0" width="161.3" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="406.0" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[F1 не ниже действующей]</text>
+<rect x="341.8" y="401.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="362.0" y="413.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="325.6" y="544.0" width="132.7" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="392.0" y="556.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">нажата «Установить»</text>
+<rect x="325.3" y="651.0" width="169.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="410.0" y="663.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">установлена новая версия</text>
+<rect x="99.1" y="693.0" width="101.9" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="150.0" y="705.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">выполнен откат</text>
+<rect x="325.1" y="743.0" width="165.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="408.0" y="755.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">удалена администратором</text>
+</svg>

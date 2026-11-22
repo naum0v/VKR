@@ -1,0 +1,4804 @@
+{
+	"_type": "Project",
+	"_id": "yeSfgMvpQI6TKNEz+Bw=",
+	"name": "Система оценки подлинности автозапчастей",
+	"documentation": "Модель программного обеспечения для оценки подлинности автозапчастей на основе методов нейросетевого анализа (ВКР, РГРТУ). Система задумана как универсальный агрегатор проверки оригинальности запчастей любых брендов; прототип демонстрируется на запчастях концерна Volkswagen (VW, Skoda, Audi) для технического обслуживания: фильтры, масла, свечи, колодки. ЛР1 — функциональная модель: диаграммы вариантов использования.",
+	"ownedElements": [
+		{
+			"_type": "UMLModel",
+			"_id": "8B98BthfQuGbCgR92s0=",
+			"_parent": {
+				"$ref": "yeSfgMvpQI6TKNEz+Bw="
+			},
+			"name": "Use Case View",
+			"documentation": "Функциональная модель системы: акторы, работники системы (эксперт, администратор) и варианты использования. Основная диаграмма и семь диаграмм декомпозиции.",
+			"ownedElements": [
+				{
+					"_type": "UMLActor",
+					"_id": "zuX+dPfBSXSjO5CbjaA=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Пользователь",
+					"documentation": "Зарегистрированный пользователь системы: автовладелец или покупатель запчастей. Проверяет подлинность запчасти до покупки по данным объявления (удалённо) или с товаром в руках (на месте), получает вердикт, чек-лист и план действий, ведёт историю проверок, сообщает о результате покупки. Сервис для пользователя бесплатный. Информация, ассоциированная с актором: учётная запись, проверки с исходными данными, фотографиями и вердиктами.",
+					"ownedElements": [
+						{
+							"_type": "UMLAssociation",
+							"_id": "LAv4CSfWTq2DLe4tvx4=",
+							"_parent": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"documentation": "Отношение ассоциации между актором «Пользователь» и прецедентом «Регистрация и вход в систему» выбрано ненаправленным, потому что актор является активным участником взаимодействия — не только запускает выполнение прецедента, задаёт исходные данные и получает результат, но и участвует в диалоге с программой, реализующей прецедент.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "cKl5MP5vQTypEA2NbCg=",
+								"_parent": {
+									"$ref": "LAv4CSfWTq2DLe4tvx4="
+								},
+								"reference": {
+									"$ref": "zuX+dPfBSXSjO5CbjaA="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "LHZ2/LVgTO+bIyUOoP4=",
+								"_parent": {
+									"$ref": "LAv4CSfWTq2DLe4tvx4="
+								},
+								"reference": {
+									"$ref": "qwykSLPTRuq++uX2OuE="
+								}
+							}
+						},
+						{
+							"_type": "UMLAssociation",
+							"_id": "tWX55OqISsad8oX9NYA=",
+							"_parent": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"documentation": "Отношение ассоциации между актором «Пользователь» и прецедентом «Удалённая проверка объявления» выбрано ненаправленным, потому что актор является активным участником взаимодействия — не только запускает выполнение прецедента, задаёт исходные данные и получает результат, но и участвует в диалоге с программой, реализующей прецедент.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "gFbn1lCvQoSicrSbUh4=",
+								"_parent": {
+									"$ref": "tWX55OqISsad8oX9NYA="
+								},
+								"reference": {
+									"$ref": "zuX+dPfBSXSjO5CbjaA="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "yC4++E/2SdWU1lsaLds=",
+								"_parent": {
+									"$ref": "tWX55OqISsad8oX9NYA="
+								},
+								"reference": {
+									"$ref": "AMpkahMDQg+VZyocQtQ="
+								}
+							}
+						},
+						{
+							"_type": "UMLAssociation",
+							"_id": "P2GY4gNkQSmrKedVtsQ=",
+							"_parent": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"documentation": "Отношение ассоциации между актором «Пользователь» и прецедентом «Проверка товара на месте» выбрано ненаправленным, потому что актор является активным участником взаимодействия — не только запускает выполнение прецедента, задаёт исходные данные и получает результат, но и участвует в диалоге с программой, реализующей прецедент.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "orxPEFjsQr+25iMT9b0=",
+								"_parent": {
+									"$ref": "P2GY4gNkQSmrKedVtsQ="
+								},
+								"reference": {
+									"$ref": "zuX+dPfBSXSjO5CbjaA="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "nWyBJbPWTmGVf9mWmt4=",
+								"_parent": {
+									"$ref": "P2GY4gNkQSmrKedVtsQ="
+								},
+								"reference": {
+									"$ref": "gmR7Lzp5Q8qKREPA38Y="
+								}
+							}
+						},
+						{
+							"_type": "UMLAssociation",
+							"_id": "8ERCLsSQSiiMv3iJBx8=",
+							"_parent": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"documentation": "Отношение ассоциации между актором «Пользователь» и прецедентом «Работа с историей проверок» выбрано ненаправленным, потому что актор является активным участником взаимодействия — не только запускает выполнение прецедента, задаёт исходные данные и получает результат, но и участвует в диалоге с программой, реализующей прецедент.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "oY5lMzEsQsaLjJ0c2GI=",
+								"_parent": {
+									"$ref": "8ERCLsSQSiiMv3iJBx8="
+								},
+								"reference": {
+									"$ref": "zuX+dPfBSXSjO5CbjaA="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "sskcMJzTSk+at+Zv0dE=",
+								"_parent": {
+									"$ref": "8ERCLsSQSiiMv3iJBx8="
+								},
+								"reference": {
+									"$ref": "VHgD/GOrRDqCfJxbCyc="
+								}
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLActor",
+					"_id": "UZL7JDIbQ+iPlbWwHH8=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Почтовый сервис",
+					"documentation": "Внешняя система доставки электронной почты. Отправляет пользователю письма подтверждения адреса и восстановления пароля по запросу прецедента «Регистрация и вход в систему»."
+				},
+				{
+					"_type": "UMLActor",
+					"_id": "BQpgkoXFR2G0pP5ndHc=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Источник рыночных цен",
+					"documentation": "Внешняя система — каталог интернет-магазина запчастей (в прототипе — данные Autodoc), предоставляющая цены по оригинальным артикулам. По запросу прецедента «Ведение базы знаний» отдаёт цены, из которых система рассчитывает рыночный диапазон для каждого артикула. Массовый сбор объявлений с площадок (Avito и др.) не выполняется."
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "K5DKrnwOT2SqORvbpGg=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Эксперт",
+					"documentation": "Работник системы (стереотип worker): специалист по запчастям VAG. Ведёт «цифровую базу знаний» — каталог оригинальных артикулов, визуальные эталоны коробок и деталей, словарь фраз мошенников, рыночные цены — и размечает датасет для обучения нейросетевых моделей на классы «Оригинал», «Подозрительно», «Подделка». Сотрудник является частью системы, а не сторонней сущностью, поэтому изображён классом со стереотипом worker, а не актором.",
+					"stereotype": "worker",
+					"ownedElements": [
+						{
+							"_type": "UMLAssociation",
+							"_id": "BpfimOqqQvapna6IQJg=",
+							"_parent": {
+								"$ref": "K5DKrnwOT2SqORvbpGg="
+							},
+							"documentation": "Отношение ассоциации между актором «Эксперт» и прецедентом «Ведение базы знаний» выбрано ненаправленным, потому что актор является активным участником взаимодействия — не только запускает выполнение прецедента, задаёт исходные данные и получает результат, но и участвует в диалоге с программой, реализующей прецедент.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "xm1UpekdT4Sjex5Q9jY=",
+								"_parent": {
+									"$ref": "BpfimOqqQvapna6IQJg="
+								},
+								"reference": {
+									"$ref": "K5DKrnwOT2SqORvbpGg="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "Ct6UBUKAR12d2uDz76M=",
+								"_parent": {
+									"$ref": "BpfimOqqQvapna6IQJg="
+								},
+								"reference": {
+									"$ref": "toOCs2RuRiGtvciYg7Q="
+								}
+							}
+						},
+						{
+							"_type": "UMLAssociation",
+							"_id": "+SvYhGNeRoiqHIxD2is=",
+							"_parent": {
+								"$ref": "K5DKrnwOT2SqORvbpGg="
+							},
+							"documentation": "Отношение ассоциации между актором «Эксперт» и прецедентом «Разметка датасета» выбрано ненаправленным, потому что актор является активным участником взаимодействия — не только запускает выполнение прецедента, задаёт исходные данные и получает результат, но и участвует в диалоге с программой, реализующей прецедент.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "WpSQXWG6RcilmyA9Nf4=",
+								"_parent": {
+									"$ref": "+SvYhGNeRoiqHIxD2is="
+								},
+								"reference": {
+									"$ref": "K5DKrnwOT2SqORvbpGg="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "ZCaaIRxzSZ+5nvhcGB4=",
+								"_parent": {
+									"$ref": "+SvYhGNeRoiqHIxD2is="
+								},
+								"reference": {
+									"$ref": "/4uF+h11R8aZKEy9l6Y="
+								}
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "apig+IrPThm8ov8snmY=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Администратор",
+					"documentation": "Работник системы (стереотип worker): технический специалист. Ведёт учётные записи пользователей, назначает роль эксперта, устанавливает новые версии нейросетевых моделей после проверки качества, следит за работой сервисов. Учётная запись администратора создаётся при развёртывании системы. Сотрудник является частью системы, а не сторонней сущностью, поэтому изображён классом со стереотипом worker, а не актором.",
+					"stereotype": "worker",
+					"ownedElements": [
+						{
+							"_type": "UMLAssociation",
+							"_id": "CJoP7JJIRESDsRLqSXw=",
+							"_parent": {
+								"$ref": "apig+IrPThm8ov8snmY="
+							},
+							"documentation": "Отношение ассоциации между актором «Администратор» и прецедентом «Администрирование системы» выбрано ненаправленным, потому что актор является активным участником взаимодействия — не только запускает выполнение прецедента, задаёт исходные данные и получает результат, но и участвует в диалоге с программой, реализующей прецедент.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "jXXAVSj8TjK/JHIUbVY=",
+								"_parent": {
+									"$ref": "CJoP7JJIRESDsRLqSXw="
+								},
+								"reference": {
+									"$ref": "apig+IrPThm8ov8snmY="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "he0TTPRFQG2eQvg/aPI=",
+								"_parent": {
+									"$ref": "CJoP7JJIRESDsRLqSXw="
+								},
+								"reference": {
+									"$ref": "fuP15uiWSXSicZPJUEw="
+								}
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "qwykSLPTRuq++uX2OuE=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Регистрация и вход в систему",
+					"documentation": "Базисный прецедент. Создание учётной записи, вход по e-mail и паролю, восстановление пароля. Учётная запись нужна для истории проверок и ограничения частоты запросов к нейросетевым моделям.",
+					"extensionPoints": [
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "e+mU9RIvSYmSYHRX7W4=",
+							"_parent": {
+								"$ref": "qwykSLPTRuq++uX2OuE="
+							},
+							"name": "Выбор действия"
+						}
+					],
+					"ownedElements": [
+						{
+							"_type": "UMLAssociation",
+							"_id": "vDI1mVqpTyiJuqmkQWQ=",
+							"_parent": {
+								"$ref": "qwykSLPTRuq++uX2OuE="
+							},
+							"documentation": "Отношение ассоциации выбрано направленным от прецедента «Регистрация и вход в систему» к актору «Почтовый сервис», потому что актор — внешняя система-поставщик: прецедент передаёт ей запрос и получает результат, диалога нет.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "593H7VhYSVyvp9jaIRc=",
+								"_parent": {
+									"$ref": "vDI1mVqpTyiJuqmkQWQ="
+								},
+								"reference": {
+									"$ref": "qwykSLPTRuq++uX2OuE="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "xWbHR4VEQqqMZ9puByM=",
+								"_parent": {
+									"$ref": "vDI1mVqpTyiJuqmkQWQ="
+								},
+								"reference": {
+									"$ref": "UZL7JDIbQ+iPlbWwHH8="
+								},
+								"navigable": "navigable"
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "AMpkahMDQg+VZyocQtQ=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Удалённая проверка объявления",
+					"documentation": "Базисный прецедент (сценарий «до покупки, из дома»). Пользователь вводит данные объявления: название, артикул, цену, описание продавца, скриншоты и фото товара. Система проверяет артикул по базе знаний, сравнивает цену с рыночным диапазоном, анализирует текст описания (ruBERT, NER) и выдаёт вердикт о риске подделки и чек-лист того, что проверить при получении товара.",
+					"extensionPoints": [
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "6bCocm4OQ9qiPhGZk7E=",
+							"_parent": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"name": "Ввод данных"
+						},
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "NvJXNa5bT36qf1Sz6jk=",
+							"_parent": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"name": "Просмотр вердикта"
+						}
+					],
+					"ownedElements": [
+						{
+							"_type": "UMLInclude",
+							"_id": "iQkKskO3QJ6Sgpm0QX0=",
+							"_parent": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"source": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"target": {
+								"$ref": "DCh08aApTjelrUUhVYo="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Удалённая проверка объявления» и «Ввод данных объявления» выбран «include», потому что при реализации прецедента «Удалённая проверка объявления» функциональность прецедента «Ввод данных объявления» используется безусловно."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "zNAepibHRAKBSGvsOOc=",
+							"_parent": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"source": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"target": {
+								"$ref": "YnZz86B0RQCq+iXMgEw="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Удалённая проверка объявления» и «Проверка артикула по базе знаний» выбран «include», потому что при реализации прецедента «Удалённая проверка объявления» функциональность прецедента «Проверка артикула по базе знаний» используется безусловно."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "db1HLzs+R7ybmleXHEE=",
+							"_parent": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"source": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"target": {
+								"$ref": "FU/mx0/2TRaVkugzRr0="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Удалённая проверка объявления» и «Сравнение цены с рыночной» выбран «include», потому что при реализации прецедента «Удалённая проверка объявления» функциональность прецедента «Сравнение цены с рыночной» используется безусловно."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "6oE2P+QXT1apY1liejk=",
+							"_parent": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"source": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"target": {
+								"$ref": "h2QBI2fXQZqvsnhylTo="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Удалённая проверка объявления» и «Анализ текста описания» выбран «include», потому что при реализации прецедента «Удалённая проверка объявления» функциональность прецедента «Анализ текста описания» используется безусловно."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "Agrh/7eBTaKC1MVSOoI=",
+							"_parent": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"source": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"target": {
+								"$ref": "lbH094joQEK/dFbwAVQ="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Удалённая проверка объявления» и «Формирование вердикта и чек-листа» выбран «include», потому что при реализации прецедента «Удалённая проверка объявления» функциональность прецедента «Формирование вердикта и чек-листа» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "gmR7Lzp5Q8qKREPA38Y=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Проверка товара на месте",
+					"documentation": "Базисный прецедент (сценарий «в магазине, у дилера, в пункте выдачи»). Пользователь фотографирует упаковку: система проверяет полиграфию, шрифты и наклейку Tested.Genuine. Затем пользователь вскрывает коробку и фотографирует саму деталь: система сравнивает её с эталоном (защита от «пересорта»). Результат — итоговая оценка «Можно брать», «Требует проверки» или «Отказаться» и пошаговый план действий.",
+					"extensionPoints": [
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "NS5M3hX+TWSiM+n/XE0=",
+							"_parent": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"name": "Анализ упаковки"
+						},
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "W1wcVZg/TXepm5OB47k=",
+							"_parent": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"name": "Выбор этапа"
+						},
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "HABWHzjgRhOr1/Q+NUA=",
+							"_parent": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"name": "Просмотр оценки"
+						}
+					],
+					"ownedElements": [
+						{
+							"_type": "UMLInclude",
+							"_id": "6Oz3RCAISICXkzRVXKE=",
+							"_parent": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"source": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"target": {
+								"$ref": "sptsJARiSIiho1FP9Gg="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Проверка товара на месте» и «Съёмка упаковки» выбран «include», потому что при реализации прецедента «Проверка товара на месте» функциональность прецедента «Съёмка упаковки» используется безусловно."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "1FMIc5ApSISTVVT9Cq8=",
+							"_parent": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"source": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"target": {
+								"$ref": "LH7ekitZRBu7xbzmAes="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Проверка товара на месте» и «Анализ полиграфии упаковки» выбран «include», потому что при реализации прецедента «Проверка товара на месте» функциональность прецедента «Анализ полиграфии упаковки» используется безусловно."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "j7Q0dvgOTUKFmRJJ810=",
+							"_parent": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"source": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"target": {
+								"$ref": "rvIrKp51RbOD2YmRNW4="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Проверка товара на месте» и «Формирование итоговой оценки и плана действий» выбран «include», потому что при реализации прецедента «Проверка товара на месте» функциональность прецедента «Формирование итоговой оценки и плана действий» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "VHgD/GOrRDqCfJxbCyc=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Работа с историей проверок",
+					"documentation": "Базисный прецедент. Просмотр списка выполненных проверок с вердиктами, открытие отчёта, удаление проверки, переход от удалённой проверки к проверке на месте по сохранённому чек-листу.",
+					"extensionPoints": [
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "W/I+RQPOQhOvkkJDaXA=",
+							"_parent": {
+								"$ref": "VHgD/GOrRDqCfJxbCyc="
+							},
+							"name": "Выбор действия"
+						}
+					],
+					"ownedElements": [
+						{
+							"_type": "UMLInclude",
+							"_id": "gUDmvITjQN+q1QR3+5s=",
+							"_parent": {
+								"$ref": "VHgD/GOrRDqCfJxbCyc="
+							},
+							"source": {
+								"$ref": "VHgD/GOrRDqCfJxbCyc="
+							},
+							"target": {
+								"$ref": "MIX47bb4R7OMMcc70IA="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Работа с историей проверок» и «Просмотр списка проверок» выбран «include», потому что при реализации прецедента «Работа с историей проверок» функциональность прецедента «Просмотр списка проверок» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "toOCs2RuRiGtvciYg7Q=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Ведение базы знаний",
+					"documentation": "Базисный прецедент. Ведение «цифрового профиля» каждой детали: каталог оригинальных артикулов и категорий, визуальные эталоны коробок и деталей, словарь подозрительных фраз, рыночные цены, получаемые от источника цен.",
+					"extensionPoints": [
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "xfpQBeitQgGv2gVOkAc=",
+							"_parent": {
+								"$ref": "toOCs2RuRiGtvciYg7Q="
+							},
+							"name": "Выбор раздела"
+						}
+					],
+					"ownedElements": [
+						{
+							"_type": "UMLAssociation",
+							"_id": "NKvwVcnuSfmLf0kcc0A=",
+							"_parent": {
+								"$ref": "toOCs2RuRiGtvciYg7Q="
+							},
+							"documentation": "Отношение ассоциации выбрано направленным от прецедента «Ведение базы знаний» к актору «Источник рыночных цен», потому что актор — внешняя система-поставщик: прецедент передаёт ей запрос и получает результат, диалога нет.",
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "VCCGrZTiSNiNMsrUo8I=",
+								"_parent": {
+									"$ref": "NKvwVcnuSfmLf0kcc0A="
+								},
+								"reference": {
+									"$ref": "toOCs2RuRiGtvciYg7Q="
+								}
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "l715LJVfSlCeoy1bIF8=",
+								"_parent": {
+									"$ref": "NKvwVcnuSfmLf0kcc0A="
+								},
+								"reference": {
+									"$ref": "BQpgkoXFR2G0pP5ndHc="
+								},
+								"navigable": "navigable"
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "/4uF+h11R8aZKEy9l6Y=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Разметка датасета",
+					"documentation": "Базисный прецедент. Пополнение и разметка датасета: примеры с форумов и официальных сайтов и отзывы пользователей размечаются на классы «Оригинал», «Подозрительно», «Подделка»; из размеченных примеров формируется обучающая выборка. Открытые датасеты используются для предобучения.",
+					"extensionPoints": [
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "v+k7GDvBRE6Zku9gH7w=",
+							"_parent": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"name": "Выбор действия"
+						},
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "Vcw66CzlT6e11pN3eVc=",
+							"_parent": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"name": "Разметка примера"
+						}
+					],
+					"ownedElements": [
+						{
+							"_type": "UMLInclude",
+							"_id": "InWg1TKWQoSlG9hf4dw=",
+							"_parent": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"source": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"target": {
+								"$ref": "/6jD7MJoSKC9idl/8f8="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Разметка датасета» и «Выбор примера из очереди разметки» выбран «include», потому что при реализации прецедента «Разметка датасета» функциональность прецедента «Выбор примера из очереди разметки» используется безусловно."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "pnk1uNBPSoiLPudk9Uo=",
+							"_parent": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"source": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"target": {
+								"$ref": "xnYIQe1AS2iI8tLN6LM="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Разметка датасета» и «Присвоение класса примеру» выбран «include», потому что при реализации прецедента «Разметка датасета» функциональность прецедента «Присвоение класса примеру» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "fuP15uiWSXSicZPJUEw=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Администрирование системы",
+					"documentation": "Базисный прецедент. Техническое обслуживание: учётные записи пользователей, роли экспертов, установка новых версий нейросетевых моделей после проверки качества, мониторинг сервисов. Изменения записываются в журнал аудита.",
+					"extensionPoints": [
+						{
+							"_type": "UMLExtensionPoint",
+							"_id": "M4x0+VL2TC26hywIY8w=",
+							"_parent": {
+								"$ref": "fuP15uiWSXSicZPJUEw="
+							},
+							"name": "Выбор раздела"
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "5UTykFsKTsCNy7P2LnY=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Регистрация учётной записи",
+					"documentation": "Ввод e-mail и пароля, проверка уникальности адреса, создание учётной записи.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "ssTcGWu1RamYAcQMgX0=",
+							"_parent": {
+								"$ref": "5UTykFsKTsCNy7P2LnY="
+							},
+							"source": {
+								"$ref": "5UTykFsKTsCNy7P2LnY="
+							},
+							"target": {
+								"$ref": "qwykSLPTRuq++uX2OuE="
+							},
+							"condition": "выбрана регистрация",
+							"extensionLocations": [
+								{
+									"$ref": "e+mU9RIvSYmSYHRX7W4="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Регистрация и вход в систему» и «Регистрация учётной записи» выбран «extend», потому что при реализации прецедента «Регистрация и вход в систему» функциональность прецедента «Регистрация учётной записи» используется только при выполнении условия: выбрана регистрация."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "6sEctTy4QcqRBKbKXe8=",
+							"_parent": {
+								"$ref": "5UTykFsKTsCNy7P2LnY="
+							},
+							"source": {
+								"$ref": "5UTykFsKTsCNy7P2LnY="
+							},
+							"target": {
+								"$ref": "71ZlV26gQf2aK4CTFhk="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Регистрация учётной записи» и «Отправка письма пользователю» выбран «include», потому что при реализации прецедента «Регистрация учётной записи» функциональность прецедента «Отправка письма пользователю» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "eonu00F/SMWJnIFRH5w=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Вход по e-mail и паролю",
+					"documentation": "Проверка учётных данных пользователя.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "OxZb5XvnQheZJ66Q1bo=",
+							"_parent": {
+								"$ref": "eonu00F/SMWJnIFRH5w="
+							},
+							"source": {
+								"$ref": "eonu00F/SMWJnIFRH5w="
+							},
+							"target": {
+								"$ref": "qwykSLPTRuq++uX2OuE="
+							},
+							"condition": "выбран вход",
+							"extensionLocations": [
+								{
+									"$ref": "e+mU9RIvSYmSYHRX7W4="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Регистрация и вход в систему» и «Вход по e-mail и паролю» выбран «extend», потому что при реализации прецедента «Регистрация и вход в систему» функциональность прецедента «Вход по e-mail и паролю» используется только при выполнении условия: выбран вход."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "8VpcG96sRUmtO+8z0kU=",
+							"_parent": {
+								"$ref": "eonu00F/SMWJnIFRH5w="
+							},
+							"source": {
+								"$ref": "eonu00F/SMWJnIFRH5w="
+							},
+							"target": {
+								"$ref": "6Xi8nQPSSWuQ3uEGzgc="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Вход по e-mail и паролю» и «Выдача токенов доступа» выбран «include», потому что при реализации прецедента «Вход по e-mail и паролю» функциональность прецедента «Выдача токенов доступа» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "YS+W5L9eRS2pH3zlNo0=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Восстановление пароля",
+					"documentation": "Отправка ссылки сброса и установка нового пароля.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "71lYycFMQJG61N7EdV8=",
+							"_parent": {
+								"$ref": "YS+W5L9eRS2pH3zlNo0="
+							},
+							"source": {
+								"$ref": "YS+W5L9eRS2pH3zlNo0="
+							},
+							"target": {
+								"$ref": "qwykSLPTRuq++uX2OuE="
+							},
+							"condition": "нажата «Забыли пароль?»",
+							"extensionLocations": [
+								{
+									"$ref": "e+mU9RIvSYmSYHRX7W4="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Регистрация и вход в систему» и «Восстановление пароля» выбран «extend», потому что при реализации прецедента «Регистрация и вход в систему» функциональность прецедента «Восстановление пароля» используется только при выполнении условия: нажата «Забыли пароль?»."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "PvPT51a0RmSkuHhLfpM=",
+							"_parent": {
+								"$ref": "YS+W5L9eRS2pH3zlNo0="
+							},
+							"source": {
+								"$ref": "YS+W5L9eRS2pH3zlNo0="
+							},
+							"target": {
+								"$ref": "71ZlV26gQf2aK4CTFhk="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Восстановление пароля» и «Отправка письма пользователю» выбран «include», потому что при реализации прецедента «Восстановление пароля» функциональность прецедента «Отправка письма пользователю» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "71ZlV26gQf2aK4CTFhk=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Отправка письма пользователю",
+					"documentation": "Формирование письма (подтверждение адреса или сброс пароля) и передача его почтовому сервису."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "6Xi8nQPSSWuQ3uEGzgc=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Выдача токенов доступа",
+					"documentation": "Выдача короткоживущего токена доступа JWT и токена обновления."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "DCh08aApTjelrUUhVYo=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Ввод данных объявления",
+					"documentation": "Ввод названия товара, артикула, цены, описания продавца и ссылки на объявление; загрузка скриншотов и фото товара из объявления."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "YnZz86B0RQCq+iXMgEw=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Проверка артикула по базе знаний",
+					"documentation": "Поиск артикула в каталоге оригинальных артикулов: существует ли он, к какой категории и бренду относится, совпадает ли с названием товара."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "FU/mx0/2TRaVkugzRr0=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Сравнение цены с рыночной",
+					"documentation": "Сравнение цены объявления с рыночным диапазоном артикула из базы знаний; цена ниже нижней границы диапазона — «красный флаг»."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "h2QBI2fXQZqvsnhylTo=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Анализ текста описания",
+					"documentation": "Анализ описания продавца моделью ruBERT: подозрительные фразы («аналог оригинала», «качество оригинал»), ошибки, несоответствия; извлечение артикулов, бренда и заявленной гарантии (NER)."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "lbH094joQEK/dFbwAVQ=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Формирование вердикта и чек-листа",
+					"documentation": "Объединение признаков в оценку риска подделки («Низкий», «Средний», «Высокий» риск) с объяснением и выдача чек-листа проверки при получении товара — даже при низком риске, чтобы не купить «перепаковку»."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "+Ef1aksmQcCnrA0QGPc=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Распознавание текста со скриншотов",
+					"documentation": "Извлечение текста объявления (название, артикул, цена, описание) со скриншотов распознаванием текста (OCR), чтобы пользователю не перепечатывать его.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "jqzmQHqLQEiQEi3DWVQ=",
+							"_parent": {
+								"$ref": "+Ef1aksmQcCnrA0QGPc="
+							},
+							"source": {
+								"$ref": "+Ef1aksmQcCnrA0QGPc="
+							},
+							"target": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"condition": "загружены скриншоты объявления",
+							"extensionLocations": [
+								{
+									"$ref": "6bCocm4OQ9qiPhGZk7E="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Удалённая проверка объявления» и «Распознавание текста со скриншотов» выбран «extend», потому что при реализации прецедента «Удалённая проверка объявления» функциональность прецедента «Распознавание текста со скриншотов» используется только при выполнении условия: загружены скриншоты объявления."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "F1m4GoFUSTmCblUBkYE=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Анализ фото товара из объявления",
+					"documentation": "Предварительная проверка фото упаковки из объявления той же моделью анализа полиграфии, что и при проверке на месте; качество фото объявления ниже, поэтому вес признака меньше.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "Y7m/9Ef3Q5WuwdS/Hoo=",
+							"_parent": {
+								"$ref": "F1m4GoFUSTmCblUBkYE="
+							},
+							"source": {
+								"$ref": "F1m4GoFUSTmCblUBkYE="
+							},
+							"target": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"condition": "загружены фото товара",
+							"extensionLocations": [
+								{
+									"$ref": "6bCocm4OQ9qiPhGZk7E="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Удалённая проверка объявления» и «Анализ фото товара из объявления» выбран «extend», потому что при реализации прецедента «Удалённая проверка объявления» функциональность прецедента «Анализ фото товара из объявления» используется только при выполнении условия: загружены фото товара."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "cO998e8uTIylbT5QkeY=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Отправка отзыва о результате",
+					"documentation": "Пользователь сообщает, оказался ли товар оригиналом, и при согласии передаёт фото; пример попадает в очередь разметки датасета.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "3xm76Ey/SVaTJgt6eeM=",
+							"_parent": {
+								"$ref": "cO998e8uTIylbT5QkeY="
+							},
+							"source": {
+								"$ref": "cO998e8uTIylbT5QkeY="
+							},
+							"target": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"condition": "нажата «Сообщить о результате»",
+							"extensionLocations": [
+								{
+									"$ref": "NvJXNa5bT36qf1Sz6jk="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Удалённая проверка объявления» и «Отправка отзыва о результате» выбран «extend», потому что при реализации прецедента «Удалённая проверка объявления» функциональность прецедента «Отправка отзыва о результате» используется только при выполнении условия: нажата «Сообщить о результате»."
+						},
+						{
+							"_type": "UMLExtend",
+							"_id": "+9s1f5F5SWOv3Vx5J1g=",
+							"_parent": {
+								"$ref": "cO998e8uTIylbT5QkeY="
+							},
+							"source": {
+								"$ref": "cO998e8uTIylbT5QkeY="
+							},
+							"target": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"condition": "нажата «Сообщить о результате»",
+							"extensionLocations": [
+								{
+									"$ref": "HABWHzjgRhOr1/Q+NUA="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Проверка товара на месте» и «Отправка отзыва о результате» выбран «extend», потому что при реализации прецедента «Проверка товара на месте» функциональность прецедента «Отправка отзыва о результате» используется только при выполнении условия: нажата «Сообщить о результате»."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "sptsJARiSIiho1FP9Gg=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Съёмка упаковки",
+					"documentation": "Фотографирование коробки камерой телефона со всех сторон по подсказкам: лицевая сторона, наклейка, торцы с маркировкой."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "LH7ekitZRBu7xbzmAes=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Анализ полиграфии упаковки",
+					"documentation": "Проверка нейросетью (CNN/ViT) качества печати, шрифтов, микрошрифтов, цветов и логотипов в сравнении с эталонами коробок для данного артикула."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "Xb39YzHSQbS2qUaNOxk=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Проверка целостности наклейки Tested.Genuine",
+					"documentation": "Проверка визуальной целостности наклейки: нет ли следов переклейки, повреждений, несовпадения шрифта и голографических элементов.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "T/m92RSmS/W4YBZWqas=",
+							"_parent": {
+								"$ref": "Xb39YzHSQbS2qUaNOxk="
+							},
+							"source": {
+								"$ref": "Xb39YzHSQbS2qUaNOxk="
+							},
+							"target": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"condition": "на упаковке есть наклейка Tested.Genuine",
+							"extensionLocations": [
+								{
+									"$ref": "NS5M3hX+TWSiM+n/XE0="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Проверка товара на месте» и «Проверка целостности наклейки Tested.Genuine» выбран «extend», потому что при реализации прецедента «Проверка товара на месте» функциональность прецедента «Проверка целостности наклейки Tested.Genuine» используется только при выполнении условия: на упаковке есть наклейка Tested.Genuine."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "diM4iSXPRJyyHXarb+s=",
+							"_parent": {
+								"$ref": "Xb39YzHSQbS2qUaNOxk="
+							},
+							"source": {
+								"$ref": "Xb39YzHSQbS2qUaNOxk="
+							},
+							"target": {
+								"$ref": "546v8L/KR+6Pk/G/3zk="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Проверка целостности наклейки Tested.Genuine» и «Выдача инструкции проверки кода» выбран «include», потому что при реализации прецедента «Проверка целостности наклейки Tested.Genuine» функциональность прецедента «Выдача инструкции проверки кода» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "546v8L/KR+6Pk/G/3zk=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Выдача инструкции проверки кода",
+					"documentation": "Выдача ссылки на официальный сайт проверки и инструкции ввода 15-значного кода с наклейки: база кодов закрыта производителем, поэтому код система сама не проверяет."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "U9V35KwLQXK95Y2kpkg=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Учёт исключений маркировки",
+					"documentation": "Учёт случаев, когда наклейки Tested.Genuine нет на оригинальном товаре: выпуск до 2018 года, детали для ЕАЭС с маркировкой EAC, параллельный импорт. Отсутствие наклейки само по себе не считается признаком подделки.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "JJ4F4PR2Q72Q7yACMEU=",
+							"_parent": {
+								"$ref": "U9V35KwLQXK95Y2kpkg="
+							},
+							"source": {
+								"$ref": "U9V35KwLQXK95Y2kpkg="
+							},
+							"target": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"condition": "наклейки нет",
+							"extensionLocations": [
+								{
+									"$ref": "NS5M3hX+TWSiM+n/XE0="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Проверка товара на месте» и «Учёт исключений маркировки» выбран «extend», потому что при реализации прецедента «Проверка товара на месте» функциональность прецедента «Учёт исключений маркировки» используется только при выполнении условия: наклейки нет."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "562htBCwQN67x3L7pQE=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Анализ самой детали",
+					"documentation": "Тонкий анализ (fine-grained CV) фото извлечённой из коробки детали: тип нанесения маркировки (выбита или выжжена лазером, а не напечатана), качество литья, цвет материалов, микронасечки.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "jErzkJRoRHaCiX0iyrg=",
+							"_parent": {
+								"$ref": "562htBCwQN67x3L7pQE="
+							},
+							"source": {
+								"$ref": "562htBCwQN67x3L7pQE="
+							},
+							"target": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"condition": "коробка вскрыта, деталь сфотографирована",
+							"extensionLocations": [
+								{
+									"$ref": "W1wcVZg/TXepm5OB47k="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Проверка товара на месте» и «Анализ самой детали» выбран «extend», потому что при реализации прецедента «Проверка товара на месте» функциональность прецедента «Анализ самой детали» используется только при выполнении условия: коробка вскрыта, деталь сфотографирована."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "VtmGfCYVQJ2Pj2kLKx0=",
+							"_parent": {
+								"$ref": "562htBCwQN67x3L7pQE="
+							},
+							"source": {
+								"$ref": "562htBCwQN67x3L7pQE="
+							},
+							"target": {
+								"$ref": "anxfNEyxS0mu2r+S7hE="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Анализ самой детали» и «Сравнение детали с эталоном» выбран «include», потому что при реализации прецедента «Анализ самой детали» функциональность прецедента «Сравнение детали с эталоном» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "anxfNEyxS0mu2r+S7hE=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Сравнение детали с эталоном",
+					"documentation": "Сравнение признаков детали с визуальными эталонами оригинальной детали этого артикула из базы знаний."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "rvIrKp51RbOD2YmRNW4=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Формирование итоговой оценки и плана действий",
+					"documentation": "Объединение результатов анализа упаковки и детали в итоговую оценку «Можно брать», «Требует проверки» или «Отказаться» с пошаговым планом действий."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "MIX47bb4R7OMMcc70IA=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Просмотр списка проверок",
+					"documentation": "Список проверок пользователя с датой, артикулом, видом проверки и вердиктом."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "2/Cu+7bkTju6LHu+Tzo=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Открытие отчёта о проверке",
+					"documentation": "Открытие отчёта: исходные данные, найденные признаки, вердикт, чек-лист.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "6nf8Mcr+S6i7kRAAYAw=",
+							"_parent": {
+								"$ref": "2/Cu+7bkTju6LHu+Tzo="
+							},
+							"source": {
+								"$ref": "2/Cu+7bkTju6LHu+Tzo="
+							},
+							"target": {
+								"$ref": "VHgD/GOrRDqCfJxbCyc="
+							},
+							"condition": "выбрана проверка в списке",
+							"extensionLocations": [
+								{
+									"$ref": "W/I+RQPOQhOvkkJDaXA="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Работа с историей проверок» и «Открытие отчёта о проверке» выбран «extend», потому что при реализации прецедента «Работа с историей проверок» функциональность прецедента «Открытие отчёта о проверке» используется только при выполнении условия: выбрана проверка в списке."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "gvy6JNXcSDu5EoyMq2Y=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Удаление проверки",
+					"documentation": "Удаление проверки и её фотографий после подтверждения.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "/b6lI3rbTUWezFlewuE=",
+							"_parent": {
+								"$ref": "gvy6JNXcSDu5EoyMq2Y="
+							},
+							"source": {
+								"$ref": "gvy6JNXcSDu5EoyMq2Y="
+							},
+							"target": {
+								"$ref": "VHgD/GOrRDqCfJxbCyc="
+							},
+							"condition": "нажата «Удалить», удаление подтверждено",
+							"extensionLocations": [
+								{
+									"$ref": "W/I+RQPOQhOvkkJDaXA="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Работа с историей проверок» и «Удаление проверки» выбран «extend», потому что при реализации прецедента «Работа с историей проверок» функциональность прецедента «Удаление проверки» используется только при выполнении условия: нажата «Удалить», удаление подтверждено."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "UuXiUE1nS7q2sTCTJJo=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Переход к проверке на месте по чек-листу",
+					"documentation": "Запуск проверки на месте для товара из удалённой проверки: артикул и чек-лист переносятся в новую проверку.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "+IH4B/PvT4C25VvMYfQ=",
+							"_parent": {
+								"$ref": "UuXiUE1nS7q2sTCTJJo="
+							},
+							"source": {
+								"$ref": "UuXiUE1nS7q2sTCTJJo="
+							},
+							"target": {
+								"$ref": "VHgD/GOrRDqCfJxbCyc="
+							},
+							"condition": "удалённая проверка, нажата «Проверить на месте»",
+							"extensionLocations": [
+								{
+									"$ref": "W/I+RQPOQhOvkkJDaXA="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Работа с историей проверок» и «Переход к проверке на месте по чек-листу» выбран «extend», потому что при реализации прецедента «Работа с историей проверок» функциональность прецедента «Переход к проверке на месте по чек-листу» используется только при выполнении условия: удалённая проверка, нажата «Проверить на месте»."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "AETc9WnoTa+3lfDuaac=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Ведение каталога артикулов",
+					"documentation": "Добавление и правка оригинальных артикулов: бренд, категория (фильтр, масло, свеча, колодки), применимость, замены артикула.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "3qtvk4ZLSpimdhk6I+k=",
+							"_parent": {
+								"$ref": "AETc9WnoTa+3lfDuaac="
+							},
+							"source": {
+								"$ref": "AETc9WnoTa+3lfDuaac="
+							},
+							"target": {
+								"$ref": "toOCs2RuRiGtvciYg7Q="
+							},
+							"condition": "выбран раздел «Артикулы»",
+							"extensionLocations": [
+								{
+									"$ref": "xfpQBeitQgGv2gVOkAc="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Ведение базы знаний» и «Ведение каталога артикулов» выбран «extend», потому что при реализации прецедента «Ведение базы знаний» функциональность прецедента «Ведение каталога артикулов» используется только при выполнении условия: выбран раздел «Артикулы»."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "pjlj55ipQTmMLKUY0o8=",
+							"_parent": {
+								"$ref": "AETc9WnoTa+3lfDuaac="
+							},
+							"source": {
+								"$ref": "AETc9WnoTa+3lfDuaac="
+							},
+							"target": {
+								"$ref": "SNrXp7PcQSyfV0TEJ+4="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Ведение каталога артикулов» и «Запись в журнал аудита» выбран «include», потому что при реализации прецедента «Ведение каталога артикулов» функциональность прецедента «Запись в журнал аудита» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "0uDGK8IqQFKqOg8ehoI=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Загрузка визуальных эталонов",
+					"documentation": "Загрузка фото оригинальных коробок и деталей для артикула с отметкой ключевых признаков (гравировка, литьё, шрифт наклейки).",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "80LKnLJAQ+2DN4/Kce4=",
+							"_parent": {
+								"$ref": "0uDGK8IqQFKqOg8ehoI="
+							},
+							"source": {
+								"$ref": "0uDGK8IqQFKqOg8ehoI="
+							},
+							"target": {
+								"$ref": "toOCs2RuRiGtvciYg7Q="
+							},
+							"condition": "выбран раздел «Эталоны»",
+							"extensionLocations": [
+								{
+									"$ref": "xfpQBeitQgGv2gVOkAc="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Ведение базы знаний» и «Загрузка визуальных эталонов» выбран «extend», потому что при реализации прецедента «Ведение базы знаний» функциональность прецедента «Загрузка визуальных эталонов» используется только при выполнении условия: выбран раздел «Эталоны»."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "0olqplHmSLOu3s1YZl8=",
+							"_parent": {
+								"$ref": "0uDGK8IqQFKqOg8ehoI="
+							},
+							"source": {
+								"$ref": "0uDGK8IqQFKqOg8ehoI="
+							},
+							"target": {
+								"$ref": "SNrXp7PcQSyfV0TEJ+4="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Загрузка визуальных эталонов» и «Запись в журнал аудита» выбран «include», потому что при реализации прецедента «Загрузка визуальных эталонов» функциональность прецедента «Запись в журнал аудита» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "IF2UY/SaSs63JEawLng=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Ведение словаря подозрительных фраз",
+					"documentation": "Добавление и удаление фраз-маркеров, которые используют продавцы подделок, с весом признака.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "S7SdEpj4SueQy84q5b8=",
+							"_parent": {
+								"$ref": "IF2UY/SaSs63JEawLng="
+							},
+							"source": {
+								"$ref": "IF2UY/SaSs63JEawLng="
+							},
+							"target": {
+								"$ref": "toOCs2RuRiGtvciYg7Q="
+							},
+							"condition": "выбран раздел «Словарь»",
+							"extensionLocations": [
+								{
+									"$ref": "xfpQBeitQgGv2gVOkAc="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Ведение базы знаний» и «Ведение словаря подозрительных фраз» выбран «extend», потому что при реализации прецедента «Ведение базы знаний» функциональность прецедента «Ведение словаря подозрительных фраз» используется только при выполнении условия: выбран раздел «Словарь»."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "OGDtPV+6QwSNMEgv77U=",
+							"_parent": {
+								"$ref": "IF2UY/SaSs63JEawLng="
+							},
+							"source": {
+								"$ref": "IF2UY/SaSs63JEawLng="
+							},
+							"target": {
+								"$ref": "SNrXp7PcQSyfV0TEJ+4="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Ведение словаря подозрительных фраз» и «Запись в журнал аудита» выбран «include», потому что при реализации прецедента «Ведение словаря подозрительных фраз» функциональность прецедента «Запись в журнал аудита» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "jhJwDDCGRYCSxbpLlY0=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Обновление рыночных цен",
+					"documentation": "Запрос цен по артикулам у источника рыночных цен и пересчёт рыночного диапазона (нижняя и верхняя границы).",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "arkaV4uOT2O55CNq468=",
+							"_parent": {
+								"$ref": "jhJwDDCGRYCSxbpLlY0="
+							},
+							"source": {
+								"$ref": "jhJwDDCGRYCSxbpLlY0="
+							},
+							"target": {
+								"$ref": "toOCs2RuRiGtvciYg7Q="
+							},
+							"condition": "выбран раздел «Цены»",
+							"extensionLocations": [
+								{
+									"$ref": "xfpQBeitQgGv2gVOkAc="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Ведение базы знаний» и «Обновление рыночных цен» выбран «extend», потому что при реализации прецедента «Ведение базы знаний» функциональность прецедента «Обновление рыночных цен» используется только при выполнении условия: выбран раздел «Цены»."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "/6jD7MJoSKC9idl/8f8=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Выбор примера из очереди разметки",
+					"documentation": "Получение следующего неразмеченного примера: отзыв пользователя или пример из открытого источника."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "xnYIQe1AS2iI8tLN6LM=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Присвоение класса примеру",
+					"documentation": "Присвоение примеру класса «Оригинал», «Подозрительно» или «Подделка» с указанием артикула."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "XNw0JuenSLWfsZCCbdI=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Добавление примеров из открытых источников",
+					"documentation": "Загрузка примеров с форумов (сравнения подделок и оригиналов) и официальных сайтов с указанием источника.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "QHnUVJfZRNWEwSMHfkM=",
+							"_parent": {
+								"$ref": "XNw0JuenSLWfsZCCbdI="
+							},
+							"source": {
+								"$ref": "XNw0JuenSLWfsZCCbdI="
+							},
+							"target": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"condition": "нажата «Добавить примеры»",
+							"extensionLocations": [
+								{
+									"$ref": "v+k7GDvBRE6Zku9gH7w="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Разметка датасета» и «Добавление примеров из открытых источников» выбран «extend», потому что при реализации прецедента «Разметка датасета» функциональность прецедента «Добавление примеров из открытых источников» используется только при выполнении условия: нажата «Добавить примеры»."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "zCygEwrJTBKBlE4cmyk=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Выделение области признака на изображении",
+					"documentation": "Выделение рамкой на фото области, по которой видно отличие: маркировка, литьё, шрифт, наклейка.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "P66H6vi9QrWBSYkYSOY=",
+							"_parent": {
+								"$ref": "zCygEwrJTBKBlE4cmyk="
+							},
+							"source": {
+								"$ref": "zCygEwrJTBKBlE4cmyk="
+							},
+							"target": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"condition": "пример содержит фото",
+							"extensionLocations": [
+								{
+									"$ref": "Vcw66CzlT6e11pN3eVc="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Разметка датасета» и «Выделение области признака на изображении» выбран «extend», потому что при реализации прецедента «Разметка датасета» функциональность прецедента «Выделение области признака на изображении» используется только при выполнении условия: пример содержит фото."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "8nAHvwK9QuifnWpgS24=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Формирование обучающей выборки",
+					"documentation": "Выгрузка размеченных примеров в обучающую, проверочную и тестовую выборки с фиксацией версии датасета.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "Qt3LBqFER9KYw3M5f2k=",
+							"_parent": {
+								"$ref": "8nAHvwK9QuifnWpgS24="
+							},
+							"source": {
+								"$ref": "8nAHvwK9QuifnWpgS24="
+							},
+							"target": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"condition": "нажата «Сформировать выборку»",
+							"extensionLocations": [
+								{
+									"$ref": "v+k7GDvBRE6Zku9gH7w="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Разметка датасета» и «Формирование обучающей выборки» выбран «extend», потому что при реализации прецедента «Разметка датасета» функциональность прецедента «Формирование обучающей выборки» используется только при выполнении условия: нажата «Сформировать выборку»."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "ctn7qYr+T1O4pPYD4sM=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Управление учётными записями",
+					"documentation": "Поиск пользователя по e-mail, блокировка и разблокировка; при блокировке сеансы аннулируются сразу.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "fCQs78DzSymI+sAQhxE=",
+							"_parent": {
+								"$ref": "ctn7qYr+T1O4pPYD4sM="
+							},
+							"source": {
+								"$ref": "ctn7qYr+T1O4pPYD4sM="
+							},
+							"target": {
+								"$ref": "fuP15uiWSXSicZPJUEw="
+							},
+							"condition": "выбран раздел «Пользователи»",
+							"extensionLocations": [
+								{
+									"$ref": "M4x0+VL2TC26hywIY8w="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Администрирование системы» и «Управление учётными записями» выбран «extend», потому что при реализации прецедента «Администрирование системы» функциональность прецедента «Управление учётными записями» используется только при выполнении условия: выбран раздел «Пользователи»."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "XZidhj4PSnG1XZpiK6I=",
+							"_parent": {
+								"$ref": "ctn7qYr+T1O4pPYD4sM="
+							},
+							"source": {
+								"$ref": "ctn7qYr+T1O4pPYD4sM="
+							},
+							"target": {
+								"$ref": "SNrXp7PcQSyfV0TEJ+4="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Управление учётными записями» и «Запись в журнал аудита» выбран «include», потому что при реализации прецедента «Управление учётными записями» функциональность прецедента «Запись в журнал аудита» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "JkL48RINR2KmWatJb+k=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Обновление версии нейросетевой модели",
+					"documentation": "Загрузка весов новой версии модели (анализ текста, полиграфии или детали), обученной на сформированной выборке, и переключение системы на неё.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "CfkEsbtgRNGLy5D5xd0=",
+							"_parent": {
+								"$ref": "JkL48RINR2KmWatJb+k="
+							},
+							"source": {
+								"$ref": "JkL48RINR2KmWatJb+k="
+							},
+							"target": {
+								"$ref": "fuP15uiWSXSicZPJUEw="
+							},
+							"condition": "выбран раздел «Модели»",
+							"extensionLocations": [
+								{
+									"$ref": "M4x0+VL2TC26hywIY8w="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Администрирование системы» и «Обновление версии нейросетевой модели» выбран «extend», потому что при реализации прецедента «Администрирование системы» функциональность прецедента «Обновление версии нейросетевой модели» используется только при выполнении условия: выбран раздел «Модели»."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "UZb7R84ZS6ygvm5JZTE=",
+							"_parent": {
+								"$ref": "JkL48RINR2KmWatJb+k="
+							},
+							"source": {
+								"$ref": "JkL48RINR2KmWatJb+k="
+							},
+							"target": {
+								"$ref": "1AkVl/4ZSgWLr8uhmr0="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Обновление версии нейросетевой модели» и «Проверка качества модели на тестовой выборке» выбран «include», потому что при реализации прецедента «Обновление версии нейросетевой модели» функциональность прецедента «Проверка качества модели на тестовой выборке» используется безусловно."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "wEvaAk6USlCcMugKkMw=",
+							"_parent": {
+								"$ref": "JkL48RINR2KmWatJb+k="
+							},
+							"source": {
+								"$ref": "JkL48RINR2KmWatJb+k="
+							},
+							"target": {
+								"$ref": "SNrXp7PcQSyfV0TEJ+4="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Обновление версии нейросетевой модели» и «Запись в журнал аудита» выбран «include», потому что при реализации прецедента «Обновление версии нейросетевой модели» функциональность прецедента «Запись в журнал аудита» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "Z6dYqtGNSoOaCbfBL4Y=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Назначение и отзыв роли эксперта",
+					"documentation": "Выдача роли «эксперт» существующей учётной записи или её отзыв; отзыв действует сразу.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "PtlpFI47QKqoPQk/CxU=",
+							"_parent": {
+								"$ref": "Z6dYqtGNSoOaCbfBL4Y="
+							},
+							"source": {
+								"$ref": "Z6dYqtGNSoOaCbfBL4Y="
+							},
+							"target": {
+								"$ref": "fuP15uiWSXSicZPJUEw="
+							},
+							"condition": "выбран раздел «Эксперты»",
+							"extensionLocations": [
+								{
+									"$ref": "M4x0+VL2TC26hywIY8w="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Администрирование системы» и «Назначение и отзыв роли эксперта» выбран «extend», потому что при реализации прецедента «Администрирование системы» функциональность прецедента «Назначение и отзыв роли эксперта» используется только при выполнении условия: выбран раздел «Эксперты»."
+						},
+						{
+							"_type": "UMLInclude",
+							"_id": "xegQ0oFVTWqwBj5Uf18=",
+							"_parent": {
+								"$ref": "Z6dYqtGNSoOaCbfBL4Y="
+							},
+							"source": {
+								"$ref": "Z6dYqtGNSoOaCbfBL4Y="
+							},
+							"target": {
+								"$ref": "SNrXp7PcQSyfV0TEJ+4="
+							},
+							"documentation": "Тип отношения зависимости между прецедентами «Назначение и отзыв роли эксперта» и «Запись в журнал аудита» выбран «include», потому что при реализации прецедента «Назначение и отзыв роли эксперта» функциональность прецедента «Запись в журнал аудита» используется безусловно."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "JQTnUAotTySnUdf3opg=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Технический мониторинг",
+					"documentation": "Просмотр загрузки сервисов анализа, времени ответа моделей, доли ошибок и длины очередей.",
+					"ownedElements": [
+						{
+							"_type": "UMLExtend",
+							"_id": "orbNXvw/RLa6CzRluVs=",
+							"_parent": {
+								"$ref": "JQTnUAotTySnUdf3opg="
+							},
+							"source": {
+								"$ref": "JQTnUAotTySnUdf3opg="
+							},
+							"target": {
+								"$ref": "fuP15uiWSXSicZPJUEw="
+							},
+							"condition": "выбран раздел «Мониторинг»",
+							"extensionLocations": [
+								{
+									"$ref": "M4x0+VL2TC26hywIY8w="
+								}
+							],
+							"documentation": "Тип отношения зависимости между прецедентами «Администрирование системы» и «Технический мониторинг» выбран «extend», потому что при реализации прецедента «Администрирование системы» функциональность прецедента «Технический мониторинг» используется только при выполнении условия: выбран раздел «Мониторинг»."
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "SNrXp7PcQSyfV0TEJ+4=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Запись в журнал аудита",
+					"documentation": "Сохранение записи о действии сотрудника: кто, когда, какое действие, над каким объектом, старое и новое значение. Журнал только пополняется."
+				},
+				{
+					"_type": "UMLUseCase",
+					"_id": "1AkVl/4ZSgWLr8uhmr0=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Проверка качества модели на тестовой выборке",
+					"documentation": "Расчёт точности, полноты и F1-меры новой версии модели на тестовой выборке; версия хуже действующей не устанавливается."
+				},
+				{
+					"_type": "UMLUseCaseSubject",
+					"_id": "dtgCuuVaQWujfhciY5o=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Система оценки подлинности автозапчастей"
+				},
+				{
+					"_type": "UMLUseCaseDiagram",
+					"_id": "ub0E8gsnTgaNciwwJuo=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Варианты использования проектируемой системы",
+					"documentation": "Основная диаграмма: относительно независимые функции системы и их пользователи. Отношений зависимости между прецедентами нет; информационные связи показаны заметками.\n\nКоличественная характеристика диаграммы: акторов и работников — 5; прецедентов — 7; дуг (отношений) — 9.",
+					"ownedViews": [
+						{
+							"_type": "UMLUseCaseSubjectView",
+							"_id": "ml4uwu0YSHWkJN5WJc8=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "dtgCuuVaQWujfhciY5o="
+							},
+							"left": 300,
+							"top": 40,
+							"width": 900,
+							"height": 720
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "hfJmb6wDScSKySoFsKc=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "qwykSLPTRuq++uX2OuE="
+							},
+							"left": 355,
+							"top": 90,
+							"width": 230,
+							"height": 90,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "F6WnpU6IRQGr9v3LJgE=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"left": 405,
+							"top": 260,
+							"width": 230,
+							"height": 109,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "FefCQ6EJRUicAUhwL5M=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"left": 405,
+							"top": 445,
+							"width": 230,
+							"height": 137,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "Zl92Z34xTM23mlXNA14=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "VHgD/GOrRDqCfJxbCyc="
+							},
+							"left": 355,
+							"top": 650,
+							"width": 230,
+							"height": 90,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "fKrnFRm7SeShsFZ6B3U=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "toOCs2RuRiGtvciYg7Q="
+							},
+							"left": 895,
+							"top": 220,
+							"width": 250,
+							"height": 91,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "sGSsM8F2Rj6kaoqUTcw=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"left": 895,
+							"top": 420,
+							"width": 250,
+							"height": 109,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "OAhMVCjqRz6GJJ6Pzw8=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "fuP15uiWSXSicZPJUEw="
+							},
+							"left": 895,
+							"top": 630,
+							"width": 250,
+							"height": 91,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "Mgjf28zjSUeq8tbbj/I=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"left": 140,
+							"top": 355,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "sLWxIhHPQt6jcbyctYw=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "UZL7JDIbQ+iPlbWwHH8="
+							},
+							"left": 1380,
+							"top": 65,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "PGqELLB7TWaJYDhEuIY=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "BQpgkoXFR2G0pP5ndHc="
+							},
+							"left": 1380,
+							"top": 205,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "cAp7g5dkQYiYojfKuB8=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "K5DKrnwOT2SqORvbpGg="
+							},
+							"left": 1335,
+							"top": 426,
+							"width": 130,
+							"height": 48,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true,
+							"stereotypeDisplay": "label"
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "elEJdUIjRUWvXc8Flvo=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "apig+IrPThm8ov8snmY="
+							},
+							"left": 1335,
+							"top": 636,
+							"width": 130,
+							"height": 48,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true,
+							"stereotypeDisplay": "label"
+						},
+						{
+							"_type": "UMLNoteView",
+							"_id": "ILPIrTlfRTSt14Nk8v8=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"text": "Используются база знаний (артикулы, цены, эталоны, словарь фраз) и нейросетевые модели; результат сохраняется в базу «Проверки»",
+							"left": 690,
+							"top": 330,
+							"width": 180,
+							"height": 108
+						},
+						{
+							"_type": "UMLNoteView",
+							"_id": "nSER+vL3Q3+ZyA+svn0=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"text": "Используется база «Проверки»",
+							"left": 690,
+							"top": 650,
+							"width": 170,
+							"height": 44
+						},
+						{
+							"_type": "UMLNoteView",
+							"_id": "ZGRRUdtgThqBq7U6rB0=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"text": "Пополняется база знаний, используемая в UC2 и UC3",
+							"left": 700,
+							"top": 160,
+							"width": 180,
+							"height": 44
+						},
+						{
+							"_type": "UMLNoteView",
+							"_id": "M/V5/QTmQN6EzD4Enbk=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"text": "Формируется размеченный датасет для обучения моделей",
+							"left": 690,
+							"top": 480,
+							"width": 180,
+							"height": 60
+						},
+						{
+							"_type": "UMLNoteView",
+							"_id": "qpogbeSrRFq5B3T86ac=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"text": "Устанавливаются версии моделей, обученных на датасете",
+							"left": 690,
+							"top": 560,
+							"width": 180,
+							"height": 60
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "nYo3DAzvTv64NIk2ygI=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "LAv4CSfWTq2DLe4tvx4="
+							},
+							"tail": {
+								"$ref": "Mgjf28zjSUeq8tbbj/I="
+							},
+							"head": {
+								"$ref": "hfJmb6wDScSKySoFsKc="
+							},
+							"points": "180:382;403:180",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "d0bLeD4FQ6Sga5ctSDI=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "tWX55OqISsad8oX9NYA="
+							},
+							"tail": {
+								"$ref": "Mgjf28zjSUeq8tbbj/I="
+							},
+							"head": {
+								"$ref": "F6WnpU6IRQGr9v3LJgE="
+							},
+							"points": "180:394;405:325",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "7SYv6qvJQUSH8+1avzg=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "P2GY4gNkQSmrKedVtsQ="
+							},
+							"tail": {
+								"$ref": "Mgjf28zjSUeq8tbbj/I="
+							},
+							"head": {
+								"$ref": "FefCQ6EJRUicAUhwL5M="
+							},
+							"points": "180:404;427:459",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "APpHI8wBReSdeKdyX0s=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "8ERCLsSQSiiMv3iJBx8="
+							},
+							"tail": {
+								"$ref": "Mgjf28zjSUeq8tbbj/I="
+							},
+							"head": {
+								"$ref": "Zl92Z34xTM23mlXNA14="
+							},
+							"points": "180:418;439:651",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "gr3WaGKZSdeP6ET4mKs=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "vDI1mVqpTyiJuqmkQWQ="
+							},
+							"tail": {
+								"$ref": "hfJmb6wDScSKySoFsKc="
+							},
+							"head": {
+								"$ref": "sLWxIhHPQt6jcbyctYw="
+							},
+							"points": "585:118;1380:110",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "8Z9qcGkBRgWJAD/Elyo=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "NKvwVcnuSfmLf0kcc0A="
+							},
+							"tail": {
+								"$ref": "fKrnFRm7SeShsFZ6B3U="
+							},
+							"head": {
+								"$ref": "PGqELLB7TWaJYDhEuIY="
+							},
+							"points": "1145:250;1380:250",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "KE3/LQNvRleu7ZjbJgM=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "BpfimOqqQvapna6IQJg="
+							},
+							"tail": {
+								"$ref": "cAp7g5dkQYiYojfKuB8="
+							},
+							"head": {
+								"$ref": "fKrnFRm7SeShsFZ6B3U="
+							},
+							"points": "1354:426;1136:311",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "IKtBJ17AQ5a8XPvb9Ig=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "+SvYhGNeRoiqHIxD2is="
+							},
+							"tail": {
+								"$ref": "cAp7g5dkQYiYojfKuB8="
+							},
+							"head": {
+								"$ref": "sGSsM8F2Rj6kaoqUTcw="
+							},
+							"points": "1335:450;1145:450",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "MSlNueQVSCqqeA2MdYc=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"model": {
+								"$ref": "CJoP7JJIRESDsRLqSXw="
+							},
+							"tail": {
+								"$ref": "elEJdUIjRUWvXc8Flvo="
+							},
+							"head": {
+								"$ref": "OAhMVCjqRz6GJJ6Pzw8="
+							},
+							"points": "1335:660;1145:660",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "QpF1Pi3ESp2dFbiNNcQ=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"tail": {
+								"$ref": "ILPIrTlfRTSt14Nk8v8="
+							},
+							"head": {
+								"$ref": "F6WnpU6IRQGr9v3LJgE="
+							},
+							"points": "690:351;635:332",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "qDY1xXaVSQqv5Tk5krY=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"tail": {
+								"$ref": "ILPIrTlfRTSt14Nk8v8="
+							},
+							"head": {
+								"$ref": "FefCQ6EJRUicAUhwL5M="
+							},
+							"points": "690:417;593:453",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "CCUsO1zeRgiDBO+5P3g=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"tail": {
+								"$ref": "nSER+vL3Q3+ZyA+svn0="
+							},
+							"head": {
+								"$ref": "Zl92Z34xTM23mlXNA14="
+							},
+							"points": "690:674;584:677",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "V8a2Z4YYR1qJ5rieEII=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"tail": {
+								"$ref": "ZGRRUdtgThqBq7U6rB0="
+							},
+							"head": {
+								"$ref": "fKrnFRm7SeShsFZ6B3U="
+							},
+							"points": "864:204;941:227",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "oASzb9nmTmO0jZhwVyA=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"tail": {
+								"$ref": "M/V5/QTmQN6EzD4Enbk="
+							},
+							"head": {
+								"$ref": "sGSsM8F2Rj6kaoqUTcw="
+							},
+							"points": "870:488;933:472",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "cZRrG7Y4TUiSBjOWjec=",
+							"_parent": {
+								"$ref": "ub0E8gsnTgaNciwwJuo="
+							},
+							"tail": {
+								"$ref": "qpogbeSrRFq5B3T86ac="
+							},
+							"head": {
+								"$ref": "OAhMVCjqRz6GJJ6Pzw8="
+							},
+							"points": "870:616;941:637",
+							"lineStyle": 1
+						}
+					],
+					"defaultDiagram": true
+				},
+				{
+					"_type": "UMLUseCaseDiagram",
+					"_id": "2Vn8t0uRThCrE/Seux4=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Декомпозиция варианта использования «Регистрация и вход в систему»",
+					"documentation": "Декомпозиция базисного прецедента «Регистрация и вход в систему».\n\nКоличественная характеристика диаграммы: акторов и работников — 2; прецедентов — 6; дуг (отношений) — 8.",
+					"ownedViews": [
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "zkRrXgdeTRyX2R5OmbM=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "qwykSLPTRuq++uX2OuE="
+							},
+							"left": 500,
+							"top": 365,
+							"width": 240,
+							"height": 101,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "LlqV0TnvSLSrmbc/H8U=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "5UTykFsKTsCNy7P2LnY="
+							},
+							"left": 160,
+							"top": 100,
+							"width": 200,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "02beh2nqQRy/UgtpQjM=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "71ZlV26gQf2aK4CTFhk="
+							},
+							"left": 520,
+							"top": 100,
+							"width": 200,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "s5MeNgkzS8yjpWrq8yA=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "YS+W5L9eRS2pH3zlNo0="
+							},
+							"left": 880,
+							"top": 100,
+							"width": 200,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "5+rzXRDmQuGQyX1hv1Y=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "eonu00F/SMWJnIFRH5w="
+							},
+							"left": 520,
+							"top": 650,
+							"width": 200,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "iMh+pVb4S7qoapnF0zQ=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "6Xi8nQPSSWuQ3uEGzgc="
+							},
+							"left": 880,
+							"top": 650,
+							"width": 200,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "oKHFrnIgTL6RrmPzJ/o=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"left": 100,
+							"top": 355,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "GcTRNXZOTH2GLHsFT2k=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "UZL7JDIbQ+iPlbWwHH8="
+							},
+							"left": 1130,
+							"top": 355,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "eRf+KcvrR1OVdghbcp8=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "LAv4CSfWTq2DLe4tvx4="
+							},
+							"tail": {
+								"$ref": "oKHFrnIgTL6RrmPzJ/o="
+							},
+							"head": {
+								"$ref": "zkRrXgdeTRyX2R5OmbM="
+							},
+							"points": "140:400;500:400",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "5eST4SrYTY2UdPb4TAU=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "vDI1mVqpTyiJuqmkQWQ="
+							},
+							"tail": {
+								"$ref": "zkRrXgdeTRyX2R5OmbM="
+							},
+							"head": {
+								"$ref": "GcTRNXZOTH2GLHsFT2k="
+							},
+							"points": "740:400;1130:400",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "p6hXR7/SR7uU4TO7AO8=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "ssTcGWu1RamYAcQMgX0="
+							},
+							"tail": {
+								"$ref": "LlqV0TnvSLSrmbc/H8U="
+							},
+							"head": {
+								"$ref": "zkRrXgdeTRyX2R5OmbM="
+							},
+							"points": "297:157;577:367",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "7EYcgdMkQ4yyk0hilJI=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"text": "«extend»\n(Выбор действия)\n[выбрана регистрация]",
+							"left": 225,
+							"top": 262,
+							"width": 190,
+							"height": 56,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "+ZpU4LZYR1y/8DY+x/s=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "71lYycFMQJG61N7EdV8="
+							},
+							"tail": {
+								"$ref": "s5MeNgkzS8yjpWrq8yA="
+							},
+							"head": {
+								"$ref": "zkRrXgdeTRyX2R5OmbM="
+							},
+							"points": "943:157;663:367",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "+HlwJwJIQkCKzMhGV/Q=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"text": "«extend»\n(Выбор действия)\n[нажата «Забыли пароль?»]",
+							"left": 825,
+							"top": 262,
+							"width": 190,
+							"height": 56,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "WnS+61cPS5qSBpaIQkI=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "OxZb5XvnQheZJ66Q1bo="
+							},
+							"tail": {
+								"$ref": "5+rzXRDmQuGQyX1hv1Y="
+							},
+							"head": {
+								"$ref": "zkRrXgdeTRyX2R5OmbM="
+							},
+							"points": "620:650;620:466",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "+/Ern9I2SyOjQTZKuZw=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"text": "«extend»\n(Выбор действия)\n[выбран вход]",
+							"left": 650,
+							"top": 532,
+							"width": 190,
+							"height": 56,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "ZiE4BEVjSTS52PZQcRA=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "6sEctTy4QcqRBKbKXe8="
+							},
+							"tail": {
+								"$ref": "LlqV0TnvSLSrmbc/H8U="
+							},
+							"head": {
+								"$ref": "02beh2nqQRy/UgtpQjM="
+							},
+							"points": "360:130;520:130",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "zZioNcv5R6qVJWLWEhI=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "PvPT51a0RmSkuHhLfpM="
+							},
+							"tail": {
+								"$ref": "s5MeNgkzS8yjpWrq8yA="
+							},
+							"head": {
+								"$ref": "02beh2nqQRy/UgtpQjM="
+							},
+							"points": "880:130;720:130",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "zskvs6IgTRO7i9pz3Bs=",
+							"_parent": {
+								"$ref": "2Vn8t0uRThCrE/Seux4="
+							},
+							"model": {
+								"$ref": "8VpcG96sRUmtO+8z0kU="
+							},
+							"tail": {
+								"$ref": "5+rzXRDmQuGQyX1hv1Y="
+							},
+							"head": {
+								"$ref": "iMh+pVb4S7qoapnF0zQ="
+							},
+							"points": "720:680;880:680",
+							"lineStyle": 1
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCaseDiagram",
+					"_id": "Y9nuCy1hQSKsjLgYks0=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Декомпозиция варианта использования «Удалённая проверка объявления»",
+					"documentation": "Декомпозиция базисного прецедента «Удалённая проверка объявления». Анализ выполняется по данным, которые прислал пользователь: массовый сбор объявлений не ведётся.\n\nКоличественная характеристика диаграммы: акторов и работников — 1; прецедентов — 9; дуг (отношений) — 9.",
+					"ownedViews": [
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "xRq5hJblRuiM+zFWzcM=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "AMpkahMDQg+VZyocQtQ="
+							},
+							"left": 510,
+							"top": 360,
+							"width": 260,
+							"height": 129,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "zL6j4MRGQOKBMPNWTZQ=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "+Ef1aksmQcCnrA0QGPc="
+							},
+							"left": 80,
+							"top": 220,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "+HdYGeETTSu3wQ4Mqsg=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "F1m4GoFUSTmCblUBkYE="
+							},
+							"left": 80,
+							"top": 500,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "tcFxFZ/wTBGs56vzp5Y=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "cO998e8uTIylbT5QkeY="
+							},
+							"left": 530,
+							"top": 690,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "SWcDnyNWRFuya/sO6X4=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "DCh08aApTjelrUUhVYo="
+							},
+							"left": 1045,
+							"top": 120,
+							"width": 230,
+							"height": 40,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "RJ6AtoJwScyP4nBADR4=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "YnZz86B0RQCq+iXMgEw="
+							},
+							"left": 1045,
+							"top": 240,
+							"width": 230,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "ZF4HgHFnQ72EGS9zPkU=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "FU/mx0/2TRaVkugzRr0="
+							},
+							"left": 1045,
+							"top": 370,
+							"width": 230,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "/RnM6ySOSP2NT/gLW7Q=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "h2QBI2fXQZqvsnhylTo="
+							},
+							"left": 1045,
+							"top": 510,
+							"width": 230,
+							"height": 40,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "nB2qXrGmQK6evfofAjM=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "lbH094joQEK/dFbwAVQ="
+							},
+							"left": 1045,
+							"top": 630,
+							"width": 230,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "MWvF+BsbRuCgpwcRLJk=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"left": 620,
+							"top": 65,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLNoteView",
+							"_id": "LG8Gj9JRRCmpofQQF4M=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"text": "Рыночный диапазон цен берётся из базы знаний; его пополняет эксперт (UC5)",
+							"left": 1300,
+							"top": 330,
+							"width": 200,
+							"height": 60
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "0AdlAzJOSBu2eNfYP/Q=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "tWX55OqISsad8oX9NYA="
+							},
+							"tail": {
+								"$ref": "MWvF+BsbRuCgpwcRLJk="
+							},
+							"head": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"points": "640:155;640:360",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "6fE17VhjTKSYXvZ4Q/4=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "jqzmQHqLQEiQEi3DWVQ="
+							},
+							"tail": {
+								"$ref": "zL6j4MRGQOKBMPNWTZQ="
+							},
+							"head": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"points": "259:273;552:371",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "qOwQidCLQ/+UeLD/0aE=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"text": "«extend»\n(Ввод данных)\n[загружены скриншоты объявления]",
+							"left": 315,
+							"top": 204,
+							"width": 190,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "Z7fpJK/aS+Gh2x8v8Go=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "Y7m/9Ef3Q5WuwdS/Hoo="
+							},
+							"tail": {
+								"$ref": "+HdYGeETTSu3wQ4Mqsg="
+							},
+							"head": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"points": "265:508;545:427",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "O7tHA+f1QveyC76GurU=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"text": "«extend»\n(Ввод данных)\n[загружены фото товара]",
+							"left": 305,
+							"top": 532,
+							"width": 190,
+							"height": 56,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "yeI9hRbTTOOMpCd5JBA=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "3xm76Ey/SVaTJgt6eeM="
+							},
+							"tail": {
+								"$ref": "tcFxFZ/wTBGs56vzp5Y="
+							},
+							"head": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"points": "640:690;640:489",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "lbsNCpr0QLmbCHGd+Zk=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"text": "«extend»\n(Просмотр вердикта)\n[нажата «Сообщить о результате»]",
+							"left": 675,
+							"top": 564,
+							"width": 190,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "j25Q8cYiRs2Ab3cqzfU=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "iQkKskO3QJ6Sgpm0QX0="
+							},
+							"tail": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"head": {
+								"$ref": "SWcDnyNWRFuya/sO6X4="
+							},
+							"points": "708:366;1122:159",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "YLsa2VxbS8mJkP6RcdQ=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "zNAepibHRAKBSGvsOOc="
+							},
+							"tail": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"head": {
+								"$ref": "RJ6AtoJwScyP4nBADR4="
+							},
+							"points": "741:375;1078:290",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "VcaKpLnPRIadr9QJ1d0=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "db1HLzs+R7ybmleXHEE="
+							},
+							"tail": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"head": {
+								"$ref": "ZF4HgHFnQ72EGS9zPkU="
+							},
+							"points": "770:400;1045:400",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "VIgsKJV/Q9GyaplF4/Y=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "6oE2P+QXT1apY1liejk="
+							},
+							"tail": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"head": {
+								"$ref": "/RnM6ySOSP2NT/gLW7Q="
+							},
+							"points": "741:425;1094:514",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "EVWJX2uiQHqAJJF+6nc=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"model": {
+								"$ref": "Agrh/7eBTaKC1MVSOoI="
+							},
+							"tail": {
+								"$ref": "xRq5hJblRuiM+zFWzcM="
+							},
+							"head": {
+								"$ref": "nB2qXrGmQK6evfofAjM="
+							},
+							"points": "770:465;1107:633",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "d7e0+8C2SCSiTa+c7e8=",
+							"_parent": {
+								"$ref": "Y9nuCy1hQSKsjLgYks0="
+							},
+							"tail": {
+								"$ref": "LG8Gj9JRRCmpofQQF4M="
+							},
+							"head": {
+								"$ref": "ZF4HgHFnQ72EGS9zPkU="
+							},
+							"points": "1300:376;1257:384",
+							"lineStyle": 1
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCaseDiagram",
+					"_id": "p31YH31pQxCSVlE8GqY=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Декомпозиция варианта использования «Проверка товара на месте»",
+					"documentation": "Декомпозиция базисного прецедента «Проверка товара на месте»: анализ упаковки (уровень 2) и анализ самой детали (уровень 3, защита от «пересорта»).\n\nКоличественная характеристика диаграммы: акторов и работников — 1; прецедентов — 10; дуг (отношений) — 10.",
+					"ownedViews": [
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "u4Zoz80hTg6RtXksuYI=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "gmR7Lzp5Q8qKREPA38Y="
+							},
+							"left": 485,
+							"top": 355,
+							"width": 270,
+							"height": 157,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "oGgJpnM6T12QMfs8o+M=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "sptsJARiSIiho1FP9Gg="
+							},
+							"left": 1000,
+							"top": 180,
+							"width": 240,
+							"height": 40,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "5Tm9j6XlTnurWb0cqyE=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "LH7ekitZRBu7xbzmAes="
+							},
+							"left": 1000,
+							"top": 370,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "2JE7+Q55T961vrRg48I=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "rvIrKp51RbOD2YmRNW4="
+							},
+							"left": 1000,
+							"top": 570,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "rs8pPq2CSzCIPiXFlQ0=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "Xb39YzHSQbS2qUaNOxk="
+							},
+							"left": 210,
+							"top": 80,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "mJ41k6HaQ8G8m1/zQ3k=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "546v8L/KR+6Pk/G/3zk="
+							},
+							"left": 650,
+							"top": 80,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "y199cbTQT7i3N4kI7QE=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "U9V35KwLQXK95Y2kpkg="
+							},
+							"left": 120,
+							"top": 610,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "auJAG8ffRZ2FFiPyVo8=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "562htBCwQN67x3L7pQE="
+							},
+							"left": 520,
+							"top": 700,
+							"width": 200,
+							"height": 40,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "QI08B9TTS56zWLKQQvw=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "anxfNEyxS0mu2r+S7hE="
+							},
+							"left": 910,
+							"top": 800,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "mfE2DwnrQre++8Nn8T0=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "cO998e8uTIylbT5QkeY="
+							},
+							"left": 120,
+							"top": 810,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "RY1ncQ82T/+HBWbuIRU=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"left": 80,
+							"top": 355,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "kOUw1qXuQuqDQow/TYU=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "P2GY4gNkQSmrKedVtsQ="
+							},
+							"tail": {
+								"$ref": "RY1ncQ82T/+HBWbuIRU="
+							},
+							"head": {
+								"$ref": "u4Zoz80hTg6RtXksuYI="
+							},
+							"points": "120:400;485:400",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "bQ70GeUbT3GFBbrvpRI=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "6Oz3RCAISICXkzRVXKE="
+							},
+							"tail": {
+								"$ref": "u4Zoz80hTg6RtXksuYI="
+							},
+							"head": {
+								"$ref": "oGgJpnM6T12QMfs8o+M="
+							},
+							"points": "706:365;1074:218",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "POOAlDDOQACuTOGjLK4=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "1FMIc5ApSISTVVT9Cq8="
+							},
+							"tail": {
+								"$ref": "u4Zoz80hTg6RtXksuYI="
+							},
+							"head": {
+								"$ref": "5Tm9j6XlTnurWb0cqyE="
+							},
+							"points": "755:400;1000:400",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "mSWCx0tVReCuLnEzdh0=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "j7Q0dvgOTUKFmRJJ810="
+							},
+							"tail": {
+								"$ref": "u4Zoz80hTg6RtXksuYI="
+							},
+							"head": {
+								"$ref": "2JE7+Q55T961vrRg48I="
+							},
+							"points": "755:454;1057:574",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "4gIAm/LSSROBoJDHAz4=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "T/m92RSmS/W4YBZWqas="
+							},
+							"tail": {
+								"$ref": "rs8pPq2CSzCIPiXFlQ0="
+							},
+							"head": {
+								"$ref": "u4Zoz80hTg6RtXksuYI="
+							},
+							"points": "359:138;577:357",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "H1PqHjvOS0eRYCtsoD8=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"text": "«extend»\n(Анализ упаковки)\n[на упаковке есть наклейка Tested.Genuine]",
+							"left": 240,
+							"top": 214,
+							"width": 180,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "OGPMg5CsS8u7z4A3i1Y=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "diM4iSXPRJyyHXarb+s="
+							},
+							"tail": {
+								"$ref": "rs8pPq2CSzCIPiXFlQ0="
+							},
+							"head": {
+								"$ref": "mJ41k6HaQ8G8m1/zQ3k="
+							},
+							"points": "450:110;650:110",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "SLMlHArnSwajKJV5i2w=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "JJ4F4PR2Q72Q7yACMEU="
+							},
+							"tail": {
+								"$ref": "y199cbTQT7i3N4kI7QE="
+							},
+							"head": {
+								"$ref": "u4Zoz80hTg6RtXksuYI="
+							},
+							"points": "274:612;485:483",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AxN7Np3yQsmza+iJ7OI=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"text": "«extend»\n(Анализ упаковки)\n[наклейки нет]",
+							"left": 220,
+							"top": 492,
+							"width": 160,
+							"height": 56,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "hRaNbT0ZQGWBXn5TYlk=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "jErzkJRoRHaCiX0iyrg="
+							},
+							"tail": {
+								"$ref": "auJAG8ffRZ2FFiPyVo8="
+							},
+							"head": {
+								"$ref": "u4Zoz80hTg6RtXksuYI="
+							},
+							"points": "620:700;620:512",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "rbBk/LBxSFmpr5bExCA=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"text": "«extend»\n(Выбор этапа)\n[коробка вскрыта, деталь сфотографирована]",
+							"left": 675,
+							"top": 554,
+							"width": 170,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "TF2nzL2gR0S0zCNTGP4=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "VtmGfCYVQJ2Pj2kLKx0="
+							},
+							"tail": {
+								"$ref": "auJAG8ffRZ2FFiPyVo8="
+							},
+							"head": {
+								"$ref": "QI08B9TTS56zWLKQQvw="
+							},
+							"points": "679:736;943:808",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "ELM6JsLOQWS1JMsfNB8=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"model": {
+								"$ref": "+9s1f5F5SWOv3Vx5J1g="
+							},
+							"tail": {
+								"$ref": "mfE2DwnrQre++8Nn8T0="
+							},
+							"head": {
+								"$ref": "u4Zoz80hTg6RtXksuYI="
+							},
+							"points": "255:811;521:512",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "OxMMFH1XT6eOSK+12to=",
+							"_parent": {
+								"$ref": "p31YH31pQxCSVlE8GqY="
+							},
+							"text": "«extend»\n(Просмотр оценки)\n[нажата «Сообщить о результате»]",
+							"left": 365,
+							"top": 824,
+							"width": 170,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCaseDiagram",
+					"_id": "eTTgZ3XXR7uawWP8m1A=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Декомпозиция варианта использования «Работа с историей проверок»",
+					"documentation": "Декомпозиция базисного прецедента «Работа с историей проверок».\n\nКоличественная характеристика диаграммы: акторов и работников — 1; прецедентов — 5; дуг (отношений) — 5.",
+					"ownedViews": [
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "NGHCJkVaQHqJt9fSVZg=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "VHgD/GOrRDqCfJxbCyc="
+							},
+							"left": 440,
+							"top": 265,
+							"width": 240,
+							"height": 101,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "5ZIIPnGaR82zUnLVOso=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "MIX47bb4R7OMMcc70IA="
+							},
+							"left": 900,
+							"top": 270,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "j9kXhw4ZR4qsXHhVmwQ=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "2/Cu+7bkTju6LHu+Tzo="
+							},
+							"left": 65,
+							"top": 650,
+							"width": 230,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "e+QLf7IHT4mvSHX95zI=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "gvy6JNXcSDu5EoyMq2Y="
+							},
+							"left": 445,
+							"top": 660,
+							"width": 230,
+							"height": 40,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "xmS1UaYATuKTHpm98vE=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "UuXiUE1nS7q2sTCTJJo="
+							},
+							"left": 825,
+							"top": 650,
+							"width": 230,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "ZNJu7cz7Rz2mY9iJBlY=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "zuX+dPfBSXSjO5CbjaA="
+							},
+							"left": 90,
+							"top": 255,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "ph2YaM5MTgqRDUBseso=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "8ERCLsSQSiiMv3iJBx8="
+							},
+							"tail": {
+								"$ref": "ZNJu7cz7Rz2mY9iJBlY="
+							},
+							"head": {
+								"$ref": "NGHCJkVaQHqJt9fSVZg="
+							},
+							"points": "130:300;440:300",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "DhweSM7fS+Gs2G1/cYk=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "gUDmvITjQN+q1QR3+5s="
+							},
+							"tail": {
+								"$ref": "NGHCJkVaQHqJt9fSVZg="
+							},
+							"head": {
+								"$ref": "5ZIIPnGaR82zUnLVOso="
+							},
+							"points": "680:300;900:300",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "Cz4Zsc7UQcW9WMSLNmU=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "6nf8Mcr+S6i7kRAAYAw="
+							},
+							"tail": {
+								"$ref": "j9kXhw4ZR4qsXHhVmwQ="
+							},
+							"head": {
+								"$ref": "NGHCJkVaQHqJt9fSVZg="
+							},
+							"points": "209:651;494:366",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "LJGfaG5FSvyI5nEJYqY=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"text": "«extend»\n(Выбор действия)\n[выбрана проверка в списке]",
+							"left": 150,
+							"top": 464,
+							"width": 160,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "vJ/siB7LRGaEk+tZDaY=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "/b6lI3rbTUWezFlewuE="
+							},
+							"tail": {
+								"$ref": "e+QLf7IHT4mvSHX95zI="
+							},
+							"head": {
+								"$ref": "NGHCJkVaQHqJt9fSVZg="
+							},
+							"points": "560:660;560:366",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "2RutSmF6RJSXOIlp3Kg=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"text": "«extend»\n(Выбор действия)\n[нажата «Удалить», удаление подтверждено]",
+							"left": 570,
+							"top": 456,
+							"width": 150,
+							"height": 88,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "jUM7qIZfTMW5LS3BRDA=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"model": {
+								"$ref": "+IH4B/PvT4C25VvMYfQ="
+							},
+							"tail": {
+								"$ref": "xmS1UaYATuKTHpm98vE="
+							},
+							"head": {
+								"$ref": "NGHCJkVaQHqJt9fSVZg="
+							},
+							"points": "911:651;626:366",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "b1nQyCJeSAinCzwfYkw=",
+							"_parent": {
+								"$ref": "eTTgZ3XXR7uawWP8m1A="
+							},
+							"text": "«extend»\n(Выбор действия)\n[удалённая проверка, нажата «Проверить на месте»]",
+							"left": 845,
+							"top": 436,
+							"width": 170,
+							"height": 88,
+							"horzAlign": 2,
+							"vertAlign": 5
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCaseDiagram",
+					"_id": "2TOSHXfaQnalFsUynVQ=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Декомпозиция варианта использования «Ведение базы знаний»",
+					"documentation": "Декомпозиция базисного прецедента «Ведение базы знаний». Разделы базы — расширения в точке «Выбор раздела»; ручные изменения записываются в журнал аудита.\n\nКоличественная характеристика диаграммы: акторов и работников — 2; прецедентов — 6; дуг (отношений) — 9.",
+					"ownedViews": [
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "Bsg9wmmXQVerjK2LRlw=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "toOCs2RuRiGtvciYg7Q="
+							},
+							"left": 480,
+							"top": 295,
+							"width": 240,
+							"height": 101,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "W+EI7LnlT7ONp1Ay15U=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "jhJwDDCGRYCSxbpLlY0="
+							},
+							"left": 890,
+							"top": 80,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "P/7/WCqXSwqs8a3QGp8=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "AETc9WnoTa+3lfDuaac="
+							},
+							"left": 110,
+							"top": 560,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "js2EQ+YvSmuM9uArPvU=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "0uDGK8IqQFKqOg8ehoI="
+							},
+							"left": 480,
+							"top": 560,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "Gqtse3HsQcmmj3UVpqA=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "IF2UY/SaSs63JEawLng="
+							},
+							"left": 850,
+							"top": 560,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "GzPcxjihTIiTWbd4XUQ=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "SNrXp7PcQSyfV0TEJ+4="
+							},
+							"left": 490,
+							"top": 790,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "su2e3rc0QImR3GiBrQM=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "K5DKrnwOT2SqORvbpGg="
+							},
+							"left": 55,
+							"top": 306,
+							"width": 130,
+							"height": 48,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true,
+							"stereotypeDisplay": "label"
+						},
+						{
+							"_type": "UMLActorView",
+							"_id": "bKGVZ20rS/2isXGvwB4=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "BQpgkoXFR2G0pP5ndHc="
+							},
+							"left": 1130,
+							"top": 285,
+							"width": 40,
+							"height": 90,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "dHPE4VYCSliUqGvcXOU=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "BpfimOqqQvapna6IQJg="
+							},
+							"tail": {
+								"$ref": "su2e3rc0QImR3GiBrQM="
+							},
+							"head": {
+								"$ref": "Bsg9wmmXQVerjK2LRlw="
+							},
+							"points": "185:330;480:330",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "k8OXa0g4R+OHPCtxy6I=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "NKvwVcnuSfmLf0kcc0A="
+							},
+							"tail": {
+								"$ref": "Bsg9wmmXQVerjK2LRlw="
+							},
+							"head": {
+								"$ref": "bKGVZ20rS/2isXGvwB4="
+							},
+							"points": "720:330;1130:330",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "aPwJJF3ZReSLLyPeuuM=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "arkaV4uOT2O55CNq468="
+							},
+							"tail": {
+								"$ref": "W+EI7LnlT7ONp1Ay15U="
+							},
+							"head": {
+								"$ref": "Bsg9wmmXQVerjK2LRlw="
+							},
+							"points": "952:136;656:299",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "cZwIs1jdTSqCnJ5sGYc=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"text": "«extend»\n(Выбор раздела)\n[выбран раздел «Цены»]",
+							"left": 620,
+							"top": 152,
+							"width": 160,
+							"height": 56,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "KU2WDp4RSTK2atpmhos=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "3qtvk4ZLSpimdhk6I+k="
+							},
+							"tail": {
+								"$ref": "P/7/WCqXSwqs8a3QGp8="
+							},
+							"head": {
+								"$ref": "Bsg9wmmXQVerjK2LRlw="
+							},
+							"points": "270:562;506:396",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "bTpv2q2oSLuwM9jZxUs=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"text": "«extend»\n(Выбор раздела)\n[выбран раздел «Артикулы»]",
+							"left": 165,
+							"top": 414,
+							"width": 170,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "hlHepD2fSw6+Hh20vkI=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "80LKnLJAQ+2DN4/Kce4="
+							},
+							"tail": {
+								"$ref": "js2EQ+YvSmuM9uArPvU="
+							},
+							"head": {
+								"$ref": "Bsg9wmmXQVerjK2LRlw="
+							},
+							"points": "600:560;600:396",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "Ivcf1LirTtCEe4NPbCQ=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"text": "«extend»\n(Выбор раздела)\n[выбран раздел «Эталоны»]",
+							"left": 440,
+							"top": 444,
+							"width": 150,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "mGuuNUJcRN+ycuwBdgY=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "S7SdEpj4SueQy84q5b8="
+							},
+							"tail": {
+								"$ref": "Gqtse3HsQcmmj3UVpqA="
+							},
+							"head": {
+								"$ref": "Bsg9wmmXQVerjK2LRlw="
+							},
+							"points": "930:562;694:396",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "v8xqj12aRVqvWW7NlM4=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"text": "«extend»\n(Выбор раздела)\n[выбран раздел «Словарь»]",
+							"left": 920,
+							"top": 404,
+							"width": 160,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "4B3YZZNnTWG6bN7jm3U=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "pjlj55ipQTmMLKUY0o8="
+							},
+							"tail": {
+								"$ref": "P/7/WCqXSwqs8a3QGp8="
+							},
+							"head": {
+								"$ref": "GzPcxjihTIiTWbd4XUQ="
+							},
+							"points": "274:617;556:792",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "vEoQA9KQQN245a2fKeI=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "0olqplHmSLOu3s1YZl8="
+							},
+							"tail": {
+								"$ref": "js2EQ+YvSmuM9uArPvU="
+							},
+							"head": {
+								"$ref": "GzPcxjihTIiTWbd4XUQ="
+							},
+							"points": "600:619;600:790",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "3qHkh9JpSju5AbsKzbw=",
+							"_parent": {
+								"$ref": "2TOSHXfaQnalFsUynVQ="
+							},
+							"model": {
+								"$ref": "OGDtPV+6QwSNMEgv77U="
+							},
+							"tail": {
+								"$ref": "Gqtse3HsQcmmj3UVpqA="
+							},
+							"head": {
+								"$ref": "GzPcxjihTIiTWbd4XUQ="
+							},
+							"points": "926:617;644:792",
+							"lineStyle": 1
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCaseDiagram",
+					"_id": "3riTad+WQPOFjJ6qhb8=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Декомпозиция варианта использования «Разметка датасета»",
+					"documentation": "Декомпозиция базисного прецедента «Разметка датасета». Классы разметки: «Оригинал», «Подозрительно», «Подделка».\n\nКоличественная характеристика диаграммы: акторов и работников — 1; прецедентов — 6; дуг (отношений) — 6.",
+					"ownedViews": [
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "PFqC6GmdR82bBse71OI=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "/4uF+h11R8aZKEy9l6Y="
+							},
+							"left": 455,
+							"top": 290,
+							"width": 250,
+							"height": 129,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "sdMX6lJtQhGkxnAvGQA=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "/6jD7MJoSKC9idl/8f8="
+							},
+							"left": 925,
+							"top": 180,
+							"width": 230,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "NrV697bqTLmkSPQuBqs=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "xnYIQe1AS2iI8tLN6LM="
+							},
+							"left": 925,
+							"top": 420,
+							"width": 230,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "6PyCFOzfScycB9EA9C8=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "XNw0JuenSLWfsZCCbdI="
+							},
+							"left": 80,
+							"top": 670,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "sKXeKyruTO6nZqPNVMk=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "zCygEwrJTBKBlE4cmyk="
+							},
+							"left": 460,
+							"top": 670,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "lJWW05aFSmeD9/NllYs=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "8nAHvwK9QuifnWpgS24="
+							},
+							"left": 840,
+							"top": 670,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "8hWenL87ScedHKTM40c=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "K5DKrnwOT2SqORvbpGg="
+							},
+							"left": 45,
+							"top": 306,
+							"width": 130,
+							"height": 48,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true,
+							"stereotypeDisplay": "label"
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "JqgPYLkPThGTR6+Rq3Y=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "+SvYhGNeRoiqHIxD2is="
+							},
+							"tail": {
+								"$ref": "8hWenL87ScedHKTM40c="
+							},
+							"head": {
+								"$ref": "PFqC6GmdR82bBse71OI="
+							},
+							"points": "175:330;455:330",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "5ElD2S1UR96B2Z5/6UU=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "InWg1TKWQoSlG9hf4dw="
+							},
+							"tail": {
+								"$ref": "PFqC6GmdR82bBse71OI="
+							},
+							"head": {
+								"$ref": "sdMX6lJtQhGkxnAvGQA="
+							},
+							"points": "677:305;960:231",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "EgFSv/noRWCCP+lyWuk=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "pnk1uNBPSoiLPudk9Uo="
+							},
+							"tail": {
+								"$ref": "PFqC6GmdR82bBse71OI="
+							},
+							"head": {
+								"$ref": "NrV697bqTLmkSPQuBqs="
+							},
+							"points": "677:355;959:429",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "21aK7+KZT2ydhD2O9zs=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "QHnUVJfZRNWEwSMHfkM="
+							},
+							"tail": {
+								"$ref": "6PyCFOzfScycB9EA9C8="
+							},
+							"head": {
+								"$ref": "PFqC6GmdR82bBse71OI="
+							},
+							"points": "229:671;488:419",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "thO1AC9UQtqYVBS1hSE=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"text": "«extend»\n(Выбор действия)\n[нажата «Добавить примеры»]",
+							"left": 165,
+							"top": 484,
+							"width": 170,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "g8EdpAAHQQuzShgLe8k=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "P66H6vi9QrWBSYkYSOY="
+							},
+							"tail": {
+								"$ref": "sKXeKyruTO6nZqPNVMk="
+							},
+							"head": {
+								"$ref": "PFqC6GmdR82bBse71OI="
+							},
+							"points": "580:670;580:419",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "h4UDrd9ETDmZz/7h8jc=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"text": "«extend»\n(Разметка примера)\n[пример содержит фото]",
+							"left": 600,
+							"top": 532,
+							"width": 160,
+							"height": 56,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "+xClWf0mQe6kXE+sixI=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"model": {
+								"$ref": "Qt3LBqFER9KYw3M5f2k="
+							},
+							"tail": {
+								"$ref": "lJWW05aFSmeD9/NllYs="
+							},
+							"head": {
+								"$ref": "PFqC6GmdR82bBse71OI="
+							},
+							"points": "931:671;672:419",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "NOiivXE1Rfi9zFD+nAk=",
+							"_parent": {
+								"$ref": "3riTad+WQPOFjJ6qhb8="
+							},
+							"text": "«extend»\n(Выбор действия)\n[нажата «Сформировать выборку»]",
+							"left": 985,
+							"top": 544,
+							"width": 170,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						}
+					]
+				},
+				{
+					"_type": "UMLUseCaseDiagram",
+					"_id": "v6KCprJuTtGltKUh/Y4=",
+					"_parent": {
+						"$ref": "8B98BthfQuGbCgR92s0="
+					},
+					"name": "Декомпозиция варианта использования «Администрирование системы»",
+					"documentation": "Декомпозиция базисного прецедента «Администрирование системы». Разделы панели — расширения в точке «Выбор раздела»; каждое изменение записывается в журнал аудита.\n\nКоличественная характеристика диаграммы: акторов и работников — 1; прецедентов — 7; дуг (отношений) — 9.",
+					"ownedViews": [
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "Ld8pqF7DTRa1/MIo2/g=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "fuP15uiWSXSicZPJUEw="
+							},
+							"left": 480,
+							"top": 265,
+							"width": 240,
+							"height": 101,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "qTkW1O+lSYCP998MiEA=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "JQTnUAotTySnUdf3opg="
+							},
+							"left": 940,
+							"top": 270,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "+PuKnfhiTKKtHubcn00=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "JkL48RINR2KmWatJb+k="
+							},
+							"left": 110,
+							"top": 530,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "IlKM/JYYQOy1TUmzEEk=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "ctn7qYr+T1O4pPYD4sM="
+							},
+							"left": 480,
+							"top": 530,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "SNrk0ffOTsicPiXeda4=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "Z6dYqtGNSoOaCbfBL4Y="
+							},
+							"left": 850,
+							"top": 530,
+							"width": 240,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "NZva8nNsR5Wa0CWzQ54=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "1AkVl/4ZSgWLr8uhmr0="
+							},
+							"left": 110,
+							"top": 759,
+							"width": 240,
+							"height": 82,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLUseCaseView",
+							"_id": "ZV3uGAI4SE+8wP48ifQ=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "SNrXp7PcQSyfV0TEJ+4="
+							},
+							"left": 675,
+							"top": 770,
+							"width": 220,
+							"height": 59,
+							"wordWrap": true,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "x8r5GpLmTW2XTXpCYyw=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "apig+IrPThm8ov8snmY="
+							},
+							"left": 55,
+							"top": 276,
+							"width": 130,
+							"height": 48,
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"suppressReceptions": true,
+							"stereotypeDisplay": "label"
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "BSj/Sdc7TJKFLEyX1zg=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "CJoP7JJIRESDsRLqSXw="
+							},
+							"tail": {
+								"$ref": "x8r5GpLmTW2XTXpCYyw="
+							},
+							"head": {
+								"$ref": "Ld8pqF7DTRa1/MIo2/g="
+							},
+							"points": "185:300;480:300",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "NitoW24hR5Cg9mekxQo=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "orbNXvw/RLa6CzRluVs="
+							},
+							"tail": {
+								"$ref": "qTkW1O+lSYCP998MiEA="
+							},
+							"head": {
+								"$ref": "Ld8pqF7DTRa1/MIo2/g="
+							},
+							"points": "940:300;720:300",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "os0zq14FQu2DXD4Zepo=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"text": "«extend»\n(Выбор раздела)\n[выбран раздел «Мониторинг»]",
+							"left": 765,
+							"top": 194,
+							"width": 170,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "p3zoo1frTzimKAfqWzY=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "CfkEsbtgRNGLy5D5xd0="
+							},
+							"tail": {
+								"$ref": "+PuKnfhiTKKtHubcn00="
+							},
+							"head": {
+								"$ref": "Ld8pqF7DTRa1/MIo2/g="
+							},
+							"points": "270:532;506:366",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "fJg4KPLkRjeKlsPlmzQ=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"text": "«extend»\n(Выбор раздела)\n[выбран раздел «Модели»]",
+							"left": 170,
+							"top": 394,
+							"width": 160,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "uGrng+2kQlyAU6+mP1g=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "fCQs78DzSymI+sAQhxE="
+							},
+							"tail": {
+								"$ref": "IlKM/JYYQOy1TUmzEEk="
+							},
+							"head": {
+								"$ref": "Ld8pqF7DTRa1/MIo2/g="
+							},
+							"points": "600:530;600:366",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "u8vfE2CeROGCWL0y2R4=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"text": "«extend»\n(Выбор раздела)\n[выбран раздел «Пользователи»]",
+							"left": 440,
+							"top": 424,
+							"width": 150,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLExtendView",
+							"_id": "E0lECEVPRFyaVCLkYak=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "PtlpFI47QKqoPQk/CxU="
+							},
+							"tail": {
+								"$ref": "SNrk0ffOTsicPiXeda4="
+							},
+							"head": {
+								"$ref": "Ld8pqF7DTRa1/MIo2/g="
+							},
+							"points": "930:532;694:366",
+							"lineStyle": 1,
+							"stereotypeDisplay": "none"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "8Pspw9YlR6WknYsCcZk=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"text": "«extend»\n(Выбор раздела)\n[выбран раздел «Эксперты»]",
+							"left": 920,
+							"top": 394,
+							"width": 160,
+							"height": 72,
+							"horzAlign": 2,
+							"vertAlign": 5
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "JQrMMPVuSfC/10MQJKs=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "UZb7R84ZS6ygvm5JZTE="
+							},
+							"tail": {
+								"$ref": "+PuKnfhiTKKtHubcn00="
+							},
+							"head": {
+								"$ref": "NZva8nNsR5Wa0CWzQ54="
+							},
+							"points": "230:589;230:759",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "svQFxHGMS8GjGR1WcTk=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "XZidhj4PSnG1XZpiK6I="
+							},
+							"tail": {
+								"$ref": "IlKM/JYYQOy1TUmzEEk="
+							},
+							"head": {
+								"$ref": "ZV3uGAI4SE+8wP48ifQ="
+							},
+							"points": "622:588;763:771",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "G+esFkYfRy6UF7Zt8us=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "wEvaAk6USlCcMugKkMw="
+							},
+							"tail": {
+								"$ref": "+PuKnfhiTKKtHubcn00="
+							},
+							"head": {
+								"$ref": "ZV3uGAI4SE+8wP48ifQ="
+							},
+							"points": "289:585;727:774",
+							"lineStyle": 1
+						},
+						{
+							"_type": "UMLIncludeView",
+							"_id": "eLLdthJzRnmkdpAnAnY=",
+							"_parent": {
+								"$ref": "v6KCprJuTtGltKUh/Y4="
+							},
+							"model": {
+								"$ref": "xegQ0oFVTWqwBj5Uf18="
+							},
+							"tail": {
+								"$ref": "SNrk0ffOTsicPiXeda4="
+							},
+							"head": {
+								"$ref": "ZV3uGAI4SE+8wP48ifQ="
+							},
+							"points": "948:588;807:771",
+							"lineStyle": 1
+						}
+					]
+				}
+			]
+		},
+		{
+			"_type": "UMLModel",
+			"_id": "NlaCpO1uRCeQDjkJu7A=",
+			"_parent": {
+				"$ref": "yeSfgMvpQI6TKNEz+Bw="
+			},
+			"name": "Logical View"
+		},
+		{
+			"_type": "UMLModel",
+			"_id": "OL9ditykRbabZ2BT+VQ=",
+			"_parent": {
+				"$ref": "yeSfgMvpQI6TKNEz+Bw="
+			},
+			"name": "Component View"
+		},
+		{
+			"_type": "UMLModel",
+			"_id": "4ANlHmDESvu4k/HT24s=",
+			"_parent": {
+				"$ref": "yeSfgMvpQI6TKNEz+Bw="
+			},
+			"name": "Deployment View"
+		}
+	]
+}

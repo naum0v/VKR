@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="823" height="918" viewBox="5 52 823 918">
+<rect x="5" y="52" width="823" height="918" fill="#fff"/>
+<circle cx="270.0" cy="82.0" r="10.0" fill="#000"/>
+<rect x="135" y="132" width="270" height="84" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="270.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">В очереди</text>
+<line x1="135" y1="158" x2="405" y2="158" stroke="#000"/>
+<text x="143.0" y="175.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Статус := «в очереди»</text>
+<text x="143.0" y="191.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Попытка := 1</text>
+<text x="143.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Ожидание свободного обработчика</text>
+<rect x="511" y="256" width="248" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="635.0" y="274.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Отменён</text>
+<line x1="511" y1="282" x2="759" y2="282" stroke="#000"/>
+<text x="519.0" y="299.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Статус := «отменён»</text>
+<text x="519.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Удаление загруженных снимков</text>
+<circle cx="795.0" cy="290.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="795.0" cy="290.0" r="8.0" fill="#000"/>
+<rect x="112" y="256" width="316" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="270.0" y="274.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Подготовка данных</text>
+<line x1="112" y1="282" x2="428" y2="282" stroke="#000"/>
+<text x="120.0" y="299.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Статус := «подготовка»</text>
+<text x="120.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Нормализация текста и проверка снимков</text>
+<polygon points="256,398.0 270.0,387 284,398.0 270.0,409" fill="#fff" stroke="#000"/>
+<rect x="532" y="364" width="206" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="635.0" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Снимки непригодны</text>
+<line x1="532" y1="390" x2="738" y2="390" stroke="#000"/>
+<text x="540.0" y="407.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Статус := «переснять»</text>
+<text x="540.0" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Формирование причин</text>
+<circle cx="635.0" cy="485.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="635.0" cy="485.0" r="8.0" fill="#000"/>
+<circle cx="270.0" cy="485.0" r="8.0" fill="#000"/>
+<rect x="123" y="538" width="294" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="270.0" y="556.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Выполнение моделей</text>
+<line x1="123" y1="564" x2="417" y2="564" stroke="#000"/>
+<text x="131.0" y="581.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Статус := «анализ»</text>
+<text x="131.0" y="597.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Запуск нейросетевых моделей по виду</text>
+<polygon points="256,657.0 270.0,646 284,657.0 270.0,668" fill="#fff" stroke="#000"/>
+<rect x="543" y="708" width="184" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="635.0" y="726.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Ошибка</text>
+<line x1="543" y1="734" x2="727" y2="734" stroke="#000"/>
+<text x="551.0" y="751.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Статус := «ошибка»</text>
+<text x="551.0" y="767.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Запись сбоя в журнал</text>
+<circle cx="635.0" cy="850.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="635.0" cy="850.0" r="8.0" fill="#000"/>
+<rect x="155" y="708" width="230" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="270.0" y="726.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Объединение признаков</text>
+<line x1="155" y1="734" x2="385" y2="734" stroke="#000"/>
+<text x="163.0" y="751.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Статус := «оценка»</text>
+<text x="163.0" y="767.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Расчёт оценки по признакам</text>
+<rect x="150" y="816" width="240" height="68" rx="10" ry="10" fill="#fff" stroke="#000"/>
+<text x="270.0" y="834.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">Готово</text>
+<line x1="150" y1="842" x2="390" y2="842" stroke="#000"/>
+<text x="158.0" y="859.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">entry/Статус := «готово»</text>
+<text x="158.0" y="875.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">do/Отправка результата клиенту</text>
+<circle cx="270.0" cy="937.0" r="13.0" fill="#fff" stroke="#000"/>
+<circle cx="270.0" cy="937.0" r="8.0" fill="#000"/>
+<path d="M270.0,92.0 L270.0,132.0" fill="none" stroke="#000"/>
+<path d="M265.0,123.3 L270.0,132.0 L275.0,123.3" fill="none" stroke="#000"/>
+<path d="M270.0,216.0 L270.0,256.0" fill="none" stroke="#000"/>
+<path d="M265.0,247.3 L270.0,256.0 L275.0,247.3" fill="none" stroke="#000"/>
+<path d="M405.0,174.0 L635.0,174.0 L635.0,256.0" fill="none" stroke="#000"/>
+<path d="M630.0,247.3 L635.0,256.0 L640.0,247.3" fill="none" stroke="#000"/>
+<path d="M759.0,290.0 L782.0,290.0" fill="none" stroke="#000"/>
+<path d="M773.3,295.0 L782.0,290.0 L773.3,285.0" fill="none" stroke="#000"/>
+<path d="M270.0,324.0 L270.0,387.0" fill="none" stroke="#000"/>
+<path d="M265.0,378.3 L270.0,387.0 L275.0,378.3" fill="none" stroke="#000"/>
+<path d="M284.0,398.0 L532.0,398.0" fill="none" stroke="#000"/>
+<path d="M523.3,403.0 L532.0,398.0 L523.3,393.0" fill="none" stroke="#000"/>
+<path d="M270.0,409.0 L270.0,477.0" fill="none" stroke="#000"/>
+<path d="M265.0,468.3 L270.0,477.0 L275.0,468.3" fill="none" stroke="#000"/>
+<path d="M635.0,432.0 L635.0,472.0" fill="none" stroke="#000"/>
+<path d="M630.0,463.3 L635.0,472.0 L640.0,463.3" fill="none" stroke="#000"/>
+<path d="M270.0,493.0 L270.0,538.0" fill="none" stroke="#000"/>
+<path d="M265.0,529.3 L270.0,538.0 L275.0,529.3" fill="none" stroke="#000"/>
+<path d="M270.0,606.0 L270.0,646.0" fill="none" stroke="#000"/>
+<path d="M265.0,637.3 L270.0,646.0 L275.0,637.3" fill="none" stroke="#000"/>
+<path d="M256.0,657.0 L25.0,657.0 L25.0,485.0 L262.0,485.0" fill="none" stroke="#000"/>
+<path d="M253.3,490.0 L262.0,485.0 L253.3,480.0" fill="none" stroke="#000"/>
+<path d="M284.0,657.0 L635.0,657.0 L635.0,708.0" fill="none" stroke="#000"/>
+<path d="M630.0,699.3 L635.0,708.0 L640.0,699.3" fill="none" stroke="#000"/>
+<path d="M270.0,668.0 L270.0,708.0" fill="none" stroke="#000"/>
+<path d="M265.0,699.3 L270.0,708.0 L275.0,699.3" fill="none" stroke="#000"/>
+<path d="M635.0,776.0 L635.0,837.0" fill="none" stroke="#000"/>
+<path d="M630.0,828.3 L635.0,837.0 L640.0,828.3" fill="none" stroke="#000"/>
+<path d="M270.0,776.0 L270.0,816.0" fill="none" stroke="#000"/>
+<path d="M265.0,807.3 L270.0,816.0 L275.0,807.3" fill="none" stroke="#000"/>
+<path d="M270.0,884.0 L270.0,924.0" fill="none" stroke="#000"/>
+<path d="M265.0,915.3 L270.0,924.0 L275.0,915.3" fill="none" stroke="#000"/>
+<rect x="275.3" y="221.0" width="169.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="360.0" y="233.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">запрос взят обработчиком</text>
+<rect x="412.2" y="154.0" width="125.6" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="475.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">команда «Отменить»</text>
+<rect x="291.4" y="379.0" width="131.2" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="357.0" y="391.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[снимки непригодны]</text>
+<rect x="275.8" y="414.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="296.0" y="426.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+<rect x="34.2" y="637.0" width="213.7" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="141.0" y="649.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[сбой, Попытка &lt; 3] / Попытка += 1</text>
+<rect x="291.6" y="638.0" width="122.7" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="353.0" y="650.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[сбой, Попытка = 3]</text>
+<rect x="275.8" y="673.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="296.0" y="685.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">[else]</text>
+</svg>
