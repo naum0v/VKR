@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="518" viewBox="30 25 490 518">
+<rect x="30" y="25" width="490" height="518" fill="#fff"/>
+<rect x="50" y="45" width="326" height="80" fill="#fff" stroke="#000"/>
+<text x="213.0" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«boundary»</text>
+<text x="213.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Панель администратора</text>
+<line x1="50" y1="89" x2="376" y2="89" stroke="#000"/>
+<line x1="50" y1="99" x2="376" y2="99" stroke="#000"/>
+<text x="57.0" y="116.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+установить(версия: Версия модели): Boolean</text>
+<rect x="50" y="200" width="450" height="116" fill="#fff" stroke="#000"/>
+<text x="275.0" y="217.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«control»</text>
+<text x="275.0" y="235.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Управление системой</text>
+<line x1="50" y1="244" x2="500" y2="244" stroke="#000"/>
+<line x1="50" y1="254" x2="500" y2="254" stroke="#000"/>
+<text x="57.0" y="271.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+активировать(версия: Версия модели): Boolean</text>
+<text x="57.0" y="289.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+назначить роль(запись: Учётная запись, роль: String): Boolean</text>
+<text x="57.0" y="307.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+откатить(версия: Версия модели): Boolean</text>
+<rect x="50" y="391" width="318" height="132" fill="#fff" stroke="#000"/>
+<text x="209.0" y="408.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="209.0" y="426.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Версия модели</text>
+<line x1="50" y1="435" x2="368" y2="435" stroke="#000"/>
+<text x="57.0" y="452.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-номер: String</text>
+<text x="57.0" y="470.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-F1: Real</text>
+<text x="57.0" y="488.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-статус: String</text>
+<line x1="50" y1="497" x2="368" y2="497" stroke="#000"/>
+<text x="57.0" y="514.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+готова к замене(текущая F1: Real): Boolean</text>
+<path d="M213.0,125.0 L213.0,200.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M207.4,189.4 L213.0,200.0 L218.6,189.4" fill="none" stroke="#000"/>
+<path d="M209.0,316.0 L209.0,391.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M203.4,380.4 L209.0,391.0 L214.6,380.4" fill="none" stroke="#000"/>
+<rect x="218.8" y="154.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="239.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«call»</text>
+<rect x="214.1" y="345.0" width="33.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="231.0" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«use»</text>
+</svg>

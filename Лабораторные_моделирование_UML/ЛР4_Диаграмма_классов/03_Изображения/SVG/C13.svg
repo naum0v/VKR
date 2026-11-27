@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="324" viewBox="30 25 208 324">
+<rect x="30" y="25" width="208" height="324" fill="#fff"/>
+<rect x="50" y="45" width="168" height="106" fill="#fff" stroke="#000"/>
+<text x="134.0" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="134.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Визуальный эталон</text>
+<line x1="50" y1="89" x2="218" y2="89" stroke="#000"/>
+<text x="57.0" y="106.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-вид: String</text>
+<text x="57.0" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-фото: Image</text>
+<text x="57.0" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-отметки: String[0..*]</text>
+<rect x="50" y="187" width="154" height="142" fill="#fff" stroke="#000"/>
+<text x="127.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="127.0" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Запись аудита</text>
+<line x1="50" y1="231" x2="204" y2="231" stroke="#000"/>
+<text x="57.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-время: DateTime</text>
+<text x="57.0" y="266.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-действие: String</text>
+<text x="57.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-объект: String</text>
+<text x="57.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-было: String[0..1]</text>
+<text x="57.0" y="320.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-стало: String[0..1]</text>
+</svg>

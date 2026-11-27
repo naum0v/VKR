@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="577" height="285" viewBox="0 0 577 285">
+<rect width="577" height="285" fill="#fff"/>
+<line x1="120.0" y1="81.0" x2="120.0" y2="255.0" stroke="#000" stroke-dasharray="3,3"/>
+<line x1="356.0" y1="81.0" x2="356.0" y2="255.0" stroke="#000" stroke-dasharray="3,3"/>
+<line x1="499.0" y1="81.0" x2="499.0" y2="255.0" stroke="#000" stroke-dasharray="3,3"/>
+<rect x="40.0" y="40.0" width="160.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="120.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="120.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Анализ объявления</text>
+<rect x="291.0" y="40.0" width="130.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="356.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="356.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Синтез оценки</text>
+<rect x="451.0" y="40.0" width="96.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="499.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«entity»</text>
+<text x="499.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Проверка</text>
+<rect x="349.0" y="119.0" width="14.0" height="51.0" fill="#fff" stroke="#000"/>
+<rect x="492.0" y="200.0" width="14.0" height="25.0" fill="#fff" stroke="#000"/>
+<path d="M121.0,119.0 L349.0,119.0" fill="none" stroke="#000"/>
+<polygon points="349.0,119.0 338.1,113.9 338.1,124.1" fill="#000" stroke="#000"/>
+<text x="224.0" y="113.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 : сформировать(признаки)</text>
+<path d="M356.0,170.0 L121.0,170.0" fill="none" stroke="#000" stroke-dasharray="5,3"/>
+<path d="M131.6,175.6 L121.0,170.0 L131.6,164.4" fill="none" stroke="#000"/>
+<text x="295.0" y="163.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 : заключение</text>
+<path d="M121.0,200.0 L492.0,200.0" fill="none" stroke="#000"/>
+<polygon points="492.0,200.0 481.1,194.9 481.1,205.1" fill="#000" stroke="#000"/>
+<text x="197.0" y="193.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 : завершить(итог)</text>
+</svg>

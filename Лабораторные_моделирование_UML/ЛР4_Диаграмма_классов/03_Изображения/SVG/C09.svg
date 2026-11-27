@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="386" height="430" viewBox="30 25 386 430">
+<rect x="30" y="25" width="386" height="430" fill="#fff"/>
+<rect x="50" y="45" width="222" height="80" fill="#fff" stroke="#000"/>
+<text x="161.0" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«control»</text>
+<text x="161.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Оценка текста</text>
+<line x1="50" y1="89" x2="272" y2="89" stroke="#000"/>
+<line x1="50" y1="99" x2="272" y2="99" stroke="#000"/>
+<text x="57.0" y="116.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+риск(описание: String): Real</text>
+<rect x="50" y="200" width="294" height="80" fill="#fff" stroke="#000"/>
+<text x="197.0" y="217.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«control»</text>
+<text x="197.0" y="235.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Анализ объявления</text>
+<line x1="50" y1="244" x2="344" y2="244" stroke="#000"/>
+<line x1="50" y1="254" x2="344" y2="254" stroke="#000"/>
+<text x="57.0" y="271.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+оценить(данные: Объявление): Проверка</text>
+<rect x="50" y="355" width="346" height="80" fill="#fff" stroke="#000"/>
+<text x="223.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«control»</text>
+<text x="223.0" y="390.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Синтез оценки</text>
+<line x1="50" y1="399" x2="396" y2="399" stroke="#000"/>
+<line x1="50" y1="409" x2="396" y2="409" stroke="#000"/>
+<text x="57.0" y="426.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+сформировать(признаки: String[*]): Заключение</text>
+<path d="M161.0,200.0 L161.0,125.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M166.6,135.6 L161.0,125.0 L155.4,135.6" fill="none" stroke="#000"/>
+<path d="M197.0,280.0 L197.0,355.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M191.4,344.4 L197.0,355.0 L202.6,344.4" fill="none" stroke="#000"/>
+<rect x="166.8" y="154.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="187.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«call»</text>
+<rect x="202.8" y="309.0" width="40.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="223.0" y="321.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«call»</text>
+</svg>

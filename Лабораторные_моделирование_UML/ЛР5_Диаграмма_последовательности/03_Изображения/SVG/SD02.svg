@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="423" viewBox="0 0 569 423">
+<rect width="569" height="423" fill="#fff"/>
+<line x1="226.0" y1="81.0" x2="226.0" y2="393.0" stroke="#000" stroke-dasharray="3,3"/>
+<line x1="470.0" y1="81.0" x2="470.0" y2="393.0" stroke="#000" stroke-dasharray="3,3"/>
+<rect x="169.0" y="40.0" width="114.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="226.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="226.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Форма входа</text>
+<rect x="401.0" y="40.0" width="138.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="470.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="470.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Служба доступа</text>
+<rect x="463.0" y="192.0" width="14.0" height="51.0" fill="#fff" stroke="#000"/>
+<rect x="463.0" y="318.0" width="14.0" height="25.0" fill="#fff" stroke="#000"/>
+<rect x="20.0" y="105.0" width="478.0" height="256.0" fill="none" stroke="#000"/>
+<polygon points="20.0,105.0 20.0,131.0 57.7,131.0 70.7,118.0 70.7,105.0" fill="#fff" stroke="#000"/>
+<text x="25.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#000">alt</text>
+<text x="40.0" y="158.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">[создание записи]</text>
+<line x1="20.0" y1="257.0" x2="497.0" y2="257.0" stroke="#000" stroke-dasharray="10,3"/>
+<text x="40.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">[восстановление доступа]</text>
+<path d="M227.0,192.0 L463.0,192.0" fill="none" stroke="#000"/>
+<polygon points="463.0,192.0 452.1,186.9 452.1,197.1" fill="#000" stroke="#000"/>
+<text x="333.0" y="186.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 : зарегистрировать(почта)</text>
+<path d="M470.0,243.0 L227.0,243.0" fill="none" stroke="#000" stroke-dasharray="5,3"/>
+<path d="M237.6,248.6 L227.0,243.0 L237.6,237.4" fill="none" stroke="#000"/>
+<text x="369.0" y="237.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 : результат регистрации</text>
+<path d="M227.0,318.0 L463.0,318.0" fill="none" stroke="#000"/>
+<polygon points="463.0,318.0 452.1,312.9 452.1,323.1" fill="#000" stroke="#000"/>
+<text x="328.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 : сбросить пароль(почта)</text>
+</svg>

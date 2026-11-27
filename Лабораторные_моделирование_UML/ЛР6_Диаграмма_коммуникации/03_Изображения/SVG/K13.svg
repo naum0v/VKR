@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1117" height="330" viewBox="0 0 1117 330">
+<rect width="1117" height="330" fill="#fff"/>
+<path d="M38.0,60.0 L38.0,120.0 L274.0,120.0" fill="none" stroke="#000"/>
+<path d="M292.0,140.0 L292.0,200.0 L533.0,200.0" fill="none" stroke="#000"/>
+<path d="M550.0,220.0 L550.0,280.0 L957.0,280.0" fill="none" stroke="#000"/>
+<rect x="20.0" y="20.0" width="134.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="87.0" y="36.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«worker»</text>
+<text x="87.0" y="53.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Администратор</text>
+<rect x="274.0" y="100.0" width="190.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="369.0" y="116.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="369.0" y="133.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Панель администратора</text>
+<rect x="532.0" y="180.0" width="176.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="620.0" y="196.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="620.0" y="213.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Управление системой</text>
+<rect x="957.0" y="260.0" width="130.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="1022.0" y="276.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«entity»</text>
+<text x="1022.0" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Версия модели</text>
+<line x1="50.0" y1="91.0" x2="90.0" y2="91.0" stroke="#000"/>
+<polygon points="90.0,91.0 79.1,85.9 79.1,96.1" fill="#000" stroke="#000"/>
+<text x="173.9" y="96.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 : установить(версия)</text>
+<line x1="90.0" y1="109.0" x2="50.0" y2="109.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M60.6,114.6 L50.0,109.0 L60.6,103.4" fill="none" stroke="#000"/>
+<text x="179.1" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">6 : результат установки</text>
+<line x1="304.0" y1="171.0" x2="344.0" y2="171.0" stroke="#000"/>
+<polygon points="344.0,171.0 333.1,165.9 333.1,176.1" fill="#000" stroke="#000"/>
+<text x="435.5" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 : активировать(версия)</text>
+<line x1="344.0" y1="189.0" x2="304.0" y2="189.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M314.6,194.6 L304.0,189.0 L314.6,183.4" fill="none" stroke="#000"/>
+<text x="417.9" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">5 : версия принята?</text>
+<line x1="562.0" y1="251.0" x2="602.0" y2="251.0" stroke="#000"/>
+<polygon points="602.0,251.0 591.1,245.9 591.1,256.1" fill="#000" stroke="#000"/>
+<text x="776.6" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 [веса совместимы] : готова к замене(текущая F1)</text>
+<line x1="602.0" y1="269.0" x2="562.0" y2="269.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M572.6,274.6 L562.0,269.0 L572.6,263.4" fill="none" stroke="#000"/>
+<text x="750.6" y="274.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 [веса совместимы] : решение по качеству</text>
+</svg>

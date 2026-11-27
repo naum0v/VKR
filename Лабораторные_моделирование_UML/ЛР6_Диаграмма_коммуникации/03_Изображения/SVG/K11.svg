@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="988" height="284" viewBox="0 0 988 284">
+<rect width="988" height="284" fill="#fff"/>
+<path d="M38.0,60.0 L38.0,120.0 L409.0,120.0" fill="none" stroke="#000"/>
+<path d="M427.0,140.0 L427.0,234.0 L798.0,234.0" fill="none" stroke="#000"/>
+<rect x="20.0" y="20.0" width="88.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="64.0" y="36.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«worker»</text>
+<text x="64.0" y="53.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Эксперт</text>
+<rect x="409.0" y="100.0" width="164.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="491.0" y="116.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="491.0" y="133.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Панель базы знаний</text>
+<rect x="798.0" y="214.0" width="160.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="878.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="878.0" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Редактор каталога</text>
+<line x1="50.0" y1="91.0" x2="90.0" y2="91.0" stroke="#000"/>
+<polygon points="90.0,91.0 79.1,85.9 79.1,96.1" fill="#000" stroke="#000"/>
+<text x="246.6" y="96.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 [изменена карточка] : сохранить(карточка)</text>
+<line x1="90.0" y1="109.0" x2="50.0" y2="109.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M60.6,114.6 L50.0,109.0 L60.6,103.4" fill="none" stroke="#000"/>
+<text x="236.7" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 [изменена карточка] : результат записи</text>
+<line x1="439.0" y1="171.0" x2="479.0" y2="171.0" stroke="#000"/>
+<polygon points="479.0,171.0 468.1,165.9 468.1,176.1" fill="#000" stroke="#000"/>
+<text x="635.6" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 [изменена карточка] : сохранить(карточка)</text>
+<line x1="478.0" y1="189.0" x2="438.0" y2="189.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M448.6,194.6 L438.0,189.0 L448.6,183.4" fill="none" stroke="#000"/>
+<text x="628.5" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 [изменена карточка] : запись сохранена?</text>
+<line x1="439.0" y1="205.0" x2="479.0" y2="205.0" stroke="#000"/>
+<polygon points="479.0,205.0 468.1,199.9 468.1,210.1" fill="#000" stroke="#000"/>
+<text x="633.7" y="210.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">5 [обновление цен] : обновить цены(артикул)</text>
+<line x1="479.0" y1="223.0" x2="439.0" y2="223.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M449.6,228.6 L439.0,223.0 L449.6,217.4" fill="none" stroke="#000"/>
+<text x="618.1" y="228.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">6 [обновление цен] : статус обновления</text>
+</svg>

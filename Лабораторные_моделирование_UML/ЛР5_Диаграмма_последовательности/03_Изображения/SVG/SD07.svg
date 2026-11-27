@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="317" viewBox="0 0 584 317">
+<rect width="584" height="317" fill="#fff"/>
+<line x1="238.0" y1="81.0" x2="238.0" y2="287.0" stroke="#000" stroke-dasharray="3,3"/>
+<line x1="482.0" y1="81.0" x2="482.0" y2="287.0" stroke="#000" stroke-dasharray="3,3"/>
+<rect x="169.0" y="40.0" width="138.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="238.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="238.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Анализ осмотра</text>
+<rect x="410.0" y="40.0" width="144.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="482.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="482.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Анализ упаковки</text>
+<rect x="475.0" y="192.0" width="14.0" height="51.0" fill="#fff" stroke="#000"/>
+<rect x="20.0" y="105.0" width="490.0" height="150.0" fill="none" stroke="#000"/>
+<polygon points="20.0,105.0 20.0,131.0 57.7,131.0 70.7,118.0 70.7,105.0" fill="#fff" stroke="#000"/>
+<text x="25.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#000">opt</text>
+<text x="40.0" y="158.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">[доступен эталон артикула]</text>
+<path d="M239.0,192.0 L475.0,192.0" fill="none" stroke="#000"/>
+<polygon points="475.0,192.0 464.1,186.9 464.1,197.1" fill="#000" stroke="#000"/>
+<text x="346.0" y="186.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 : сравнить(осмотр, эталон)</text>
+<path d="M482.0,243.0 L239.0,243.0" fill="none" stroke="#000" stroke-dasharray="5,3"/>
+<path d="M249.6,248.6 L239.0,243.0 L249.6,237.4" fill="none" stroke="#000"/>
+<text x="396.0" y="237.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 : оценка полиграфии</text>
+</svg>

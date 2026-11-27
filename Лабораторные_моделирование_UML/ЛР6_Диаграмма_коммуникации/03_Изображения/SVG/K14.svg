@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="695" height="204" viewBox="0 0 695 204">
+<rect width="695" height="204" fill="#fff"/>
+<path d="M38.0,60.0 L38.0,154.0 L490.0,154.0" fill="none" stroke="#000"/>
+<rect x="20.0" y="20.0" width="190.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="115.0" y="36.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="115.0" y="53.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Панель администратора</text>
+<rect x="489.0" y="134.0" width="176.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="577.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="577.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Управление системой</text>
+<line x1="50.0" y1="91.0" x2="90.0" y2="91.0" stroke="#000"/>
+<polygon points="90.0,91.0 79.1,85.9 79.1,96.1" fill="#000" stroke="#000"/>
+<text x="286.8" y="96.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 [изменение полномочий] : назначить роль(запись, роль)</text>
+<line x1="89.0" y1="109.0" x2="49.0" y2="109.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M59.6,114.6 L49.0,109.0 L59.6,103.4" fill="none" stroke="#000"/>
+<text x="262.2" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 [изменение полномочий] : результат назначения</text>
+<line x1="50.0" y1="125.0" x2="90.0" y2="125.0" stroke="#000"/>
+<polygon points="90.0,125.0 79.1,119.9 79.1,130.1" fill="#000" stroke="#000"/>
+<text x="223.8" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 [возврат версии] : откатить(версия)</text>
+<line x1="90.0" y1="143.0" x2="50.0" y2="143.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M60.6,148.6 L50.0,143.0 L60.6,137.4" fill="none" stroke="#000"/>
+<text x="225.3" y="148.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 [возврат версии] : результат отката</text>
+</svg>

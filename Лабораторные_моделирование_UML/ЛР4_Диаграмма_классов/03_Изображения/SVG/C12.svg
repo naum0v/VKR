@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="346" height="570" viewBox="30 25 346 570">
+<rect x="30" y="25" width="346" height="570" fill="#fff"/>
+<rect x="50" y="45" width="306" height="150" fill="#fff" stroke="#000"/>
+<text x="203.0" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="203.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Карточка детали</text>
+<line x1="50" y1="89" x2="356" y2="89" stroke="#000"/>
+<text x="57.0" y="106.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-артикул: String</text>
+<text x="57.0" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-минимальная цена: Decimal[0..1]</text>
+<text x="57.0" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-максимальная цена: Decimal[0..1]</text>
+<text x="57.0" y="160.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-диапазон действителен до: DateTime[0..1]</text>
+<line x1="50" y1="169" x2="356" y2="169" stroke="#000"/>
+<text x="57.0" y="186.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+оценить цену(цена: Decimal): Оценка цены</text>
+<rect x="50" y="270" width="294" height="80" fill="#fff" stroke="#000"/>
+<text x="197.0" y="287.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«control»</text>
+<text x="197.0" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Анализ объявления</text>
+<line x1="50" y1="314" x2="344" y2="314" stroke="#000"/>
+<line x1="50" y1="324" x2="344" y2="324" stroke="#000"/>
+<text x="57.0" y="341.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+оценить(данные: Объявление): Проверка</text>
+<rect x="50" y="425" width="262" height="150" fill="#fff" stroke="#000"/>
+<text x="181.0" y="442.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="181.0" y="460.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Проверка</text>
+<line x1="50" y1="469" x2="312" y2="469" stroke="#000"/>
+<text x="57.0" y="486.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-номер: UUID</text>
+<text x="57.0" y="504.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-создана: DateTime</text>
+<text x="57.0" y="522.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-вид: String</text>
+<text x="57.0" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">-статус: String</text>
+<line x1="50" y1="549" x2="312" y2="549" stroke="#000"/>
+<text x="57.0" y="566.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#000">+завершить(итог: Заключение): Void</text>
+<path d="M197.0,270.0 L197.0,195.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M202.6,205.6 L197.0,195.0 L191.4,205.6" fill="none" stroke="#000"/>
+<path d="M181.0,350.0 L181.0,425.0" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<path d="M175.4,414.4 L181.0,425.0 L186.6,414.4" fill="none" stroke="#000"/>
+<rect x="202.1" y="224.0" width="33.8" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="219.0" y="236.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«use»</text>
+<rect x="186.7" y="379.0" width="86.6" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="230.0" y="391.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«instantiate»</text>
+</svg>

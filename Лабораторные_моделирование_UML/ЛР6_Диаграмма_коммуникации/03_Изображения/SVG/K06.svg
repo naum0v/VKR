@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="871" height="356" viewBox="0 0 871 356">
+<rect width="871" height="356" fill="#fff"/>
+<path d="M83.0,86.0 L83.0,146.0 L304.0,146.0" fill="none" stroke="#000"/>
+<path d="M322.0,166.0 L322.0,226.0 L525.0,226.0" fill="none" stroke="#000"/>
+<path d="M543.0,246.0 L543.0,306.0 L761.0,306.0" fill="none" stroke="#000"/>
+<rect x="20.0" y="20.0" width="126.0" height="66.0" fill="#fff"/>
+<circle cx="83.0" cy="26.4" r="5.4" fill="#fff" stroke="#000"/><line x1="83.0" y1="31.9" x2="83.0" y2="44.4" stroke="#000"/><line x1="72.5" y1="35.7" x2="93.5" y2="35.7" stroke="#000"/><line x1="83.0" y1="44.4" x2="72.5" y2="59.0" stroke="#000"/><line x1="83.0" y1="44.4" x2="93.5" y2="59.0" stroke="#000"/>
+<text x="83.0" y="77.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Пользователь</text>
+<rect x="304.0" y="126.0" width="130.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="369.0" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="369.0" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Форма осмотра</text>
+<rect x="525.0" y="206.0" width="138.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="594.0" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="594.0" y="239.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Анализ осмотра</text>
+<rect x="761.0" y="286.0" width="80.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="801.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«entity»</text>
+<text x="801.0" y="319.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Осмотр</text>
+<line x1="95.0" y1="117.0" x2="135.0" y2="117.0" stroke="#000"/>
+<polygon points="135.0,117.0 124.1,111.9 124.1,122.1" fill="#000" stroke="#000"/>
+<text x="215.1" y="122.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 : отправить(осмотр)</text>
+<line x1="135.0" y1="135.0" x2="95.0" y2="135.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M105.6,140.6 L95.0,135.0 L105.6,129.4" fill="none" stroke="#000"/>
+<text x="216.5" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">6 : результат осмотра</text>
+<line x1="334.0" y1="197.0" x2="374.0" y2="197.0" stroke="#000"/>
+<polygon points="374.0,197.0 363.1,191.9 363.1,202.1" fill="#000" stroke="#000"/>
+<text x="446.5" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 : оценить(осмотр)</text>
+<line x1="374.0" y1="215.0" x2="334.0" y2="215.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M344.6,220.6 L334.0,215.0 L344.6,209.4" fill="none" stroke="#000"/>
+<text x="423.2" y="220.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">5 : проверка</text>
+<line x1="555.0" y1="277.0" x2="595.0" y2="277.0" stroke="#000"/>
+<polygon points="595.0,277.0 584.1,271.9 584.1,282.1" fill="#000" stroke="#000"/>
+<text x="675.2" y="282.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 : есть фото детали()</text>
+<line x1="595.0" y1="295.0" x2="555.0" y2="295.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M565.6,300.6 L555.0,295.0 L565.6,289.4" fill="none" stroke="#000"/>
+<text x="672.7" y="300.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 : снимок доступен?</text>
+</svg>

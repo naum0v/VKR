@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="443" viewBox="0 0 600 443">
+<rect width="600" height="443" fill="#fff"/>
+<line x1="211.0" y1="81.0" x2="211.0" y2="413.0" stroke="#000" stroke-dasharray="3,3"/>
+<line x1="482.0" y1="81.0" x2="482.0" y2="413.0" stroke="#000" stroke-dasharray="3,3"/>
+<rect x="116.0" y="40.0" width="190.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="211.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="211.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Панель администратора</text>
+<rect x="394.0" y="40.0" width="176.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="482.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="482.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Управление системой</text>
+<rect x="475.0" y="192.0" width="14.0" height="51.0" fill="#fff" stroke="#000"/>
+<rect x="475.0" y="318.0" width="14.0" height="51.0" fill="#fff" stroke="#000"/>
+<rect x="20.0" y="105.0" width="490.0" height="276.0" fill="none" stroke="#000"/>
+<polygon points="20.0,105.0 20.0,131.0 57.7,131.0 70.7,118.0 70.7,105.0" fill="#fff" stroke="#000"/>
+<text x="25.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#000">alt</text>
+<text x="40.0" y="158.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">[изменение полномочий]</text>
+<line x1="20.0" y1="257.0" x2="509.0" y2="257.0" stroke="#000" stroke-dasharray="10,3"/>
+<text x="40.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">[возврат версии]</text>
+<path d="M212.0,192.0 L475.0,192.0" fill="none" stroke="#000"/>
+<polygon points="475.0,192.0 464.1,186.9 464.1,197.1" fill="#000" stroke="#000"/>
+<text x="332.0" y="186.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 : назначить роль(запись, роль)</text>
+<path d="M482.0,243.0 L212.0,243.0" fill="none" stroke="#000" stroke-dasharray="5,3"/>
+<path d="M222.6,248.6 L212.0,243.0 L222.6,237.4" fill="none" stroke="#000"/>
+<text x="385.0" y="237.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 : результат назначения</text>
+<path d="M212.0,318.0 L475.0,318.0" fill="none" stroke="#000"/>
+<polygon points="475.0,318.0 464.1,312.9 464.1,323.1" fill="#000" stroke="#000"/>
+<text x="292.0" y="311.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 : откатить(версия)</text>
+<path d="M482.0,369.0 L212.0,369.0" fill="none" stroke="#000" stroke-dasharray="5,3"/>
+<path d="M222.6,374.6 L212.0,369.0 L222.6,363.4" fill="none" stroke="#000"/>
+<text x="400.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 : результат отката</text>
+</svg>

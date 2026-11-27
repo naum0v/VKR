@@ -26774,7 +26774,7 @@
 </XPD:OBJ>
 <XPD:OBJ name="Subvertices[3]" type="UMLActionState" guid="kcLhxey6TpKYeQ8nrZDtpAAA">
 <XPD:ATTR name="Name" type="string">Определение уровня риска по порогам</XPD:ATTR>
-<XPD:ATTR name="Documentation" type="string">Система переводит оценку в уровень: меньше 0,4 — «Низкий риск», от 0,4 до 0,7 — «Средний риск», 0,7 и больше — «Высокий риск подделки».</XPD:ATTR>
+<XPD:ATTR name="Documentation" type="string">Система переводит оценку в уровень: меньше 0,4 — «Низкий риск», 0,4 ≤ оценка &lt; 0,7 — «Средний риск», 0,7 и больше — «Высокий риск подделки».</XPD:ATTR>
 <XPD:REF name="ContainerState">weQYMqcYQaCT5TMjZsvILQAA</XPD:REF>
 <XPD:ATTR name="#Views" type="integer">1</XPD:ATTR>
 <XPD:REF name="Views[0]">4ct6Li5UQvGsahZUOC0M/gAA</XPD:REF>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1374" height="310" viewBox="0 0 1374 310">
+<rect width="1374" height="310" fill="#fff"/>
+<path d="M83.0,86.0 L83.0,146.0 L518.0,146.0" fill="none" stroke="#000"/>
+<path d="M535.0,166.0 L535.0,260.0 L1193.0,260.0" fill="none" stroke="#000"/>
+<rect x="20.0" y="20.0" width="126.0" height="66.0" fill="#fff"/>
+<circle cx="83.0" cy="26.4" r="5.4" fill="#fff" stroke="#000"/><line x1="83.0" y1="31.9" x2="83.0" y2="44.4" stroke="#000"/><line x1="72.5" y1="35.7" x2="93.5" y2="35.7" stroke="#000"/><line x1="83.0" y1="44.4" x2="72.5" y2="59.0" stroke="#000"/><line x1="83.0" y1="44.4" x2="93.5" y2="59.0" stroke="#000"/>
+<text x="83.0" y="77.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Пользователь</text>
+<rect x="517.0" y="126.0" width="130.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="582.0" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="582.0" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Экран истории</text>
+<rect x="1192.0" y="240.0" width="152.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="1268.0" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="1268.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: История проверок</text>
+<line x1="95.0" y1="117.0" x2="135.0" y2="117.0" stroke="#000"/>
+<polygon points="135.0,117.0 124.1,111.9 124.1,122.1" fill="#000" stroke="#000"/>
+<text x="316.3" y="122.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 *[пользователь выбирает запись] : открыть(номер)</text>
+<line x1="135.0" y1="135.0" x2="95.0" y2="135.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M105.6,140.6 L95.0,135.0 L105.6,129.4" fill="none" stroke="#000"/>
+<text x="323.5" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 *[пользователь выбирает запись] : отчёт о проверке</text>
+<line x1="547.0" y1="197.0" x2="587.0" y2="197.0" stroke="#000"/>
+<polygon points="587.0,197.0 576.1,191.9 576.1,202.1" fill="#000" stroke="#000"/>
+<text x="795.2" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 *[пользователь выбирает запись] : найти(владелец, номер)</text>
+<line x1="586.0" y1="215.0" x2="546.0" y2="215.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M556.6,220.6 L546.0,215.0 L556.6,209.4" fill="none" stroke="#000"/>
+<text x="747.8" y="220.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 *[пользователь выбирает запись] : проверка</text>
+<line x1="547.0" y1="231.0" x2="587.0" y2="231.0" stroke="#000"/>
+<polygon points="587.0,231.0 576.1,225.9 576.1,236.1" fill="#000" stroke="#000"/>
+<text x="886.9" y="236.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">5 *[пользователь выбирает запись] [удаление подтверждено] : удалить(владелец, номер)</text>
+<line x1="587.0" y1="249.0" x2="547.0" y2="249.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M557.6,254.6 L547.0,249.0 L557.6,243.4" fill="none" stroke="#000"/>
+<text x="869.1" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">6 *[пользователь выбирает запись] [удаление подтверждено] : результат удаления</text>
+</svg>

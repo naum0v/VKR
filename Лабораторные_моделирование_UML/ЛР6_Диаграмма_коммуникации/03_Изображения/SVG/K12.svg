@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1731" height="364" viewBox="0 0 1731 364">
+<rect width="1731" height="364" fill="#fff"/>
+<path d="M38.0,60.0 L38.0,120.0 L550.0,120.0" fill="none" stroke="#000"/>
+<path d="M568.0,140.0 L568.0,234.0 L1080.0,234.0" fill="none" stroke="#000"/>
+<path d="M1098.0,254.0 L1098.0,314.0 L1621.0,314.0" fill="none" stroke="#000"/>
+<rect x="20.0" y="20.0" width="88.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="64.0" y="36.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«worker»</text>
+<text x="64.0" y="53.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Эксперт</text>
+<rect x="550.0" y="100.0" width="138.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="619.0" y="116.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="619.0" y="133.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Форма разметки</text>
+<rect x="1080.0" y="214.0" width="144.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="1152.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="1152.0" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Служба разметки</text>
+<rect x="1621.0" y="294.0" width="80.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="1661.0" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«entity»</text>
+<text x="1661.0" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Пример</text>
+<line x1="50.0" y1="91.0" x2="90.0" y2="91.0" stroke="#000"/>
+<polygon points="90.0,91.0 79.1,85.9 79.1,96.1" fill="#000" stroke="#000"/>
+<text x="317.2" y="96.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 *[есть пример и эксперт продолжает] : разметить(пример, метка)</text>
+<line x1="90.0" y1="109.0" x2="50.0" y2="109.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M60.6,114.6 L50.0,109.0 L60.6,103.4" fill="none" stroke="#000"/>
+<text x="299.4" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">6 *[есть пример и эксперт продолжает] : результат разметки</text>
+<line x1="580.0" y1="171.0" x2="620.0" y2="171.0" stroke="#000"/>
+<polygon points="620.0,171.0 609.1,165.9 609.1,176.1" fill="#000" stroke="#000"/>
+<text x="847.2" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 *[есть пример и эксперт продолжает] : сохранить(пример, метка)</text>
+<line x1="619.0" y1="189.0" x2="579.0" y2="189.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M589.6,194.6 L579.0,189.0 L589.6,183.4" fill="none" stroke="#000"/>
+<text x="809.4" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">5 *[есть пример и эксперт продолжает] : статус записи</text>
+<line x1="580.0" y1="205.0" x2="620.0" y2="205.0" stroke="#000"/>
+<polygon points="620.0,205.0 609.1,199.9 609.1,210.1" fill="#000" stroke="#000"/>
+<text x="814.6" y="210.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">7 [запрошена версия выборки] : собрать выборку(версия)</text>
+<line x1="620.0" y1="223.0" x2="580.0" y2="223.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M590.6,228.6 L580.0,223.0 L590.6,217.4" fill="none" stroke="#000"/>
+<text x="783.8" y="228.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">8 [запрошена версия выборки] : число примеров</text>
+<line x1="1110.0" y1="285.0" x2="1150.0" y2="285.0" stroke="#000"/>
+<polygon points="1150.0,285.0 1139.1,279.9 1139.1,290.1" fill="#000" stroke="#000"/>
+<text x="1382.7" y="290.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 *[есть пример и эксперт продолжает] : назначить метку(значение)</text>
+<line x1="1150.0" y1="303.0" x2="1110.0" y2="303.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M1120.6,308.6 L1110.0,303.0 L1120.6,297.4" fill="none" stroke="#000"/>
+<text x="1344.2" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 *[есть пример и эксперт продолжает] : метка принята?</text>
+</svg>

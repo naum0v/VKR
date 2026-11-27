@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="726" height="276" viewBox="0 0 726 276">
+<rect width="726" height="276" fill="#fff"/>
+<path d="M83.0,86.0 L83.0,146.0 L316.0,146.0" fill="none" stroke="#000"/>
+<path d="M333.0,166.0 L333.0,226.0 L536.0,226.0" fill="none" stroke="#000"/>
+<rect x="20.0" y="20.0" width="126.0" height="66.0" fill="#fff"/>
+<circle cx="83.0" cy="26.4" r="5.4" fill="#fff" stroke="#000"/><line x1="83.0" y1="31.9" x2="83.0" y2="44.4" stroke="#000"/><line x1="72.5" y1="35.7" x2="93.5" y2="35.7" stroke="#000"/><line x1="83.0" y1="44.4" x2="72.5" y2="59.0" stroke="#000"/><line x1="83.0" y1="44.4" x2="93.5" y2="59.0" stroke="#000"/>
+<text x="83.0" y="77.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Пользователь</text>
+<rect x="315.0" y="126.0" width="152.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="391.0" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="391.0" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Форма объявления</text>
+<rect x="536.0" y="206.0" width="160.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="616.0" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="616.0" y="239.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Анализ объявления</text>
+<line x1="95.0" y1="117.0" x2="135.0" y2="117.0" stroke="#000"/>
+<polygon points="135.0,117.0 124.1,111.9 124.1,122.1" fill="#000" stroke="#000"/>
+<text x="215.1" y="122.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 : отправить(данные)</text>
+<line x1="135.0" y1="135.0" x2="95.0" y2="135.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M105.6,140.6 L95.0,135.0 L105.6,129.4" fill="none" stroke="#000"/>
+<text x="222.3" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 : проверка и чек-лист</text>
+<line x1="345.0" y1="197.0" x2="385.0" y2="197.0" stroke="#000"/>
+<polygon points="385.0,197.0 374.1,191.9 374.1,202.1" fill="#000" stroke="#000"/>
+<text x="457.5" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 : оценить(данные)</text>
+<line x1="385.0" y1="215.0" x2="345.0" y2="215.0" stroke="#000" stroke-dasharray="3,3"/>
+<path d="M355.6,220.6 L345.0,215.0 L355.6,209.4" fill="none" stroke="#000"/>
+<text x="434.2" y="220.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 : проверка</text>
+</svg>

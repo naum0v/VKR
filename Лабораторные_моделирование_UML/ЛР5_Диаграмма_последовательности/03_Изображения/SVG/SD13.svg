@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="904" height="437" viewBox="0 0 904 437">
+<rect width="904" height="437" fill="#fff"/>
+<line x1="107.0" y1="81.0" x2="107.0" y2="407.0" stroke="#000" stroke-dasharray="3,3"/>
+<line x1="323.0" y1="81.0" x2="323.0" y2="407.0" stroke="#000" stroke-dasharray="3,3"/>
+<line x1="544.0" y1="81.0" x2="544.0" y2="407.0" stroke="#000" stroke-dasharray="3,3"/>
+<line x1="809.0" y1="81.0" x2="809.0" y2="407.0" stroke="#000" stroke-dasharray="3,3"/>
+<rect x="40.0" y="40.0" width="134.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="107.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«worker»</text>
+<text x="107.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Администратор</text>
+<rect x="228.0" y="40.0" width="190.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="323.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«boundary»</text>
+<text x="323.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Панель администратора</text>
+<rect x="456.0" y="40.0" width="176.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="544.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«control»</text>
+<text x="544.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Управление системой</text>
+<rect x="744.0" y="40.0" width="130.0" height="40.0" fill="#fff" stroke="#000"/>
+<text x="809.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">«entity»</text>
+<text x="809.0" y="73.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">: Версия модели</text>
+<rect x="316.0" y="119.0" width="14.0" height="258.0" fill="#fff" stroke="#000"/>
+<rect x="537.0" y="149.0" width="14.0" height="198.0" fill="#fff" stroke="#000"/>
+<rect x="802.0" y="252.0" width="14.0" height="51.0" fill="#fff" stroke="#000"/>
+<rect x="390.0" y="165.0" width="447.0" height="150.0" fill="none" stroke="#000"/>
+<polygon points="390.0,165.0 390.0,191.0 427.7,191.0 440.7,178.0 440.7,165.0" fill="#fff" stroke="#000"/>
+<text x="395.0" y="183.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#000">opt</text>
+<text x="410.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#000">[веса совместимы]</text>
+<path d="M108.0,119.0 L316.0,119.0" fill="none" stroke="#000"/>
+<polygon points="316.0,119.0 305.1,113.9 305.1,124.1" fill="#000" stroke="#000"/>
+<text x="195.0" y="113.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">1 : установить(версия)</text>
+<path d="M330.0,149.0 L537.0,149.0" fill="none" stroke="#000"/>
+<polygon points="537.0,149.0 526.1,143.9 526.1,154.1" fill="#000" stroke="#000"/>
+<text x="425.0" y="143.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">2 : активировать(версия)</text>
+<path d="M551.0,252.0 L802.0,252.0" fill="none" stroke="#000"/>
+<polygon points="802.0,252.0 791.1,246.9 791.1,257.1" fill="#000" stroke="#000"/>
+<text x="668.0" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">3 : готова к замене(текущая F1)</text>
+<path d="M809.0,303.0 L551.0,303.0" fill="none" stroke="#000" stroke-dasharray="5,3"/>
+<path d="M561.6,308.6 L551.0,303.0 L561.6,297.4" fill="none" stroke="#000"/>
+<text x="717.0" y="296.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">4 : решение по качеству</text>
+<path d="M544.0,347.0 L330.0,347.0" fill="none" stroke="#000" stroke-dasharray="5,3"/>
+<path d="M340.6,352.6 L330.0,347.0 L340.6,341.4" fill="none" stroke="#000"/>
+<text x="466.0" y="341.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">5 : версия принята?</text>
+<path d="M323.0,377.0 L108.0,377.0" fill="none" stroke="#000" stroke-dasharray="5,3"/>
+<path d="M118.6,382.6 L108.0,377.0 L118.6,371.4" fill="none" stroke="#000"/>
+<text x="229.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#000">6 : результат установки</text>
+</svg>

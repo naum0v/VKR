@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="484" viewBox="30 20 188 484">
+<rect x="30" y="20" width="188" height="484" fill="#fff"/>
+<rect x="50" y="40" width="140" height="44" fill="#fff" stroke="#000"/>
+<text x="120.0" y="57.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="120.0" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Учётная запись</text>
+<rect x="50" y="140" width="90" height="44" fill="#fff" stroke="#000"/>
+<text x="95.0" y="157.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="95.0" y="175.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Пример</text>
+<rect x="50" y="240" width="148" height="44" fill="#fff" stroke="#000"/>
+<text x="124.0" y="257.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="124.0" y="275.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Элемент выборки</text>
+<rect x="50" y="340" width="140" height="44" fill="#fff" stroke="#000"/>
+<text x="120.0" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="120.0" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Версия выборки</text>
+<rect x="50" y="440" width="132" height="44" fill="#fff" stroke="#000"/>
+<text x="116.0" y="457.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">«entity»</text>
+<text x="116.0" y="475.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#000">Версия модели</text>
+<path d="M95.0,140.0 L95.0,84.0" fill="none" stroke="#000"/>
+<path d="M100.6,94.6 L95.0,84.0 L89.4,94.6" fill="none" stroke="#000"/>
+<path d="M120.0,340.0 L120.0,284.0" fill="none" stroke="#000"/>
+<polygon points="120.0,340.0 114.0,330.0 120.0,320.0 126.0,330.0" fill="#000" stroke="#000"/>
+<path d="M95.0,240.0 L95.0,184.0" fill="none" stroke="#000"/>
+<path d="M100.6,194.6 L95.0,184.0 L89.4,194.6" fill="none" stroke="#000"/>
+<path d="M116.0,440.0 L116.0,384.0" fill="none" stroke="#000"/>
+<path d="M121.6,394.6 L116.0,384.0 L110.4,394.6" fill="none" stroke="#000"/>
+<rect x="99.8" y="118.0" width="28.3" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="114.0" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">0..*</text>
+<rect x="99.8" y="90.0" width="28.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="114.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">0..1</text>
+<rect x="128.4" y="317.0" width="13.2" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="135.0" y="329.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">1</text>
+<rect x="124.8" y="290.0" width="28.3" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="139.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">1..*</text>
+<rect x="99.8" y="218.0" width="28.3" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="114.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">0..*</text>
+<rect x="99.4" y="190.0" width="13.2" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="106.0" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">1</text>
+<rect x="120.8" y="418.0" width="28.3" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="135.0" y="430.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">0..*</text>
+<rect x="120.8" y="389.0" width="28.4" height="16" fill="#fff" fill-opacity="0.85"/>
+<text x="135.0" y="401.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#000">0..1</text>
+</svg>
