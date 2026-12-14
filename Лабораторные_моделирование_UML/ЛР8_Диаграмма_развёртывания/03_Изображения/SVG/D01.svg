@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="555" viewBox="0 0 720 555"><rect width="100%" height="100%" fill="white"/>
+<path d="M16 22 l10 -9 h674 v510 l-10 9 M690 22 l10 -9" fill="none" stroke="black"/>
+<rect x="16" y="22" width="674" height="510" fill="white" stroke="black"/>
+<text x="353.0" y="41" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«device»</text>
+<text x="353.0" y="63" text-anchor="middle" font-family="DejaVu Sans" font-size="17">Компьютер пользователя</text>
+<path d="M45 98 l10 -9 h275 v390 l-10 9 M320 98 l10 -9" fill="none" stroke="black"/>
+<rect x="45" y="98" width="275" height="390" fill="white" stroke="black"/>
+<text x="182.5" y="117" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«execution environment»</text>
+<text x="182.5" y="139" text-anchor="middle" font-family="DejaVu Sans" font-size="17">Среда Python</text>
+<rect x="69" y="166" width="218" height="52" fill="white" stroke="black"/>
+<text x="178.0" y="185" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«source»</text>
+<text x="178.0" y="207" text-anchor="middle" font-family="DejaVu Sans" font-size="17">ui.py</text>
+<rect x="69" y="240" width="218" height="52" fill="white" stroke="black"/>
+<text x="178.0" y="259" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«source»</text>
+<text x="178.0" y="281" text-anchor="middle" font-family="DejaVu Sans" font-size="17">application.py</text>
+<rect x="69" y="314" width="218" height="52" fill="white" stroke="black"/>
+<text x="178.0" y="333" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«source»</text>
+<text x="178.0" y="355" text-anchor="middle" font-family="DejaVu Sans" font-size="17">inference.py</text>
+<rect x="69" y="408" width="218" height="52" fill="white" stroke="black"/>
+<text x="178.0" y="427" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«source»</text>
+<text x="178.0" y="449" text-anchor="middle" font-family="DejaVu Sans" font-size="17">storage.py</text>
+<rect x="457" y="166" width="218" height="52" fill="white" stroke="black"/>
+<text x="566.0" y="185" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«document»</text>
+<text x="566.0" y="207" text-anchor="middle" font-family="DejaVu Sans" font-size="17">requirements.txt</text>
+<rect x="457" y="314" width="218" height="52" fill="white" stroke="black"/>
+<text x="566.0" y="333" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«data»</text>
+<text x="566.0" y="355" text-anchor="middle" font-family="DejaVu Sans" font-size="17">models/</text>
+<rect x="457" y="381" width="218" height="52" fill="white" stroke="black"/>
+<text x="566.0" y="400" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«data»</text>
+<text x="566.0" y="422" text-anchor="middle" font-family="DejaVu Sans" font-size="17">references/</text>
+<rect x="457" y="451" width="218" height="52" fill="white" stroke="black"/>
+<text x="566.0" y="470" text-anchor="middle" font-family="DejaVu Sans" font-size="14">«database»</text>
+<text x="566.0" y="492" text-anchor="middle" font-family="DejaVu Sans" font-size="17">catalog.sqlite</text>
+<polyline points="287,340 457,340" stroke="black" fill="none" stroke-dasharray="6 4"/><path d="M448 335 L457 340 l-9 5" fill="none" stroke="black"/>
+<polyline points="287,428 389,428 389,407 457,407" stroke="black" fill="none" stroke-dasharray="6 4"/><path d="M448 402 L457 407 l-9 5" fill="none" stroke="black"/>
+<polyline points="287,445 368,445 368,477 457,477" stroke="black" fill="none" stroke-dasharray="6 4"/><path d="M448 472 L457 477 l-9 5" fill="none" stroke="black"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="597" height="515"><rect width="100%" height="100%" fill="white"/>
+<rect x="229" y="30" width="192" height="50" stroke="black" fill="white"/>
+<text x="325" y="50" text-anchor="middle" font-family="DejaVu Sans" font-size="13">«component»</text>
+<text x="325" y="71" text-anchor="middle" font-family="DejaVu Sans" font-size="16">Интерфейс пользователя</text>
+<rect x="229" y="120" width="192" height="50" stroke="black" fill="white"/>
+<text x="325" y="140" text-anchor="middle" font-family="DejaVu Sans" font-size="13">«interface»</text>
+<text x="325" y="161" text-anchor="middle" font-family="DejaVu Sans" font-size="16">Операции приложения</text>
+<rect x="229" y="210" width="192" height="50" stroke="black" fill="white"/>
+<text x="325" y="230" text-anchor="middle" font-family="DejaVu Sans" font-size="13">«component»</text>
+<text x="325" y="251" text-anchor="middle" font-family="DejaVu Sans" font-size="16">Прикладные службы</text>
+<rect x="69" y="320" width="192" height="50" stroke="black" fill="white"/>
+<text x="165" y="340" text-anchor="middle" font-family="DejaVu Sans" font-size="13">«interface»</text>
+<text x="165" y="361" text-anchor="middle" font-family="DejaVu Sans" font-size="16">Оценка признаков</text>
+<rect x="389" y="320" width="192" height="50" stroke="black" fill="white"/>
+<text x="485" y="340" text-anchor="middle" font-family="DejaVu Sans" font-size="13">«interface»</text>
+<text x="485" y="361" text-anchor="middle" font-family="DejaVu Sans" font-size="16">Доступ к данным</text>
+<rect x="69" y="430" width="192" height="50" stroke="black" fill="white"/>
+<text x="165" y="450" text-anchor="middle" font-family="DejaVu Sans" font-size="13">«component»</text>
+<text x="165" y="471" text-anchor="middle" font-family="DejaVu Sans" font-size="16">Нейросетевой анализ</text>
+<rect x="389" y="430" width="192" height="50" stroke="black" fill="white"/>
+<text x="485" y="450" text-anchor="middle" font-family="DejaVu Sans" font-size="13">«component»</text>
+<text x="485" y="471" text-anchor="middle" font-family="DejaVu Sans" font-size="16">Данные и каталог</text>
+<path d="M325 80 L325 120" stroke="black" stroke-dasharray="6 4" fill="none"/>
+<path d="M319.4586498935022 109.3560609266486 L325 120 L330.5413501064978 109.35606092664858 " stroke="black" fill="white"/>
+<path d="M325 210 L325 170" stroke="black" stroke-dasharray="6 4" fill="none"/>
+<path d="M330.5413501064978 180.64393907335142 L325 170 L319.4586498935022 180.64393907335142 Z" stroke="black" fill="white"/>
+<path d="M289 260 L201 320" stroke="black" stroke-dasharray="6 4" fill="none"/>
+<path d="M206.67266692435922 309.4254621866825 L201 320 L212.91596007080193 318.58229213479854 " stroke="black" fill="white"/>
+<path d="M165 430 L165 370" stroke="black" stroke-dasharray="6 4" fill="none"/>
+<path d="M170.5413501064978 380.6439390733514 L165 370 L159.4586498935022 380.6439390733514 Z" stroke="black" fill="white"/>
+<path d="M361 260 L449 320" stroke="black" stroke-dasharray="6 4" fill="none"/>
+<path d="M437.08403992919807 318.58229213479854 L449 320 L443.3273330756408 309.4254621866825 " stroke="black" fill="white"/>
+<path d="M485 430 L485 370" stroke="black" stroke-dasharray="6 4" fill="none"/>
+<path d="M490.5413501064978 380.6439390733514 L485 370 L479.4586498935022 380.6439390733514 Z" stroke="black" fill="white"/>
+</svg>
